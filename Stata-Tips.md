@@ -1,0 +1,1 @@
+Tips and tricks for working with other people's Stata programs
