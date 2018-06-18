@@ -5,4 +5,4 @@ EPS (encapsulated postscript) was widely used for graphics before the advent of 
 
 Try dragging them into a Word document to view them.
 
-If not, change the [Stata](Stata) code to save PDF files.
+If not, change the [Stata](Stata-tips) code to save PDF files.
