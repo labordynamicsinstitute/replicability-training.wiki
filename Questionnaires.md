@@ -6,13 +6,11 @@ The first task - filling out the entry questionnaire - requires reading the data
 ## DOI
 We saw a few DOIs reported as
 
-doi://10.1257/app.20150234
-app.20160121
+**doi://10.1257/app.20150234** or **app.20160121**
 
 Both of those are wrong for the second field of the Entry Questionnaire. Please code them  as
 
-10.1257/app.20150234
-10.1257/app.20160121
+**10.1257/app.20150234** and **10.1257/app.20160121**
 
 ## DATA THAT REQUIRES REGISTRATION
 
