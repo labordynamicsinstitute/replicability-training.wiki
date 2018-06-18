@@ -33,3 +33,8 @@ Both of those are wrong for the second field of the Entry Questionnaire. Please 
 **Q:** The author provides Analysis, Input and Temporary data sets. How to classify Temporary dataset? The ReadMe states that it is data sets that are created during the data cleaning process. Additionally, each of these categories contains many datasets both as Excel and Stata files. How should I report this in the framework of the entry questionnaire?
 
 **A:** Lump the datasets together as Analysis and Input, mark both Stata and Excel as format. You can probably ignore the intermediate - move them out of the way, and you can use them as a check that the data cleaning works (i.e., if you run the programs that read the Input and write the Intermediate, you should get the same datasets as the author provided). You do not need to describe the Temporary datasets in the Entry questionnaire. 
+
+## APPENDIX REPLICATION
+**Q:** If the authors do not provide programs to replicate the appendix results but everything else can be replicated does that count as a full or partial replication?
+
+**A:** We classify that if you can do the main article but not the appendix as "full", but do make a note of it in the free notes at the end of the questionnaire.
