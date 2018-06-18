@@ -1,7 +1,7 @@
 Tips and tricks for working with other people's Stata programs
 
 ## PERSONAL ADO DIRECTORY
-**Issue:** If when trying to install some extension Stata shows an error message such as: _file c:\ado\plus\next.trk already exists_
+**Issue:** When trying to install some extension Stata shows an error message such as: _file c:\ado\plus\next.trk already exists_
 
 **Solution:** To the config.do (if using), add something like
 
