@@ -6,6 +6,7 @@ Tips and tricks for working with other people's Stata programs
 **Solution:** To the config.do (if using), add something like
 
 [https://www.stata.com/support/faqs/programming/personal-ado-directory/](https://www.stata.com/support/faqs/programming/personal-ado-directory/)
+
 sysdir set PERSONAL "/path/to/your/project/directory/ado/personal"
 sysdir set PLUS "/path/to/your/project/directory/ado/plus"
 
