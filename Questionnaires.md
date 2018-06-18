@@ -3,6 +3,17 @@ Tips, Questions and Answers about the Entry and Exit Questionnaires.
 ## README FILE
 The first task - filling out the entry questionnaire - requires reading the data section of the article as well as any documentation in the supplementary data zip, in particular the README, attentively. In particular, check carefully if any data is provided in the ZIP archive - the presence of a ZIP archive does NOT imply that it contains data. When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "input data" (often not provided) and "analysis data" (sometimes provided).
 
+## DOI
+We saw a few DOIs reported as
+
+doi://10.1257/app.20150234
+app.20160121
+
+Both of those are wrong for the second field of the Entry Questionnaire. Please code them  as
+
+10.1257/app.20150234
+10.1257/app.20160121
+
 ## DATA THAT REQUIRES REGISTRATION
 
 **Q:** If an article doesn't provide justification for why it doesn't include datasets, but you visit the database described in the article and it requires registration to access the database, then should we mark the datasets as missing data (no justification) or proprietary data in the entry questionnaire?
