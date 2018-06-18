@@ -13,3 +13,6 @@ sysdir set PLUS "/path/to/your/project/directory/ado/plus"
 where you would create a "ado" directory in the folder you are currently using for the replication (i.e., ..../10.1257/mac.12345/replication_xw435/ado).
 
 Stata will then install the new extension into that directory instead of c:\ado\plus
+
+## ADO FILES
+If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
