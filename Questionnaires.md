@@ -1,7 +1,15 @@
-Tips, Questions and Answers about the Entry and Exit Questionnaires.
+# Tips, Questions and Answers about the Entry and Exit Questionnaires.
 
-## README FILE
-The first task - filling out the entry questionnaire - requires reading the data section of the article as well as any documentation in the supplementary data zip, in particular the README, attentively. In particular, check carefully if any data is provided in the ZIP archive - the presence of a ZIP archive does NOT imply that it contains data. When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "input data" (often not provided) and "analysis data" (sometimes provided).
+- download the ZIP file 
+
+## Sources of information
+The first task - filling out the entry questionnaire - requires attentively reading
+- the data section of the article 
+- any documentation in the supplementary data zip, in particular the README
+
+## Data?
+- check carefully if any data is provided in the ZIP archive - the presence of a ZIP archive does NOT imply that it contains data. 
+- When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "[input data](data_flow#input_data)" (often not provided) and "[analysis data](data_flow#analysis_data)" (sometimes provided).
 
 ## DOI
 We saw a few DOIs reported as
