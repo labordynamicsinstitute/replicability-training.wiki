@@ -2,7 +2,7 @@ The simplified/ ideal data flow is as follows:
 
 [ INPUT DATA ] 
 
-## Input_data
+## Input data
 
 ## Analysis data
 
