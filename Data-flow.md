@@ -1,6 +1,6 @@
 The simplified/ ideal data flow is as follows:
 
-[ INPUT DATA ]  ---( Cleaning program )---> [ ANALYSIS DATA ] ---( Analysis program )---> [ TABLES / FIGURES ]
+**[ INPUT DATA ]  ---( Cleaning program )---> [ ANALYSIS DATA ] ---( Analysis program )---> [ TABLES / FIGURES ]**
 
 ## Input data
 Input data (or "raw data") are the unmodified original data. These could be the survey as collected by the author, the dataset downloaded from the US Census Bureau, or the administrative dataset on schools provided by County Cork's school district. 
