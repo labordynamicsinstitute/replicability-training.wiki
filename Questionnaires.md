@@ -9,7 +9,7 @@ The first task - filling out the entry questionnaire - requires attentively read
 
 ## Data?
 - check carefully if any data is provided in the ZIP archive - the presence of a ZIP archive does NOT imply that it contains data. 
-- When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "[input data](data_flow#input_data)" (often not provided) and "[analysis data](data_flow#analysis_data)" (sometimes provided).
+- When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "[input data](../Data-flow#input-data)" (often not provided) and "[analysis data](../Data-flow#analysis-data)" (sometimes provided).
 
 ## DOI
 We saw a few DOIs reported as
