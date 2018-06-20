@@ -24,7 +24,7 @@ For efficiency or other reasons, programs provided by authors might create multi
 - they are rarely provided in the ZIP file
 
 ## Cleaning programs
-Cleaning programs (or *data preparation programs*) reformat, standardize, or otherwise manipulate the data, bringing them into a form that is amenable to the analysis intended by the authors. 
+Cleaning programs (or *data preparation programs*, or "data wrangling") reformat, standardize, or otherwise manipulate the data, bringing them into a form that is amenable to the analysis intended by the authors. 
 
 ## Analysis programs
 Analysis programs are anything that implements the analysis that is described in the article. This may be
