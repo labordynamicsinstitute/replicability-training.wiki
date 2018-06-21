@@ -26,6 +26,11 @@ Both of those are wrong for the second field of the Entry Questionnaire. Please 
 
 **A:** If you found the data, and the registration is trivial (I.e. After registration you can download the data), then the data is not missing, and the entry questionnaire should list the URL or doi for the dataset. 
 
+## INPUT DATA NOT PROVIDED
+* If the ZIP file does not contain ANY data, then "OnlineDataProvided = No"
+* If the author provides a link, and you can download the data, then you will check the box under "DataAbsence" "Other data download site provided". You can later provide the URL for the input data in the section "Input Data Not Provided", which URL will be DIFFERENT from the ZIP file on the AEA website).
+* If the author simply calls out an institution or something like that, make some effort to try and see if the data can be downloaded, but if it is not obvious, then under "InputDataAvailability1" =No, make notes in the InputDataOtherNotes1  (and make a note of your search efforts in the REPLICATION.txt)
+
 ## RESUBMISSION
 
 **Q:** So I made a mistake with a past entry questionnaire, and realize that I based my answers on data for the wrong article. Can I just resubmit a new entry questionnaire?
