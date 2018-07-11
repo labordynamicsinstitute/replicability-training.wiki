@@ -7,7 +7,7 @@ EPS (encapsulated postscript) was widely used for graphics before the advent of 
 - Change the [Stata](Stata-tips) code to save PDF or PNG files.
 - (if Adobe tools are installed) if you right-click the file you can usually convert it to a PDF
 
-## TeX tables
+## TeX tables on Ciser
 Sometimes the code provided by the authors outputs TeX code for tables, and in order to compile it we need to follow these steps:
 1. Move the mk_tex_table.sh file provided in the template folder into the folder that contains the TeX code that needs to be compiled.
 2. Run it in Powershell by typing (after moving into the correct folder): **sh mk_tex_table.sh**
