@@ -11,6 +11,14 @@ The first task - filling out the entry questionnaire - requires attentively read
 - check carefully if any data is provided in the ZIP archive - the presence of a ZIP archive does NOT imply that it contains data. 
 - When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "[input data](../Data-flow#input-data)" (often not provided) and "[analysis data](../Data-flow#analysis-data)" (sometimes provided).
 
+## DATA ACCESS
+* First, we distinguish between Private data and Administrative data. Private data comes from a private source, while administrative data may come from a government institution (e.g., U.S. Census, BLS, etc.), an intergovernmental organization (e.g., OECD), or a similar institution.
+* "Private, commercial" entity refers to a private company.
+* "Private, other" may refer for example to a survey designed and administered by the researchers themselves, who also own the data.
+* "Administrative, national" refers to data coming from one or more national sources (e.g., U.S. Census)
+* "Administrative, regional" refers to data coming from a state, a province, etc.
+* "Administrative, local" refers to data coming from a city, a school district, etc.
+
 ## DATA ACCESS TYPE
 * A data curator with a well-defined, non-preferential data access policy would be classified under "formal access".
 * If the author personally promises to provide access to the data and would engage a third party to provide access in a well-defined fashion, we classify the data access as "informal access, committment".
