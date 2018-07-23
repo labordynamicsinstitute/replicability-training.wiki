@@ -2,12 +2,12 @@
 
 - download the ZIP file 
 
-## Sources of information
+## SOURCES OF INFORMATION
 The first task - filling out the entry questionnaire - requires attentively reading
 - the data section of the article 
 - any documentation in the supplementary data zip, in particular the README
 
-## Data?
+## DATA?
 - check carefully if any data is provided in the ZIP archive - the presence of a ZIP archive does NOT imply that it contains data. 
 - When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "[input data](../Data-flow#input-data)" (often not provided) and "[analysis data](../Data-flow#analysis-data)" (sometimes provided).
 
