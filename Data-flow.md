@@ -33,3 +33,8 @@ Analysis programs are anything that implements the analysis that is described in
 - creating a graphic
 Sometimes, a regression may be run in order to create data, which is in turn analyzed or used elsewhere. That might be better described as a "data preparation program", but not an analysis program. Sometimes, an analysis program *will* rely on the output from a previous analysis program. Your judgement is needed, and there is a lot of grey area.
 - Often, the author will have only one program, which combines data cleaning and analysis. Treat this as the analysis program.
+
+## WHAT TO DO WHEN INPUT DATA, CODE FOR CLEANING, AND THE ANALYSIS DATA ARE ALL PROVIDED?
+1. Start with the analysis data set, and see if it replicates the paper.
+2. Go back, preserve the original analysis dataset (save under a new name, say, with "original" in it), then run the cleaning programs.
+3. Once the analysis dataset is regenerated, compare it to the one provided (say, by running a "codebook" or a "summary" command in Stata, and comparing the output).
