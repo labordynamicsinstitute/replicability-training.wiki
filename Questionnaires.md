@@ -11,6 +11,11 @@ The first task - filling out the entry questionnaire - requires attentively read
 - check carefully if any data is provided in the ZIP archive - the presence of a ZIP archive does NOT imply that it contains data. 
 - When it does have data, please look carefully - BEFORE running any programs - what the README says, and if not all data are provided, distinguish, as we have tried to so far, between "[input data](../Data-flow#input-data)" (often not provided) and "[analysis data](../Data-flow#analysis-data)" (sometimes provided).
 
+## DATA ACCESS TYPE
+* A data curator with a well-defined, non-preferential data access policy would be classified under "formal access".
+* If the author personally promises to provide access to the data and would engage a third party to provide access in a well-defined fashion, we classify the data access as "informal access, committment".
+* If the author simply promises to work with the replicator, without being able or willing to guarantee access, we classify the data access as "informal access, no committment".
+
 ## DOI
 We saw a few DOIs reported as
 
