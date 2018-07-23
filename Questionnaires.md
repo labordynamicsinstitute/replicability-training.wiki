@@ -51,3 +51,11 @@ Both of those are wrong for the second field of the Entry Questionnaire. Please 
 **Q:** If the authors do not provide programs to replicate the appendix results but everything else can be replicated does that count as a full or partial replication?
 
 **A:** We classify that if you can do the main article but not the appendix as "full", but do make a note of it in the free notes at the end of the questionnaire.
+
+## HOW DIFFICULT DO YOU THINK REPLICATING THE ARTICLE WILL BE?
+Please follow this scale when answering this question:
+1. The article possesses all the desired features that ensure replicability. Datasets are provided and their use is public. The documentation and the program metadata are clear and complete. Negligible changes might be required to run the programs (e.g., path redirection).
+2. The article possesses most of the desired features that ensure replicability. Datasets are provided and their use is public. The documentation and the program metadata are present but the programs might need a few changes to run cleanly.
+3. The article replication may present some difficulties. Datasets are provided and their use is public, but the documentation is incomplete and unclear. Substantial changes might be needed to run the programs.
+4. The article replication may present substantial difficulties and/or additional steps are required to recover the datasets used by the authors. Datasets may not be provided but their use is public or available on request.
+5. The article is not replicable. The datasets are not provided and their access is private or restricted. The programs are not provided. The documentation is absent or incomprehensible.
