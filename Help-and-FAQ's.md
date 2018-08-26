@@ -16,7 +16,9 @@ Matlab:
   
   
 ## Stata
-
+**I want to run my program in an older version of Stata?**  
+Use the **version** command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
+**version 12.1**  
 
 ## Matlab
 
