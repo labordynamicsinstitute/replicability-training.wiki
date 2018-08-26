@@ -6,7 +6,7 @@
 
   
 ## FAQ's
-  
+
 **When I try to run a program, Stata/Matlab/etc. gives me an error that it cannot find “data.file”?**  
   
 Make sure that “data.file” is in the same folder or directory as the program you are trying to run. Otherwise, you may need to use the following commands to point your software to the directory containing “data.file”. Note that "data.file" would be contained in the directory “file” in these examples:
@@ -16,7 +16,9 @@ Matlab:
   
   
 ## Stata
+
 **I want to run my program in an older version of Stata?**  
+  
 Use the **version** command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
 **version 12.1**  
 
