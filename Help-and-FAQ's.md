@@ -14,6 +14,14 @@ Make sure that “data.file” is in the same folder or directory as the program
 Stata: cd “C:/local/directory/containing/data/file”  
 Matlab:  
   
+**I accidentally deleted a directory from the repository. What do I do?**  
+  
+1. Show the repo at the pre-deletion revision number (say, we deleted in revision 2, so look at revision 1)
+2. Copy the deleted directory from previous revision (revision 1) into the current repository state
+3. Verify the log message to ensure that the right directory was "restored"
+4. Show the repo at its current state.  
+  
+The directory should be back. If not, talk to Flavio or Lars about it. If you make a bad change in the remote repository, it takes effect immediately. Fix it immediately as well.
   
 ## Stata
 
