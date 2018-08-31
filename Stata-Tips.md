@@ -1,5 +1,10 @@
 Tips and tricks for working with other people's Stata programs
 
+## Configuring Stata programs
+If at all possible, include a `config.do` file, based on [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do).
+
+A more elaborate example is https://gist.github.com/larsvilhuber/6bcf4ff820285a1f1b9cfff2c81ca02b
+
 ## PERSONAL ADO DIRECTORY
 ### Ado files not found
 **Issue:** When an error message such as `xml_tab command not recognized` or `outreg2 command not recognized` appears...
@@ -26,10 +31,11 @@ _Please be sure to make a note of this installation in the Replication.txt!!_
 
 
 ```
-sysdir set PERSONAL "/path/to/your/project/directory/ado/personal"
-sysdir set PLUS "/path/to/your/project/directory/ado/plus"
+global basepath "/path/to/your/project/directory"
+sysdir set PERSONAL "$basepath/ado/personal"
+sysdir set PLUS "$basepath/ado/plus"
 ```
-where you would create a "ado" directory in the folder you are currently using for the replication (i.e., ..../10.1257/mac.12345/replication_netid/ado).
+where you would create a "ado" directory in the folder you are currently using for the replication (i.e., ..../10.1257/mac.12345/replication_netid/ado). See also the [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do).
 
 Stata will then install the new extension into that directory instead of c:\ado\plus ([source](https://www.stata.com/support/faqs/programming/personal-ado-directory/) )
 
