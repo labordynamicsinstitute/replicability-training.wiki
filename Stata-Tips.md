@@ -1,6 +1,7 @@
 Tips and tricks for working with other people's Stata programs
 
 ## PERSONAL ADO DIRECTORY
+### Ado files not found
 **Issue:** When trying to install some extension Stata shows an error message such as: _file c:\ado\plus\next.trk already exists_
 
 **Solution:** To the `config.do` (if using), add something like
@@ -14,6 +15,12 @@ where you would create a "ado" directory in the folder you are currently using f
 
 Stata will then install the new extension into that directory instead of c:\ado\plus ([source](https://www.stata.com/support/faqs/programming/personal-ado-directory/) )
 
+### I want to run my program in an older version of Stata?
+  
+Use the **version** command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
+```  
+version 12.1 
+```  
 
 ## ADO FILES
 If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
