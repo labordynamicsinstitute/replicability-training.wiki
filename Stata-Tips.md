@@ -49,6 +49,8 @@ include "tables.do"
 ```
 and you will be fine.
 
-The difference is that the first one executes the `tables.do` in a somewhat fresh environment. The second one simply includes the code (as if copying-and-pasting) in the main.do, by reference, and thus inherits everything that is transient (such as tempfiles, etc.)
+The difference is that the first one executes the `tables.do` in a somewhat fresh environment. The second one simply includes the code (as if copying-and-pasting) in the `main.do`, by reference, and thus inherits everything that is transient (such as tempfiles, etc.)
 
-This may not always work - sometimes authors rely on that reset that happens when you use the "do tables.do" version. 
+This may not always work - sometimes authors rely on that reset that happens when you use the `do tables.do` version. 
+
+Always use `include config.do` for `config.do` files however. 
