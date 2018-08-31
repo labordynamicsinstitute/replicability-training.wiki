@@ -23,13 +23,8 @@ Matlab:
   
 The directory should be back. If not, talk to Flavio or Lars about it. If you make a bad change in the remote repository, it takes effect immediately. Fix it immediately as well.
   
-## Stata
-
-**I want to run my program in an older version of Stata?**  
-  
-Use the **version** command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
-  
-**version 12.1**  
+##
+See the [Stata](Stata) page
   
 
 ## Matlab
