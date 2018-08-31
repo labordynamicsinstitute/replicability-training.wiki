@@ -23,11 +23,11 @@ Matlab:
   
 The directory should be back. If not, talk to Flavio or Lars about it. If you make a bad change in the remote repository, it takes effect immediately. Fix it immediately as well.
   
-##
-See the [Stata](Stata) page
+## Stata-specific questions
+See the [Stata](../Stata-Tips) page
   
+### R-specific questions
+See the [R](../R-Tips) page
 
-## Matlab
-
-
-(in progress)
+## Matlab-specific questions
+See the [Matlab](../Matlab-Tips) page
