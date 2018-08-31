@@ -26,6 +26,12 @@ version 12.1
 If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
 
 ## MAIN DO FILE
+### Log files:
+
+* Always create log files for the main **.do** files (unless the **.do** files already contain code creating them). Oftentimes authors will not create separate output files for the results so you’ll be required to scroll through the log file to find them. Log files are also useful for debugging when the code is very long and doesn’t fit into the Stata results window.
+
+* The code for creating log files can be found in the [template-config file](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do). If you need to create more than one log file make sure that you change the name first (adjust `"logfile_`cdate'.log"`).
+
 ### Running other do files
 Some code has a main "`replication.do`" or "`main.do`" etc., which will have lines such as
 
