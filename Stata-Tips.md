@@ -17,7 +17,7 @@ followed by
 ```
 net install  this_great_command, from(https://this_great_command.com/stata)
 ```
-Please be sure to make a note of this installation in the Replication.txt!!
+_Please be sure to make a note of this installation in the Replication.txt!!_
 
 **Issue:** When trying to install some extension Stata shows an error message such as: `_file c:\ado\plus\next.trk already exists_`
 
@@ -72,3 +72,40 @@ The difference is that the first one executes the `tables.do` in a somewhat fres
 This may not always work - sometimes authors rely on that reset that happens when you use the `do tables.do` version. 
 
 Always use `include config.do` for `config.do` files however. 
+### Stata Errors
+
+**`Varlist required` error:**
+
+* May occur if the author calls upon a varlist that s/he forgets to define. Check the other .do files to see if it has been defined elsewhere. If the definition is obvious (based on the article & data) insert a line of code defining it yourself.
+
+**`Too many values` error:**
+(SOLUTION?)
+
+**`Varlist not allowed` error:**
+(SOLUTION?)
+
+**`Maxvar too small` error:**
+
+* Run .do file using Stata-MP and add `set maxvar 32767` (maximum number of variables) to the `config.do`.
+
+**`File ___ could not be opened` error:**
+
+* May appear after the `esttab` command when Unix and Windows paths are mixed.
+
+```
+esttab using "$res/Cage_Rueda_Table_4.tex"
+```
+
+Fix this by inserting `cd $res` before the `esttab` command. Then delete the `$res/` part from the file name.
+```
+cd $res
+esttab using "Cage_Rueda_Table_4.tex"
+``` 
+
+** `Options IK, CCT, and CV have been deprecated` error:**
+
+May occur when using the `bwselect()` option after the `rdrobust` command. To fix this an older version of the `rdrobust` command must be installed. Install this by typing 
+```
+net install st0366.pkg, from("http://www.stata-journal.com/software/sj14-4/") 
+```
+into the `config.do`. _Don't forget to make a note of this in the Replication.txt!!_
