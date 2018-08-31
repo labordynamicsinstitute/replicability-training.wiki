@@ -74,21 +74,21 @@ This may not always work - sometimes authors rely on that reset that happens whe
 Always use `include config.do` for `config.do` files however. 
 ### Stata Errors
 
-**`Varlist required` error:**
+#### `Varlist required` error:
 
 * May occur if the author calls upon a varlist that s/he forgets to define. Check the other .do files to see if it has been defined elsewhere. If the definition is obvious (based on the article & data) insert a line of code defining it yourself.
 
-**`Too many values` error:**
+#### `Too many values` error:
 (SOLUTION?)
 
-**`Varlist not allowed` error:**
+#### `Varlist not allowed` error:
 (SOLUTION?)
 
-**`Maxvar too small` error:**
+#### `Maxvar too small` error:
 
 * Run .do file using Stata-MP and add `set maxvar 32767` (maximum number of variables) to the `config.do`.
 
-**`File ___ could not be opened` error:**
+#### `File ___ could not be opened` error:
 
 * May appear after the `esttab` command when Unix and Windows paths are mixed.
 
@@ -102,10 +102,30 @@ cd $res
 esttab using "Cage_Rueda_Table_4.tex"
 ``` 
 
-** `Options IK, CCT, and CV have been deprecated` error:**
+#### `Options IK, CCT, and CV have been deprecated` error:
 
 May occur when using the `bwselect()` option after the `rdrobust` command. To fix this an older version of the `rdrobust` command must be installed. Install this by typing 
 ```
 net install st0366.pkg, from("http://www.stata-journal.com/software/sj14-4/") 
 ```
 into the `config.do`. _Don't forget to make a note of this in the Replication.txt!!_
+
+#### `File ___.tmp not found` error:
+
+* Occurs when the code calls upon a missing temporary dataset (dataset created by the program and then erased). See https://ciser.cornell.edu/how-to-redirect-stata-temp-file-to-a-specific-folder/
+
+#### Problems with "xi" command:
+
+The outdated command xi may sometimes cause errors that cannot be remedied by using an older version of Stata. To update the syntax follow this example:
+
+```
+xi: gen i.year i.adjustedmsc
+```
+This line of code currently produces the error message "invalid name". Correct this by dividing up the command into:
+```
+xi i.year
+xi i.adjustedmsc
+```
+#### Problems with the "kdens" command:
+
+May require the installation of `kdens` and possibly `moremata`.
