@@ -4,7 +4,15 @@
 
 * If you are on a windows environment, in general make sure that your file paths use forward slashes (“/”), not back slashes (“\”). Windows will automatically give you paths that use back slashes, you must change them. Also, put quotes around your paths.
 
-  
+* Before running any  code always be sure to scroll through the **main (.do) (.m) (.R)** file and look at the comments. Sometimes authors provide instructions on how to run the programs in these comments (instead of in the ReadMe). Sometimes there will be sections that you will need to manually comment out in order to run. And sometimes the author will make a mistake and accidentally comment out a line or section that shouldn’t be commented out.
+
+## Debugging 
+* Commenting out code is also a useful tool for when you run into an error that you don’t know how to fix but you know is also not important to fix for replication purposes (such as with line colors or other graph aesthetics). In these cases the best option may be to just comment out the line of code.
+
+* Commenting out sections of code may also be useful for when you run into an error that is important to fix for replication purposes but you don’t know how.
+
+* Be sure that the code that you comment out does not affect the rest of the results (as a general rule of thumb it is okay to comment out sections for specific graphs and tables but not sections devoted to data cleaning).
+
 ## FAQ's
 
 **When I try to run a program, Stata/Matlab/etc. gives me an error that it cannot find “data.file”?**  
