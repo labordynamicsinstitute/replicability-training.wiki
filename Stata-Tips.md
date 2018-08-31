@@ -2,7 +2,25 @@ Tips and tricks for working with other people's Stata programs
 
 ## PERSONAL ADO DIRECTORY
 ### Ado files not found
-**Issue:** When trying to install some extension Stata shows an error message such as: _file c:\ado\plus\next.trk already exists_
+**Issue:** When an error message such as `xml_tab command not recognized` or `outreg2 command not recognized` appears...
+
+**Solution** it usually means that you need to first install the command before running the .do file. Try
+
+```
+ssc install outreg2
+```
+or possibly 
+```
+search this_great_command
+```
+followed by
+```
+net install  this_great_command, from(https://this_great_command.com/stata)
+```
+Please be sure to make a note of this installation in the Replication.txt!!
+
+**Issue:** When trying to install some extension Stata shows an error message such as: `_file c:\ado\plus\next.trk already exists_`
+
 
 **Solution:** To the `config.do` (if using), add something like
 
