@@ -19,18 +19,22 @@ Stata will then install the new extension into that directory instead of c:\ado\
 If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
 
 ## MAIN DO FILE
-Some code has a main "replication.do" or "main.do" etc., which will have lines such as
+### Running other do files
+Some code has a main "`replication.do`" or "`main.do`" etc., which will have lines such as
 
+```
 do tables.do
+```
 
-This is a problem, because any parameters from main.do, such as changing where you install Stata packages (sysdir PERSONAL "/path/to/somewhere") are lost...
+This is a problem, because any parameters from main.do, such as changing where you install Stata packages (`sysdir PERSONAL "/path/to/somewhere"`) are lost...
 
 Replace the above with
 
+```
 include "tables.do"
-
+```
 and you will be fine.
 
-The difference is that the first one executes the tables.do in a somewhat fresh environment. The second one simply includes the code (as if copying-and-pasting) in the main.do, by reference, and thus inherits everything that is transient (such as tempfiles, etc.)
+The difference is that the first one executes the `tables.do` in a somewhat fresh environment. The second one simply includes the code (as if copying-and-pasting) in the main.do, by reference, and thus inherits everything that is transient (such as tempfiles, etc.)
 
 This may not always work - sometimes authors rely on that reset that happens when you use the "do tables.do" version. 
