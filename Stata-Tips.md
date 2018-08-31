@@ -17,10 +17,11 @@ Stata will then install the new extension into that directory instead of c:\ado\
 
 ### I want to run my program in an older version of Stata?
   
-Use the **version** command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
+Use the [version](https://www.stata.com/manuals/pversion.pdf) command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
 ```  
 version 12.1 
 ```  
+This fix may be relevant when running into problems with the tobit regression. 
 
 ## ADO FILES
 If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
