@@ -44,6 +44,11 @@ This fix may be relevant when running into problems with the tobit regression.
 ## ADO FILES
 If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
 
+### Capturing ADO install commands
+If packages need to be installed, the ideal way is to capture them all in a setup program, e.g., `00_setup.do` that is then run before any other .do files. 
+
+For an example, see https://gist.github.com/larsvilhuber/8ead0ba85119e4085e71ab3062760190
+
 ## MAIN DO FILE
 ### Log files:
 
