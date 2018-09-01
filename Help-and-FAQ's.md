@@ -17,10 +17,13 @@
 
 **When I try to run a program, Stata/Matlab/etc. gives me an error that it cannot find “data.file”?**  
   
-Make sure that “data.file” is in the same folder or directory as the program you are trying to run. Otherwise, you may need to use the following commands to point your software to the directory containing “data.file”. Note that "data.file" would be contained in the directory “file” in these examples:
+Make sure that “data.file” is in the same folder or directory as the program you are trying to run. Otherwise, you may need to use the "change directory" command to point your software to the directory containing “data.file”. Note that "data.file" would be contained in the directory “file” in this example:
 
-Stata: cd “C:/local/directory/containing/data/file”  
-Matlab:  
+Stata/Matlab: 
+```
+cd “C:/local/directory/containing/data/file”  
+```
+For other packages, look for the relevant documentation.    
   
 **I accidentally deleted a directory from the repository. What do I do?**  
   
@@ -29,12 +32,28 @@ Matlab:
 3. Verify the log message to ensure that the right directory was "restored"
 4. Show the repo at its current state.  
   
-The directory should be back. If not, talk to Flavio or Lars about it. If you make a bad change in the remote repository, it takes effect immediately. Fix it immediately as well.
+The directory should be back. If not, talk to Flavio or Lars about it. If you make a bad change in the remote repository, it takes effect immediately. Fix it immediately as well.  
   
+  
+  
+## Entry Questionnaire  
+**There are more than 2 datasets to describe in the Entry Questionnaire?**  
+  
+Do your best to divide the datasets into 2 categories (for example, input data and analysis data), and refer to additional data sets in the notes of each page.  
+  
+**The ZIP file I downloaded doesn't have any Data provided?**  
+  
+Set "OnlineDataProvided" to "No"
+
+ * if the author provides a link, and you can download the data, then under "DataAbsence", check the box "Other data download site provided". You can later provide the URL for the input data in the section "Input Data Not Provided" after you set "InputData" to "Yes". This URL will be DIFFERENT from the ZIP file on the AEA website.
+ * if the author simply calls out an institution or something like that, make some effort to try and see if the data can be downloaded, but if it is not obvious, then set "InputData" to "Yes", and then set "InputDataAvailability1" to "No". Make a note of your search efforts in the REPLICATION.txt.  
+  
+ 
+
 ## Stata-specific questions
 See the [Stata](../Stata-Tips) page
   
-### R-specific questions
+## R-specific questions
 See the [R](../R-Tips) page
 
 ## Matlab-specific questions
