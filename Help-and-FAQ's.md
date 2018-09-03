@@ -17,7 +17,7 @@
 
 ## FAQ's
 
-**When I try to run a program, Stata/Matlab/etc. gives me an error that it cannot find “data.file”?**  
+### When I try to run a program, Stata/Matlab/etc. gives me an error that it cannot find “data.file”?  
   
 Make sure that “data.file” is in the same folder or directory as the program you are trying to run. Otherwise, you may need to use the "change directory" command to point your software to the directory containing “data.file”. Note that "data.file" would be contained in the directory “file” in this example:
 
@@ -27,7 +27,7 @@ cd “C:/local/directory/containing/data/file”
 ```
 For other packages, look for the relevant documentation.    
   
-**I accidentally deleted a directory from the repository. What do I do?**  
+### I accidentally deleted a directory from the repository. What do I do?
   
 1. Show the repo at the pre-deletion revision number (say, we deleted in revision 2, so look at revision 1)
 2. Copy the deleted directory from previous revision (revision 1) into the current repository state
@@ -35,6 +35,10 @@ For other packages, look for the relevant documentation.
 4. Show the repo at its current state.  
   
 The directory should be back. If not, talk to Flavio or Lars about it. If you make a bad change in the remote repository, it takes effect immediately. Fix it immediately as well.  
+
+### I'm getting an error when I try to create a new directory in the repository?
+
+Check to see that the directory you are trying to create does not already exist.  
   
   
   
