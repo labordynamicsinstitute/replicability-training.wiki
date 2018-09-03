@@ -6,6 +6,8 @@
 
 * Before running any  code always be sure to scroll through the **main (.do) (.m) (.R)** file and look at the comments. Sometimes authors provide instructions on how to run the programs in these comments (instead of in the ReadMe). Sometimes there will be sections that you will need to manually comment out in order to run. And sometimes the author will make a mistake and accidentally comment out a line or section that shouldn’t be commented out.
 
+* When you finish the replication process, complete the exit questionnaire and add a line at the end of REPLICATION.txt that says "Exit questionnaire submitted".
+
 ## Debugging 
 * Commenting out code is also a useful tool for when you run into an error that you don’t know how to fix but you know is also not important to fix for replication purposes (such as with line colors or other graph aesthetics). In these cases the best option may be to just comment out the line of code.
 
@@ -46,6 +48,7 @@ Do your best to divide the datasets into 2 categories (for example, input data a
 Set "OnlineDataProvided" to "No"
 
  * if the author provides a link, and you can download the data, then under "DataAbsence", check the box "Other data download site provided". You can later provide the URL for the input data in the section "Input Data Not Provided" after you set "InputData" to "Yes". This URL will be DIFFERENT from the ZIP file on the AEA website.
+
  * if the author simply calls out an institution or something like that, make some effort to try and see if the data can be downloaded, but if it is not obvious, then set "InputData" to "Yes", and then set "InputDataAvailability1" to "No". Make a note of your search efforts in the REPLICATION.txt.  
   
  
