@@ -38,21 +38,9 @@ The directory should be back. If not, talk to Flavio or Lars about it. If you ma
   
   
   
-## Entry Questionnaire  
-**There are more than 2 datasets to describe in the Entry Questionnaire?**  
+## Entry/Exit Questionnaire questions  
+See the [Questionnaires](../Questionnaires) page  
   
-Do your best to divide the datasets into 2 categories (for example, input data and analysis data), and refer to additional data sets in the notes of each page.  
-  
-**The ZIP file I downloaded doesn't have any Data provided?**  
-  
-Set "OnlineDataProvided" to "No"
-
- * if the author provides a link, and you can download the data, then under "DataAbsence", check the box "Other data download site provided". You can later provide the URL for the input data in the section "Input Data Not Provided" after you set "InputData" to "Yes". This URL will be DIFFERENT from the ZIP file on the AEA website.
-
- * if the author simply calls out an institution or something like that, make some effort to try and see if the data can be downloaded, but if it is not obvious, then set "InputData" to "Yes", and then set "InputDataAvailability1" to "No". Make a note of your search efforts in the REPLICATION.txt.  
-  
- 
-
 ## Stata-specific questions
 See the [Stata](../Stata-Tips) page
   
