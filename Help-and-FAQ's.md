@@ -35,10 +35,6 @@ For other packages, look for the relevant documentation.
 4. Show the repo at its current state.  
   
 The directory should be back. If not, talk to Flavio or Lars about it. If you make a bad change in the remote repository, it takes effect immediately. Fix it immediately as well.  
-
-### I'm getting an error when I try to create a new directory in the repository?
-
-Check to see that the directory you are trying to create does not already exist.  
   
   
   
