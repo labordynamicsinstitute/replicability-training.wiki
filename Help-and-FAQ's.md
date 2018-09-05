@@ -39,13 +39,13 @@ The directory should be back. If not, talk to Flavio or Lars about it. If you ma
   
   
 ## Entry/Exit Questionnaire questions  
-See the [Questionnaires](../Questionnaires) page  
+See the [Questionnaires](https://github.com/labordynamicsinstitute/replicability-training/wiki/Questionnaires) page  
   
 ## Stata-specific questions
-See the [Stata](../Stata-Tips) page
+See the [Stata](https://github.com/labordynamicsinstitute/replicability-training/wiki/Stata-Tips) page
   
 ## R-specific questions
-See the [R](../R-Tips) page
+See the [R](https://github.com/labordynamicsinstitute/replicability-training/wiki/R-tips) page
 
 ## Matlab-specific questions
-See the [Matlab](../Matlab-Tips) page
+See the [Matlab](https://github.com/labordynamicsinstitute/replicability-training/wiki/Matlab-Tips) page
