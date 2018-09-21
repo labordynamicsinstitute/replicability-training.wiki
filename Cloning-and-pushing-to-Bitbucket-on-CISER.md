@@ -19,5 +19,7 @@ git push
 
 You should not be asked for a password in the same session.
 
+![command-line clone](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/bitbucket-4.PNG)
+
 # Sourcetree
 Sourcetree is the free Bitbucket client for git. It is not installed on CISER.
