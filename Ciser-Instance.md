@@ -60,6 +60,7 @@ On your computer:
 1. Click on "New"
 1. Connection name: same as the instance name
    * IP: add the elastic IP previously created
+1. Then enter user credentials (see also [CISER's page](https://ciser.cornell.edu/computing/computing-help/how-to-login/)
    *     `Username: ciserrsch\netID`
    *     `Password: your usual CISER password.`
 1. Connect.
