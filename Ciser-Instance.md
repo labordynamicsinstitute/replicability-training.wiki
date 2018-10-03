@@ -22,25 +22,20 @@ An 'instance' is like a computer, except in the cloud. You should first check if
 8. Give the instance a MEANINGFUL name (e.g., Matlab-w-Dynare)
 8. Launch the instance.
 
-## Pausing the instance
-1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
-   - `Account: ciser0029`
-   - `Username: your CAC ID` (usually Cornell NetID)
-   - `Password: your CAC password` (not NetID password, not CISER password...)
-2. DO SOMETHING [TBD]
-
 ## Restart an instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
    - `Username: your CAC ID` (usually Cornell NetID)
    - `Password: your CAC password` (not NetID password, not CISER password...)
 2. Go to "Stopped instances"
+3. If necessary, you can edit the Instance information, such as changing the "Instance Type". Always use the smallest feasible instance type, but if that doesn't work, stop the instance, change the type, and start it again.
 3. In the **...** menu, click on "Start"
 
 The instance will restart. 
 
 ## Turning the instance off again
-The instance incurs costs while it is running. When the task is done, check with supervisor, and turn it off.
+The instance incurs costs while it is running. When the task is done (and nobody else is using it - check around!) turn it off.
+1. Do not simply click on "Shutdown" in the Windows menu, that doesn't actually stop it.
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
    - `Username: your CAC ID` (usually Cornell NetID)
@@ -48,7 +43,6 @@ The instance incurs costs while it is running. When the task is done, check with
 2. go to INSTANCES 
 3. select the instance, and under "actions" click on "Stop". 
 
-Do not stop an instance if the project is not done, since all the data will be lost. Try not to leave an instance on but idle for too long.
 
 ## Logging onto the new instance 
 In the Eucalyptus Dashboard
@@ -68,7 +62,9 @@ On your computer:
 1. Do the replication
 NOTE:
 1. There's a bug with Git on Shared filesystems. While you can run software on the shared drive across all CISER nodes, including this instance (i.e., the U: drive), any Git action will fail using the command line tools.
-2. As a workaround, you can go into "This PC" -> "C" -> "Users" -> (NetID) -> "Documents" and clone the repository there. However, BEWARE that this will be wiped if you STOP the machine. 
+2. As a workaround, you can do one of two things:
+  - on the instance, go into "This PC" -> "C" -> "Users" -> (NetID) -> "Documents" and clone the repository there. However, BEWARE that this will be wiped if you delete the instance! Be sure to commit everything again before leaving.
+  - you can do all Git actions on the regular CISER nodes (e.g., rsch101.ciserrsch.cornell.edu), such as cloning, committing, and pushing, as long as you do it all on the U: drive.
 
 
 
