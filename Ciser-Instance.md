@@ -5,6 +5,8 @@ These are instructions for creating, running and managing a specific CISER insta
 - Make sure to have a working CISER ACCOUNT 
 - You need Microsoft Remote Desktop installed.
 
+## Some basics
+An 'instance' is like a computer, except in the cloud. You should first check if there is a useful instance that somebody has used in the past, you might be able to re-use it. If so, go to [Restart an instance](#restart-an-instance), otherwise continue to [Setting up the Virtual CISER instance](#setting-up-the-virtual-ciser-instance).
 ## Setting up the Virtual CISER instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
@@ -17,16 +19,25 @@ These are instructions for creating, running and managing a specific CISER insta
 6. Select the type of instance that the paper requires. Normally, you would just select the smallest (m1.small).
    Name it. Press "next".
 7. Select the key that you previously created; select the default security group; ignore "role".
+8. Give the instance a MEANINGFUL name (e.g., Matlab-w-Dynare)
 8. Launch the instance.
-9. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
-10. Allocate Elastic IP Address, allocate 1 address.
-11. Under actions, select "Associate with Instance" and select the appropriate instance.
+
 ## Pausing the instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
    - `Username: your CAC ID` (usually Cornell NetID)
    - `Password: your CAC password` (not NetID password, not CISER password...)
 2. DO SOMETHING [TBD]
+
+## Restart an instance
+1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
+   - `Account: ciser0029`
+   - `Username: your CAC ID` (usually Cornell NetID)
+   - `Password: your CAC password` (not NetID password, not CISER password...)
+2. Go to "Stopped instances"
+3. In the **...** menu, click on "Start"
+
+The instance will restart. 
 
 ## Turning the instance off again
 The instance incurs costs while it is running. When the task is done, check with supervisor, and turn it off.
@@ -40,6 +51,11 @@ The instance incurs costs while it is running. When the task is done, check with
 Do not stop an instance if the project is not done, since all the data will be lost. Try not to leave an instance on but idle for too long.
 
 ## Logging onto the new instance 
+In the Eucalyptus Dashboard
+9. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
+10. Allocate Elastic IP Address, allocate 1 address.
+11. Under actions, select "Associate with Instance" and select the appropriate instance.
+On your computer:
 1. Open Microsoft Remote Desktop.
 1. Click on "New"
 1. Connection name: same as the instance name
