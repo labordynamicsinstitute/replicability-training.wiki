@@ -37,14 +37,14 @@ The instance incurs costs while it is running. When the task is done, check with
 Do not stop an instance if the project is not done, since all the data will be lost. Try not to leave an instance on but idle for too long.
 
 ## Logging onto the new instance 
-12. Open Microsoft Remote Desktop.
-13. Click on "New"
-14. Connection name: same as the instance name
+1. Open Microsoft Remote Desktop.
+1. Click on "New"
+1. Connection name: same as the instance name
     IP: add the elastic IP previously created
     Username: netID
     Password: your usual CISER password.
-15. Connect.
-16. Install the software
+1. Connect.
+1. Install the software
 
 
 
