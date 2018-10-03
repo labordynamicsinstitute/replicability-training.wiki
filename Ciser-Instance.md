@@ -60,7 +60,7 @@ On your computer:
 1. Click on "New"
 1. Connection name: same as the instance name
    * IP: add the elastic IP previously created
-   *     `Username: netID`
+   *     `Username: ciserrsch\netID`
    *     `Password: your usual CISER password.`
 1. Connect.
 1. Install the software
