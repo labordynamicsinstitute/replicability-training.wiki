@@ -1,9 +1,12 @@
 These are instructions for creating, running and managing a specific CISER instance. This is to be used only for replications that require additional software to be installed (and that software is not available on the regular version of CISER).
 
-If you are working from home (or off-campus), make sure to install and run the Cornell VPN. You can find instructions on how to do that here: [https://it.cornell.edu/cuvpn](https://it.cornell.edu/cuvpn)
+## Pre-requisites
+- If you are working from home (or off-campus), make sure to install and run the Cornell VPN. You can find instructions on how to do that here: [https://it.cornell.edu/cuvpn](https://it.cornell.edu/cuvpn)
+- Make sure to have a working CISER ACCOUNT 
+- You need Microsoft Remote Desktop installed.
 
-1. Make sure to have a working CISER ACCOUNT and Microsoft Remote Desktop installed.
-2. Go to: euca44.cac.cornell.edu
+## Setting up the Virtual CISER instance
+1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    Account: ciser0029
    Username: your Cornell NetID
 3. On the left under NETWORK & SECURITY, click on "Key Pairs" and create a new pair
@@ -17,13 +20,31 @@ If you are working from home (or off-campus), make sure to install and run the C
 9. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
 10. Allocate Elastic IP Address, allocate 1 address.
 11. Under actions, select "Associate with Instance" and select the appropriate instance.
+## Pausing the instance
+1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
+   Account: ciser0029
+   Username: your Cornell NetID
+2. DO SOMETHING [TBD]
+
+## Turning the instance off again
+The instance incurs costs while it is running. When the task is done, check with supervisor, and turn it off.
+1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
+   Account: ciser0029
+   Username: your Cornell NetID
+2. go to INSTANCES 
+3. select the instance, and under "actions" click on "Stop". 
+
+Do not stop an instance if the project is not done, since all the data will be lost. Try not to leave an instance on but idle for too long.
+
+## Logging onto the new instance 
 12. Open Microsoft Remote Desktop.
 13. Click on "New"
 14. Connection name: same as the instance name
     IP: add the elastic IP previously created
     Username: netID
-    Password: your usual Ciser password.
+    Password: your usual CISER password.
 15. Connect.
+16. Install the software
 
-Note: running the instances costs money. Whenever a project is done, go to INSTANCES on Eucalyptus, select the instance, and under "actions" click on "Stop". Do not stop an instance if the project is not done, since all the data will be lost. Try not to leave an instance on but idle for too long.
+
 
