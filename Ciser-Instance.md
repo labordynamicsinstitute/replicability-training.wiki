@@ -8,7 +8,8 @@ These are instructions for creating, running and managing a specific CISER insta
 ## Setting up the Virtual CISER instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
-   - `Username: your Cornell NetID`
+   - `Username: your CAC ID` (usually Cornell NetID)
+   - `Password: your CAC password` (not NetID password, not CISER password...)
 3. On the left under NETWORK & SECURITY, click on "Key Pairs" and create a new pair
 >   Name: netID_key
 4. On the left under INSTANCES, launch new instance
@@ -23,14 +24,16 @@ These are instructions for creating, running and managing a specific CISER insta
 ## Pausing the instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
-   - `Username: your Cornell NetID`
+   - `Username: your CAC ID` (usually Cornell NetID)
+   - `Password: your CAC password` (not NetID password, not CISER password...)
 2. DO SOMETHING [TBD]
 
 ## Turning the instance off again
 The instance incurs costs while it is running. When the task is done, check with supervisor, and turn it off.
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
-   - `Username: your Cornell NetID`
+   - `Username: your CAC ID` (usually Cornell NetID)
+   - `Password: your CAC password` (not NetID password, not CISER password...)
 2. go to INSTANCES 
 3. select the instance, and under "actions" click on "Stop". 
 
