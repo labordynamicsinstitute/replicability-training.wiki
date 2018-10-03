@@ -3,5 +3,9 @@ Whether on a private computer or a CISER custom instance, you may need to instal
 ## Common / general
 - [Atom editor](https://github.com/atom/atom/releases/latest/)
 
+
 ## Common / statistical
 - [Dynare](http://www.dynare.org/download/dynare-stable)
+
+## Windows
+- [Git!](https://git-scm.com/download/win)
