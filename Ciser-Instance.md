@@ -7,8 +7,8 @@ These are instructions for creating, running and managing a specific CISER insta
 
 ## Setting up the Virtual CISER instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
-> Account: ciser0029
->    Username: your Cornell NetID
+   - `Account: ciser0029`
+   - `Username: your Cornell NetID`
 3. On the left under NETWORK & SECURITY, click on "Key Pairs" and create a new pair
 >   Name: netID_key
 4. On the left under INSTANCES, launch new instance
@@ -22,15 +22,15 @@ These are instructions for creating, running and managing a specific CISER insta
 11. Under actions, select "Associate with Instance" and select the appropriate instance.
 ## Pausing the instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
->   Account: ciser0029
->   Username: your Cornell NetID
+   - `Account: ciser0029`
+   - `Username: your Cornell NetID`
 2. DO SOMETHING [TBD]
 
 ## Turning the instance off again
 The instance incurs costs while it is running. When the task is done, check with supervisor, and turn it off.
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
->   Account: ciser0029
->   Username: your Cornell NetID
+   - `Account: ciser0029`
+   - `Username: your Cornell NetID`
 2. go to INSTANCES 
 3. select the instance, and under "actions" click on "Stop". 
 
@@ -40,9 +40,9 @@ Do not stop an instance if the project is not done, since all the data will be l
 1. Open Microsoft Remote Desktop.
 1. Click on "New"
 1. Connection name: same as the instance name
-    IP: add the elastic IP previously created
-    Username: netID
-    Password: your usual CISER password.
+   * IP: add the elastic IP previously created
+   *     `Username: netID`
+   *     `Password: your usual CISER password.`
 1. Connect.
 1. Install the software
 
