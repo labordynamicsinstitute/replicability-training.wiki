@@ -65,6 +65,10 @@ On your computer:
    *     `Password: your usual CISER password.`
 1. Connect.
 1. Install the software
+1. Do the replication
+NOTE:
+1. There's a bug with Git on Shared filesystems. While you can run software on the shared drive across all CISER nodes, including this instance (i.e., the U: drive), any Git action will fail using the command line tools.
+2. As a workaround, you can go into "This PC" -> "Documents" and clone the repository there. However, BEWARE that this will be wiped if you STOP the machine. 
 
 
 
