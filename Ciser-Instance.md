@@ -12,7 +12,7 @@ An 'instance' is like a computer, except in the cloud. You should first check if
    - `Account: ciser0029`
    - `Username: your CAC ID` (usually Cornell NetID)
    - `Password: your CAC password` (not NetID password, not CISER password...)
-3. On the left under NETWORK & SECURITY, click on "Key Pairs" and create a new pair
+3. [May not be needed] On the left under NETWORK & SECURITY, click on "Key Pairs" and create a new pair
 >   Name: netID_key
 4. On the left under INSTANCES, launch new instance
 5. When selecting the image to build the new server, select the image starting with "CISER_" 
