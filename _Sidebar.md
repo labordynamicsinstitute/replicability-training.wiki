@@ -1,16 +1,16 @@
-[Home](https://github.com/labordynamicsinstitute/replicability-training/wiki/Home.md)
-- [Help-and-FAQ's](https://github.com/labordynamicsinstitute/replicability-training/wiki/Help-and-FAQ's.md)
+[Home](https://github.com/labordynamicsinstitute/replicability-training/wiki/Home)
+- [Help-and-FAQ's](https://github.com/labordynamicsinstitute/replicability-training/wiki/Help-and-FAQ's)
 - Tips
-  - [Matlab-Tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/Matlab-Tips.md)
-  - [R-tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/R-tips.md)
-  - [SAS-tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/SAS-tips.md)
-  - [Stata-Tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/Stata-Tips.md)
+  - [Matlab-Tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/Matlab-Tips)
+  - [R-tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/R-tips)
+  - [SAS-tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/SAS-tips)
+  - [Stata-Tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/Stata-Tips)
 - Questionnaires
-  - [Questionnaires](https://github.com/labordynamicsinstitute/replicability-training/wiki/Questionnaires.md)
+  - [Questionnaires](https://github.com/labordynamicsinstitute/replicability-training/wiki/Questionnaires)
 - Definitions
-  - [Research-outputs](https://github.com/labordynamicsinstitute/replicability-training/wiki/Research-outputs.md)
-  - [Data-flow](https://github.com/labordynamicsinstitute/replicability-training/wiki/Data-flow.md)
+  - [Research-outputs](https://github.com/labordynamicsinstitute/replicability-training/wiki/Research-outputs)
+  - [Data-flow](https://github.com/labordynamicsinstitute/replicability-training/wiki/Data-flow)
 - Technical issues
-  - [Cloning-and-pushing-to-Bitbucket-on-CISER](https://github.com/labordynamicsinstitute/replicability-training/wiki/Cloning-and-pushing-to-Bitbucket-on-CISER.md)
+  - [Cloning-and-pushing-to-Bitbucket-on-CISER](https://github.com/labordynamicsinstitute/replicability-training/wiki/Cloning-and-pushing-to-Bitbucket-on-CISER)
 - Appendix
-  - [Ciser-Instance](https://github.com/labordynamicsinstitute/replicability-training/wiki/Ciser-Instance.md)
+  - [Ciser-Instance](https://github.com/labordynamicsinstitute/replicability-training/wiki/Ciser-Instance)
