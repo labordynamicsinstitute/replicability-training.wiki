@@ -1,5 +1,8 @@
 [Home](https://github.com/labordynamicsinstitute/replicability-training/wiki/Home)
 - [Help-and-FAQ's](https://github.com/labordynamicsinstitute/replicability-training/wiki/Help-and-FAQ's)
+- Training
+  - [Fall 2018](https://github.com/labordynamicsinstitute/replicability-training/blob/master/Fall2018/Training%20Fall%202018.md)
+  - [General](https://github.com/labordynamicsinstitute/replicability-training/wiki/Training-newbie)
 - Tips
   - [Matlab-Tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/Matlab-Tips)
   - [R-tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/R-tips)
@@ -15,7 +18,9 @@
   - [Setting up a repository](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting-up-a-repository)
   - [Populating repository for replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Populating_repository_for_replication)
   - [Prepare and run replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Prepare_and_run_replication)
+  - [Logging on to CISER](https://ciser.cornell.edu/computing/computing-help/how-to-login/)
   - [Cloning and pushing to Bitbucket on CISER](https://github.com/labordynamicsinstitute/replicability-training/wiki/Cloning-and-pushing-to-Bitbucket-on-CISER)
+  - [Git errors](https://github.com/labordynamicsinstitute/replicability-training/wiki/Git-errors)
 - Appendix
   - [Creating a CISER-Instance](https://github.com/labordynamicsinstitute/replicability-training/wiki/Ciser-Instance)
   - [Installing Software](https://github.com/labordynamicsinstitute/replicability-training/wiki/Installing-Software)
