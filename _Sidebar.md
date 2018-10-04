@@ -8,11 +8,14 @@
 - Questionnaires
   - [Questionnaires](https://github.com/labordynamicsinstitute/replicability-training/wiki/Questionnaires)
 - Definitions
-  - [Research-outputs](https://github.com/labordynamicsinstitute/replicability-training/wiki/Research-outputs)
-  - [Data-flow](https://github.com/labordynamicsinstitute/replicability-training/wiki/Data-flow)
+  - [Research outputs](https://github.com/labordynamicsinstitute/replicability-training/wiki/Research-outputs)
+  - [Data flow](https://github.com/labordynamicsinstitute/replicability-training/wiki/Data-flow)
 - Technical issues
-  - [Setting-up-a-repository](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting-up-a-repository)
-  - [Cloning-and-pushing-to-Bitbucket-on-CISER](https://github.com/labordynamicsinstitute/replicability-training/wiki/Cloning-and-pushing-to-Bitbucket-on-CISER)
+  - [Setting up Git](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting_up_git)
+  - [Setting up a repository](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting-up-a-repository)
+  - [Populating repository for replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Populating_repository_for_replication)
+  - [Prepare and run replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Prepare_and_run_replication)
+  - [Cloning and pushing to Bitbucket on CISER](https://github.com/labordynamicsinstitute/replicability-training/wiki/Cloning-and-pushing-to-Bitbucket-on-CISER)
 - Appendix
-  - [Ciser-Instance](https://github.com/labordynamicsinstitute/replicability-training/wiki/Ciser-Instance)
+  - [Creating a CISER-Instance](https://github.com/labordynamicsinstitute/replicability-training/wiki/Ciser-Instance)
   - [Installing Software](https://github.com/labordynamicsinstitute/replicability-training/wiki/Installing-Software)
