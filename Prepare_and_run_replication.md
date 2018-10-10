@@ -6,16 +6,18 @@ Note: don’t forget to create a `config.do` to create the basepath:
 -   create a configuration file with the following names
 
     -   Stata: `config.do`
-
     -   R:     `config.R`
+    - Matlab:  `config.m`
 
 -   Any base path should be added here, as a
     programming-language-specific macro variable:
 
 ```
   Stata: global basepath "/path/to/base/directory";
-  R:     basepath <- "/path/to/base/directory"
+  R:     basepath <- file.path("path","to","base","directory")
+  Matlab: (NEED EXAMPLE)
 ```
+> For Stata, remember to use forward slashes ("/"), even on Windows. The R function [`file.path()`](https://stat.ethz.ch/R-manual/R-devel/library/base/html/file.path.html)  will do this automatically.
 
 -   Check if the author's programs create a logfile. If not, add sample
     code to create such a logfile to the "config" file (the template
@@ -28,15 +30,26 @@ Note: don’t forget to create a `config.do` to create the basepath:
         log using "logfile_`cdate'.log", replace text
 ```
 -   In the author's programs, as you work your way through, add lines
-    that call the config file, and modify any paths for files being
+    that call the config file, and modify (global search-and-replace) any paths for files being
     read to where they can be found on your replication system, using
     BASEPATH as a replacement for the greatest part of the filepath.
 - Example:
-  -   Stata:
+  -   Stata: The lines
+```
+      use "C:\Documents\Author\data\thisfile.dta"
+```
+becomes
 ```
       do "config.do"
-      global myfile "\${basepath}/data/thisfile.csv"
-
+      use "\${basepath}/data/thisfile.dta"
+```
+  - R :
+```
+      source("config.R",echo=TRUE)
+```
+  - Matlab :
+```
+      NEED EXAMPLE
 ```
 - Commit all the changes you made to make the code work:
 Example of commands::
