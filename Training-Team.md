@@ -13,13 +13,13 @@ You may find that
 In that case, you are done. Fill out the assignment fields appropriately. Otherwise, go on.
 
 If  the article is replicable in principle, by you, you should then proceed to the actual replication. We will be using Bitbucket for all further work.
-  - [Setting up a repository](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting-up-a-repository)
+  - [Setting up a repository](Setting-up-a-repository-on-Bitbucket)
 You can do all of the preparatory work on your own laptop (if you wish)
-  - [Populating repository for replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Populating_repository_for_replication)
+  - [Populating repository for replication](Populating_repository_for_replication)
 However, running the replication often means using software you do not have. That's where CISER comes in.
   - [Logging on to CISER](https://ciser.cornell.edu/computing/computing-help/how-to-login/)
-  - [Prepare and run replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Prepare_and_run_replication)
-  - [Cloning and pushing to Bitbucket on CISER](https://github.com/labordynamicsinstitute/replicability-training/wiki/Cloning-and-pushing-to-Bitbucket-on-CISER)
+  - [Prepare and run replication](Prepare_and_run_replication)
+  - [Cloning and pushing to Bitbucket on CISER](Cloning-and-pushing-to-Bitbucket-on-CISER)
 
 Once you are done, do not forget to fill out the exit questionnaire:
 
