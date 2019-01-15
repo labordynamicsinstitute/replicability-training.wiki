@@ -16,7 +16,7 @@ Follow the instructions at
 For hands-on, make the following adaptations:
 
 -   Instead of project.tar.gz use
-   [*https://www.aeaweb.org/aej/app/data/0602/2012-0292\_data.zip*](https://www.aeaweb.org/aej/app/data/0602/2012-0292_data.zip)
+   [*https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS*](https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS)
 
 -   Unzip it in a folder of your choice
 
