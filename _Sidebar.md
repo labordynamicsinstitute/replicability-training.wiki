@@ -15,7 +15,7 @@
   - [Data flow](https://github.com/labordynamicsinstitute/replicability-training/wiki/Data-flow)
 - Technical issues
   - [Setting up Git](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting_up_git)
-  - [Setting up a repository](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting-up-a-repository)
+  - [Setting up a repository](https://github.com/labordynamicsinstitute/replicability-training/wiki/Setting-up-a-repository-on-Bitbucket)
   - [Populating repository for replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Populating_repository_for_replication)
   - [Prepare and run replication](https://github.com/labordynamicsinstitute/replicability-training/wiki/Prepare_and_run_replication)
   - [Logging on to CISER](https://ciser.cornell.edu/computing/computing-help/how-to-login/)
