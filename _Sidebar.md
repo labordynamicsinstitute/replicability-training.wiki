@@ -22,6 +22,6 @@
   - [Cloning and pushing to Bitbucket on CISER](https://github.com/labordynamicsinstitute/replicability-training/wiki/Cloning-and-pushing-to-Bitbucket-on-CISER)
   - [Git errors](https://github.com/labordynamicsinstitute/replicability-training/wiki/Git-errors)
 - Appendix
-  - [Creating a CISER Custom Red Cloud Machine](https://github.com/labordynamicsinstitute/replicability-training/wiki/Ciser-Instance)
+  - [Creating a CISER Custom Red Cloud Machine](https://github.com/labordynamicsinstitute/replicability-training/wiki/Creating-a-Ciser-Custom-Red-Cloud-Machine)
   - [Connecting to a CISER Custom Red Cloud Machine](https://github.com/labordynamicsinstitute/replicability-training/wiki/Connect-to-a-Ciser-Custom-Red-Cloud-Machine)
   - [Installing Software](https://github.com/labordynamicsinstitute/replicability-training/wiki/Installing-Software)
