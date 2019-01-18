@@ -10,6 +10,7 @@ In the Eucalyptus Dashboard
 1. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
 2. Allocate Elastic IP Address, allocate 1 address.
 3. Under actions, select "Associate with Instance" and select the appropriate instance.
+
 On your computer:
 4. Open Microsoft Remote Desktop.
 5. Click on "New"
