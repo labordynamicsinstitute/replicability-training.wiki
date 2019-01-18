@@ -6,12 +6,13 @@ These are instructions for connecting to a specific CISER Custom Red Cloud Machi
 - You need Microsoft Remote Desktop installed.
 
 ## Logging onto the new instance 
-In the Eucalyptus Dashboard
+In the Eucalyptus Dashboard:
 1. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
 2. Allocate Elastic IP Address, allocate 1 address.
 3. Under actions, select "Associate with Instance" and select the appropriate instance.
 
 On your computer:
+
 4. Open Microsoft Remote Desktop.
 5. Click on "New"
 6. Connection name: same as the instance name
