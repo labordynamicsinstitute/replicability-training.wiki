@@ -44,27 +44,7 @@ The instance incurs costs while it is running. When the task is done (and nobody
 3. select the instance, and under "actions" click on "Stop". 
 
 
-## Logging onto the new instance 
-In the Eucalyptus Dashboard
-9. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
-10. Allocate Elastic IP Address, allocate 1 address.
-11. Under actions, select "Associate with Instance" and select the appropriate instance.
-On your computer:
-1. Open Microsoft Remote Desktop.
-1. Click on "New"
-1. Connection name: same as the instance name
-   * IP: add the elastic IP previously created
-1. Then enter user credentials (see also [CISER's page](https://ciser.cornell.edu/computing/computing-help/how-to-login/)
-   *     `Username: ciserrsch\netID`
-   *     `Password: your usual CISER password.`
-1. Connect.
-1. Install the software
-1. Do the replication
-NOTE:
-1. There's a bug with Git on Shared filesystems. While you can run software on the shared drive across all CISER nodes, including this instance (i.e., the U: drive), any Git action will fail using the command line tools.
-2. As a workaround, you can do one of two things:
-  - on the instance, go into "This PC" -> "C" -> "Users" -> (NetID) -> "Documents" and clone the repository there. However, BEWARE that this will be wiped if you delete the instance! Be sure to commit everything again before leaving.
-  - you can do all Git actions on the regular CISER nodes (e.g., rsch101.ciserrsch.cornell.edu), such as cloning, committing, and pushing, as long as you do it all on the U: drive.
+
 
 
 
