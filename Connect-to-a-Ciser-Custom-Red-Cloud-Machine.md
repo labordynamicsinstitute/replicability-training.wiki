@@ -1,5 +1,10 @@
 These are instructions for connecting to a specific CISER Custom Red Cloud Machine. This is to be used only for replications that require additional software to be installed (and that software is not available on the regular version of CISER).
 
+## Pre-requisites
+- If you are working from home (or off-campus), make sure to install and run the Cornell VPN. You can find instructions on how to do that here: [https://it.cornell.edu/cuvpn](https://it.cornell.edu/cuvpn)
+- Make sure to have a working CISER ACCOUNT 
+- You need Microsoft Remote Desktop installed.
+
 ## Logging onto the new instance 
 In the Eucalyptus Dashboard
 1. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
