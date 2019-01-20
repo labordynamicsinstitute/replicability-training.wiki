@@ -22,6 +22,12 @@ An 'instance' is like a computer, except in the cloud. You should first check if
 8. Give the instance a MEANINGFUL name (e.g., Matlab-w-Dynare)
 8. Launch the instance.
 
+## Allocate IP address
+In the Eucalyptus Dashboard:
+1. On the left, click on Elastic IP addresses under NETWORK & SECURITY. 
+2. Allocate Elastic IP Address, allocate 1 address.
+3. Under actions, select "Associate with Instance" and select the appropriate instance.
+
 ## Restart an instance
 1. Go to: [euca44.cac.cornell.edu](https://euca44.cac.cornell.edu)
    - `Account: ciser0029`
