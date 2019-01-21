@@ -15,7 +15,7 @@ Follow the instructions at
 [*https://git-scm.com/docs/gittutorial*](https://git-scm.com/docs/gittutorial).
 For hands-on, make the following adaptations:
 
--   Instead of project.tar.gz use
+-   The tutorial mentions `Assume you have a tarball project.tar.gz with your initial work.` Instead of project.tar.gz use
    [*https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS*](https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS) (from https://doi.org/10.1257/mac.20150153)
 
 -   Unzip it in a folder of your choice
