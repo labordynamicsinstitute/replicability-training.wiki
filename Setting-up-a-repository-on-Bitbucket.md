@@ -10,7 +10,7 @@ For each Paper, create a new repository, unless one already exists:
 -   Repository name should be "\[journal\]-\[doi\]-\[userid\]", where
 
     -   "\[journal\]" may be "aej-applied", "aer", "aej-macro" etc.
-    -   "\[doi\]" will be "10.1257-app.6.2.152"
+    -   "\[doi\]" will be something like "10.1257-app.6.2.152"
     -   "\[userid\]" is your NetID (if you are at Cornell)
     -   (replace all spaces and "/" with "-")
     - putting it all together: "**aej-macro-10.1257-app.6.2.152-fs379**"
