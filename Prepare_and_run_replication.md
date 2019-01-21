@@ -64,6 +64,8 @@ Example of commands::
 ```
     git status
     git add *log
+    git add programs/table1.do
+    git add programs/figure10.do
     git commit -m "All the changes I made to make the code work on the system"
 ```
 - Also: Important to keep note in [REPLICATION.md](https://github.com/AEADataEditor/replication-template/blob/master/REPLICATION.md) about whether you change
