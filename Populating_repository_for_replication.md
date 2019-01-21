@@ -76,4 +76,4 @@ https://fs379@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152-fs37
    git commit -m 'Initial commit of article replication materials'
 ```
 
--   You are now set up to start assessing and replicating this article!
+-   You are now set up to [start assessing and replicating this article](Prepare_and_run_replication)!
