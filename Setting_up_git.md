@@ -24,3 +24,7 @@ For hands-on, make the following adaptations:
      terminal window, where path/to/folder is the path to the folder
 
 -   Put the folder under version control using `git init`
+
+- Follow the examples in the Tutorial. 
+
+> Note: this is only to gain some experience with git. Once you are done experimenting, you can delete the entire directory again.
