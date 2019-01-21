@@ -28,3 +28,5 @@ For hands-on, make the following adaptations:
 - Follow the examples in the Tutorial. 
 
 > Note: this is only to gain some experience with git. Once you are done experimenting, you can delete the entire directory again.
+
+Once you are comfortable, you should proceed to a real test. See [the start of the workflow here](Setting-up-a-repository-on-Bitbucket).
