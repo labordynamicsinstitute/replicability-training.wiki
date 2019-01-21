@@ -1,7 +1,12 @@
 Prepare and run the replication
 -------------------------------------
 
-Note: don’t forget to create a `config.do` to create the basepath:
+- Read the README that each replication archive should include. 
+- Then Inspect the replication archive's programs. 
+- Follow the instructions in either one of those. 
+
+## Config file
+It may be useful to  create a config file, for instance to define the basepath (see the [example in the template](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do)):
 
 -   create a configuration file with the following names
 
@@ -25,9 +30,10 @@ Note: don’t forget to create a `config.do` to create the basepath:
   -  Stata:
 
 ```
+        local pwd : pwd
         local c_date = c(current_date)\
         local cdate = subinstr("`c_date'", " ", "_", .)\
-        log using "logfile_`cdate'.log", replace text
+        log using "`pwd`/logfile_`cdate'.log", replace text
 ```
 -   In the author's programs, as you work your way through, add lines
     that call the config file, and modify (global search-and-replace) any paths for files being
@@ -41,7 +47,7 @@ Note: don’t forget to create a `config.do` to create the basepath:
 becomes
 ```
       do "config.do"
-      use "\${basepath}/data/thisfile.dta"
+      use "${basepath}/data/thisfile.dta"
 ```
   - R :
 ```
@@ -58,7 +64,8 @@ Example of commands::
     git add *log
     git commit -m "All the changes I made to make the code work on the system"
 ```
-- Also: Important to keep note in REPLICATION.txt about whether you change
+- Also: Important to keep note in REPLICATION.md about whether you change
 the directory, or any issue/progress you make on the replication.
 
+# Once you are done
 - Fill out the exit questionnaire
