@@ -17,3 +17,5 @@ For each Paper, create a new repository, unless one already exists:
 
 -   Keep the other settings (in particular, keep this a
 **private** repository).
+
+Go to the [next step](Populating_repository_for_replication).
