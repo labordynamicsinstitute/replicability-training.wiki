@@ -35,6 +35,8 @@ It may be useful to  create a config file, for instance to define the basepath (
         local cdate = subinstr("`c_date'", " ", "_", .)\
         log using "`pwd`/logfile_`cdate'.log", replace text
 ```
+# The replication itself
+- Continue to follow instructions in the README or the main program.
 -   In the author's programs, as you work your way through, add lines
     that call the config file, and modify (global search-and-replace) any paths for files being
     read to where they can be found on your replication system, using
@@ -64,7 +66,7 @@ Example of commands::
     git add *log
     git commit -m "All the changes I made to make the code work on the system"
 ```
-- Also: Important to keep note in REPLICATION.md about whether you change
+- Also: Important to keep note in [REPLICATION.md](https://github.com/AEADataEditor/replication-template/blob/master/REPLICATION.md) about whether you change
 the directory, or any issue/progress you make on the replication.
 
 # Once you are done
