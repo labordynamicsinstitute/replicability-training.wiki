@@ -72,4 +72,4 @@ Example of commands::
 the directory, or any issue/progress you make on the replication.
 
 # Once you are done
-- Fill out the exit questionnaire
+- Fill out the [exit questionnaire](https://github.com/labordynamicsinstitute/replicability-training/wiki/Questionnaires)
