@@ -7,7 +7,7 @@ Your Cornell student email (CMail) is hosted on Google, you should be able to lo
 
 ## Alternatively, create one for a different email
 
-![Create account](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Bitbucket_Createyouraccount1.png)
+![Create account](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Bitbucket_Createyouraccount.png)
 
 ![Details for account](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Bitbucket_Createyouraccount2.png)
 
