@@ -1,7 +1,7 @@
 Prepare and run the replication
 -------------------------------------
 
-- You will need to [login to to CISER](https://ciser.cornell.edu/computing/computing-help/how-to-login/).
+- You will need to [login to CISER](https://ciser.cornell.edu/computing/computing-help/how-to-login/).
 - Read the README that each replication archive should include. 
 - Then Inspect the replication archive's programs. 
 - Follow the instructions in either one of those. 
