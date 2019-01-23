@@ -71,6 +71,24 @@ Example of commands::
 ```
 - Also: Important to keep note in [REPLICATION.md](https://github.com/AEADataEditor/replication-template/blob/master/REPLICATION.md) about whether you change
 the directory, or any issue/progress you make on the replication.
+# Capturing output
+Programs may generate output in a variety of formats. Typing 
+```
+git status
+```
+will show you any new files that were not previously there, or that were modified, after each program run.
 
+## Datasets
+Some programs generate datasets. You should treat those as any other datasets as well - i.e., if your instructions are to NOT save them, then don't.
+
+## Tables
+Tables may be output as `csv` files, Excel files, etc. You should `git add` these, as they are evidence of **your** replication, and your assessment in the REPLICATION.md.
+
+## Figures 
+Figures may be output in many ways, including on-screen only.
+- See if PDF, PNG, EPS, or JPEG are output by the program
+- If not, see if the on-screen display in the program (Stata, Matlab, etc.) has an option to save, and save in PNG or PDF format
+- If all else fails, do a screenshot, and save the screenshot (possibly cropped), with the name of the figure it is supposed to represent (e.g., `Figure1.png`). 
+- All figures should be `git add` and committed.
 # Once you are done
 - Fill out the [exit questionnaire](Prepare-the-Replication-report).
