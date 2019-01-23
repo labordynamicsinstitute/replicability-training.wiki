@@ -30,3 +30,7 @@ For hands-on, make the following adaptations:
 > Note: this is only to gain some experience with git. Once you are done experimenting, you can delete the entire directory again.
 
 Once you are comfortable, you should proceed to a real test. See [the start of the workflow here](Setting-up-a-repository-on-Bitbucket).
+
+The Entry and Exit Questionnaire for the Training are here:
+- [Entry Questionnaire](https://goo.gl/forms/SvKYC4nalDvFSyzh2)
+- [Exit Questionnaire](https://goo.gl/forms/hIa9c61N8byczkN52)
