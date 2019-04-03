@@ -5,6 +5,11 @@ These are instructions for creating, running and managing a specific CISER insta
 - Make sure to have a working CISER ACCOUNT 
 - You need Microsoft Remote Desktop installed.
 
+## Accessing the project
+- You will need to request access to the project on Red Cloud. You can do so [https://www.cac.cornell.edu/services/external/RequestCACid.aspx](here).
+- You will request an account under lv39_0002.
+- If you need additional assistance, contact Florio Arguillas.
+
 ## Some basics
 An 'instance' is like a computer, except in the cloud. You should first check if there is a useful instance that somebody has used in the past, you might be able to re-use it. If so, go to [Restart an instance](#restart-an-instance), otherwise continue to [Setting up the Virtual CISER instance](#setting-up-the-virtual-ciser-instance).
 ## Setting up the Virtual CISER instance
