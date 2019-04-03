@@ -6,7 +6,7 @@ These are instructions for creating, running and managing a specific CISER insta
 - You need Microsoft Remote Desktop installed.
 
 ## Accessing the project
-- You will need to request access to the project on Red Cloud. You can do so [https://www.cac.cornell.edu/services/external/RequestCACid.aspx](here).
+- You will need to request access to the project on Red Cloud. You can do so [here](https://www.cac.cornell.edu/services/external/RequestCACid.aspx).
 - You will request an account under lv39_0002.
 - If you need additional assistance, contact Florio Arguillas.
 
