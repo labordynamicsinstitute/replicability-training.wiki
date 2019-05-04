@@ -5,23 +5,25 @@ These are instructions for connecting to a specific CISER Custom Red Cloud Machi
 - Make sure to have a working CISER ACCOUNT 
 - You need Microsoft Remote Desktop installed.
 
+## Important information for replicators
+The process of your replication will be a bit different when you need to use the CISER Custom Red Cloud Machine. 
+   - First assess which parts of the code require additional software beyond Matlab, Stata, etc.
+   - Use your existing CISER account (or personal computer) to run ALL programs and code that DO NOT require extra software
+   - Once you are sure that only the remaining parts of the replication require additional software, then follow the instructions below for connecting to the custom CISER machine
+   - :rotating_light: Be sure to notify your supervisor when you first log in to the custom CISER and as soon as you log off of it. Be efficient with your time using this machine because LDI is charged for use of it. 
 
-## Logging onto the new instance
-On your computer:
+## Logging onto the CISER Custom Red Cloud Machine
+You will access the custom machine the same way you do CISER, but with one change
+1. Open the remote desktop application you use for accessing CISER
+2. Under Computer type the following IP address: 128.84.8.130
+3. Under User name Type ciserrsch\abc123_RS (use your ciserrsch login name)
+4. Press Connect
 
-1. Open Microsoft Remote Desktop.
-2. Click on "New"
-3. Connection name: same as the instance name
-   * IP: add the elastic IP previously created
-4. Then enter user credentials (see also [CISER's page](https://ciser.cornell.edu/computing/computing-help/how-to-login/)
-   *     `Username: ciserrsch\netID`
-   *     `Password: your usual CISER password.`
-5. Connect.
-6. Install the software
-7. Do the replication
+## Software that has already been installed by LDI
+- [Dynare](https://www.dynare.org/)
 
+## [Old]
 NOTE:
-
 1. There's a bug with Git on Shared filesystems. While you can run software on the shared drive across all CISER nodes, including this instance (i.e., the U: drive), any Git action will fail using the command line tools.
 2. As a workaround, you can do one of two things:
   - on the instance, go into "This PC" -> "C" -> "Users" -> (NetID) -> "Documents" and clone the repository there. However, BEWARE that this will be wiped if you delete the instance! Be sure to commit everything again before leaving.
