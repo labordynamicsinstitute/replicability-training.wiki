@@ -47,7 +47,7 @@ An 'instance' is like a computer, except in the cloud. You should first check if
 ## Accessing
 You will access the custom machine the same way you do CISER, but with one change
 1. Find the IP address listed on Red Cloud Instances page
-2. Open Microsoft Remote Desktop
+2. Open the remote desktop application you use for accessing CISER
 3. Under Computer type in the IP address found above: 128.84.8.xxx
 4. Under User name Type ciserrsch\abc123_RS (use your ciserrsch login name)
 5. Press Connect
