@@ -19,9 +19,9 @@ An 'instance' is like a computer, except in the cloud. You should first check if
    - `Username: your CAC ID` (usually Cornell NetID)
    - `Password: your CAC password` (not NetID password, not CISER password...)
 2. From the Dashboard make sure you select our project (ciser_0029) in the upper right hand corner
-3. [May not be needed] In the menu on the top left, select Key Pairs and create a new key pair
-   - Name: netID_key
-   - More [info on key pairs](https://www.cac.cornell.edu/wiki/index.php?title=OpenStack#Key_Pairs)
+3. ~~[May not be needed] In the menu on the top left, select Key Pairs and create a new key pair~~
+   - ~~Name: netID_key~~
+   - ~~More [info on key pairs](https://www.cac.cornell.edu/wiki/index.php?title=OpenStack#Key_Pairs)~~
 4. From the Dashboard, select the Compute tab in the top left then the Images menu
 5. Scroll down until you find CISERImage you want (either CISERimage1 or CISERimage2), then click Launch 
 6. A pop up window will appear. Fill in the following information:
