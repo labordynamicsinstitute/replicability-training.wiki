@@ -1,9 +1,8 @@
+> This page is ONLY relevant for LDI Administrators - Replicators can ignore!
+
 These are instructions for creating, running and managing a specific CISER instance. This is to be used only for replications that require additional software to be installed (and that software is not available on the regular version of CISER).
 
-## Pre-requisites
-- If you are working from home (or off-campus), make sure to install and run the Cornell VPN. You can find instructions on how to do that here: [https://it.cornell.edu/cuvpn](https://it.cornell.edu/cuvpn)
-- Make sure to have a working CISER ACCOUNT 
-- You need Microsoft Remote Desktop installed.
+
 
 ## Accessing the project
 - You will need to request access to the project on Red Cloud. You can do so [here](https://www.cac.cornell.edu/services/external/RequestCACid.aspx).
@@ -44,13 +43,6 @@ An 'instance' is like a computer, except in the cloud. You should first check if
    - Wait 5-10 minutes for this to work. If the console window looks like a normal CISER landing page, then you have successfully created your instance. 
    - If instead you get an error message, then you need to delete this instance and start over.
 
-## Accessing
-You will access the custom machine the same way you do CISER, but with one change
-1. Find the IP address listed on Red Cloud Instances page
-2. Open the remote desktop application you use for accessing CISER
-3. Under Computer type in the IP address found above: 128.84.8.xxx
-4. Under User name Type ciserrsch\abc123_RS (use your ciserrsch login name)
-5. Press Connect
 
 ## Stopping and Starting an Instance
 It is very important to monitor activity on the custom Red Cloud machine because LDI is charged for its use.
@@ -60,3 +52,7 @@ It is very important to monitor activity on the custom Red Cloud machine because
    - See Important States at https://www.cac.cornell.edu/wiki/index.php?title=OpenStack#Instance_States for a description of the States and Operations to transition between states.
 2. Starting 
    - Go to Instances, go to your instance you want to start, and select Start Instance under action menu
+
+## Accessing
+For access, see [Connect-to-a-CISER-Custom-Red-Cloud-Machine](Connect-to-a-CISER-Custom-Red-Cloud-Machine).
+
