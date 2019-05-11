@@ -15,12 +15,18 @@ The process of your replication will be a bit different when you need to use the
 ## Logging onto the CISER Custom Red Cloud Machine
 You will access the custom machine the same way you do CISER, but with one change
 1. Open the remote desktop application you use for accessing CISER
-2. Under Computer type the following IP address: 128.84.8.130
-3. Under User name Type ciserrsch\abc123_RS (use your ciserrsch login name)
+2. Under Computer, type the following IP address: (see IP address below, e.g. `128.84.8.xxx`)
+3. Under User name, Type `ciserrsch\abc123_RS` (use your `ciserrsch` login name)
 4. Press Connect
 
-## Software that has already been installed by LDI
-- [Dynare](https://www.dynare.org/)
+## Software and Machines 
+Machines have all the software usually installed on CISER images. In addition, the following software is installed to satisfy some use cases:
+
+| Software | 128.84.8.130  |
+|----------|---------------|
+| [Dynare](https://www.dynare.org/) | x |
+| Sourcetree - a Git client for Bitbucket | x |
+| VS Code - a text/code editor similar to Atom | x |
 
 ## [Old]
 NOTE:
