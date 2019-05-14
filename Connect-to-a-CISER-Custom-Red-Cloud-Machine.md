@@ -14,10 +14,11 @@ The process of your replication will be a bit different when you need to use the
 
 ## Logging onto the CISER Custom Red Cloud Machine
 You will access the custom machine the same way you do CISER, but with one change
-1. Open the remote desktop application you use for accessing CISER
-2. Under Computer, type the following IP address: (see IP address below, e.g. `128.84.8.xxx`)
-3. Under User name, Type `ciserrsch\abc123_RS` (use your `ciserrsch` login name)
-4. Press Connect
+1. If you are connecting via VPN, make sure your connection is active. If you are connecting from campus, proceed to the next step.
+2. Open the remote desktop application you use for accessing CISER
+3. Under Computer, type the following IP address: (see IP address below, e.g. `128.84.8.xxx`)
+4. Under User name, Type `ciserrsch\abc123_RS` (use your `ciserrsch` login name)
+5. Press Connect
 
 ## Software and Machines 
 Machines have all the software usually installed on CISER images. In addition, the following software is installed to satisfy some use cases:
