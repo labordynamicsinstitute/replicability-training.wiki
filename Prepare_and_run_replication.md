@@ -9,10 +9,10 @@ Prepare and run the replication
 ## Config file
 It may be useful to  create a config file, for instance to define the basepath (see the [example in the template](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do)):
 
--   create a configuration file with the following names
+-   Depending on the software being used, create a configuration file with the following names:
 
-    -   Stata: `config.do`
-    -   R:     `config.R`
+    - Stata: `config.do`
+    - R:     `config.R`
     - Matlab:  `config.m`
 
 -   Any base path should be added here, as a
