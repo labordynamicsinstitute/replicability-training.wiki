@@ -28,13 +28,18 @@ https://(netid)@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152.gi
   unzip -j *zip; rm *zip
 
 ```
-:warning: Delete any files from the template that you do not need
+:warning: Delete any files from the template that you do not need, including the README.md file.
 > For instance, the template contains a `template_config.R` for articles that use R. If your article does not use R, delete it.
+
+:warning: Rename any files
+> For instance, the template contains a `template_config.do`, which you should rename to `config.do` if you intend to use it.
 
 -   Add the **relevant** template files (and only those) to your repository:
 
 ```
-  git add *; git add .gitignore
+  git add config.do
+  git add REPLICATION.md
+  git add .gitignore
 
 ```
 -   Make sure you are in the correct directory before issuing the `git
@@ -42,8 +47,14 @@ https://(netid)@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152.gi
 
 -   If you type `git status`, your directory should now look like this:
 
-![]( https://github.com/labordynamicsinstitute/replicability-training/blob/master/Fall2018/media/image2.png)
+```
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
 
+      new file:   .gitignore
+      new file:   REPLICATION.md
+      new file:   config.do
+```
 -   You should now commit this initial set of files:
 ```
   git commit -m "Importing the template"
