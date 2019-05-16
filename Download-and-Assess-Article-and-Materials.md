@@ -6,4 +6,4 @@ Start by downloading the article, and the supplementary materials.
 - Read the README that normally is part of the supplementary articles.
 - Open up the entry questionnaire, and make notes on how you would fill it out.
 
-Then [proceed to the next step](Fill-out-Entry-Questionnaire).
+:arrow_forward: Then [fill out the entry questionnaire](Fill-out-Entry-Questionnaire).
