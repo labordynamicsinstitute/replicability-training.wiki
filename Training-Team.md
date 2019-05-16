@@ -1,6 +1,6 @@
 ## Team-specific steps
 You will be assigned articles that will require you to assess the article.
- - [Access articles and download materials](https://github.com/labordynamicsinstitute/replicability-training/wiki/Access-and-download)
+ - [Access articles and download materials](https://github.com/labordynamicsinstitute/replicability-training/wiki/Download-and-Assess-Article-and-Materials)
  - [Questionnaires](https://github.com/labordynamicsinstitute/replicability-training/wiki/Questionnaires)
 
 If you are uncertain how to fill out the questionnaire, mark the article as "Pending" in the assignment, and bring a detailed question to the weekly meeting (page number of article, possible fragment of code, etc.).
