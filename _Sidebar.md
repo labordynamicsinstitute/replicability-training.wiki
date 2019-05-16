@@ -1,7 +1,7 @@
 [Home](Home)
 - [Help-and-FAQ's](Help-and-FAQ's)
 - Training
-  - [Fall 2018](https://github.com/labordynamicsinstitute/replicability-training/blob/master/Fall2018/Training%20Fall%202018.md)
+  - [Summer 2019](https://github.com/labordynamicsinstitute/replicability-training/blob/master/Summer%202019/Training_Agenda.md)
   - [General](Training-newbie)
 - Tips
   - [Matlab-Tips](Matlab-Tips)
