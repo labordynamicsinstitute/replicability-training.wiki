@@ -14,7 +14,7 @@ Proceed as follows:
 -   In words:
 ```
   git clone
-https://fs379@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152-fs379.git
+https://fs379@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152.git
 ```
 -   You will now have a directory called "aej-applied-...". You should "enter" it (e.g., `cd aej-applied-...`)
 
