@@ -77,7 +77,7 @@ Changes to be committed:
 ```
   rm replication.zip
 ```
-
+- Edit `SRC.txt` and add the link you used to download the replication package
 -   You should now add and commit all program files, but ignore the data
    files! For instance, 
 ```
