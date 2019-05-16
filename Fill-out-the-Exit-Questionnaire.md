@@ -6,4 +6,4 @@ Last step:
 - Post-publication replication: Finish filling out the information in "Replication_List" on Google Drive.
 - Pre-publication replication: Mark the replication as complete on JIRA.
 
-Now you are done :tada:
+Now you are done! :tada:
