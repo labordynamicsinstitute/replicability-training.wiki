@@ -1,6 +1,6 @@
 Clone and populate the repository
 ---------------------------------
-> Note: the images below refer to a particular example. Your precise paraemters will be different. For instance, `fs379` will be replaced with your own netid or Bitbucket login.
+> Note: the images below refer to a particular example. Your precise parameters will be different. For instance, `fs379` will be replaced with your own netid or Bitbucket login.
 
 Proceed as follows:
 
