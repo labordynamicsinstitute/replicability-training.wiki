@@ -28,7 +28,7 @@ https://fs379@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152-fs37
   unzip -j *zip; rm *zip
 
 ```
-- :warning: Delete any files from the template that you do not need
+:warning: Delete any files from the template that you do not need
 > For instance, the template contains a config.R for articles that use R. If your article does not use R, delete it.
 
 -   Add the **relevant** template files (and only those) to your repository:
