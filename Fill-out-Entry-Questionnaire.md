@@ -2,4 +2,4 @@ Once you've read the article and the materials, and formed an opinion, fill out 
 - The link to the Entry Questionnaire will vary by project (pre or post-publication, or training), and will be communicated to you separately.
 - Checkout [frequent questions regarding the questionnaires](Questionnaires)
 
-Once you've filled it out, :arrow_forward:: [Set up a repository](Setting-up-a-repository-on-Bitbucket).
+:arrow_forward: Once you've filled it out, [set up a repository](Setting-up-a-repository-on-Bitbucket).
