@@ -48,7 +48,7 @@ https://fs379@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152-fs37
 ```
   git commit -m "Importing the template"
 ```
-  **EVERY COMMIT requires a COMMIT
+:rotating_light: **EVERY COMMIT requires a COMMIT
      MESSAGE.**
 
 - Now download the code and data archive, e.g., [*https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS*](https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS) (from https://doi.org/10.1257/mac.20150153) .
@@ -76,4 +76,4 @@ https://fs379@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152-fs37
    git commit -m 'Initial commit of article replication materials'
 ```
 
--   You are now set up to [start assessing and replicating this article](Prepare_and_run_replication)!
+:arrow_forward: You are now set up to [start assessing and replicating this article](Prepare_and_run_replication)!
