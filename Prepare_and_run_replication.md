@@ -93,5 +93,5 @@ Figures may be output in many ways, including on-screen only.
 - If not, see if the on-screen display in the program (Stata, Matlab, etc.) has an option to save, and save in PNG or PDF format
 - If all else fails, do a screenshot, and save the screenshot (possibly cropped), with the name of the figure it is supposed to represent (e.g., `Figure1.png`). 
 - All figures should be `git add` and committed.
-# Once you are done
-- Fill out the [exit questionnaire](Prepare-the-Replication-report).
+# You are not quite done yet
+:arrow_forward: Fill out the [exit questionnaire](Prepare-the-Replication-report).
