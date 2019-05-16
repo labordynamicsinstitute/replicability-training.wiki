@@ -7,13 +7,12 @@ For each Paper, create a new repository, unless one already exists:
 
 ![]( https://github.com/labordynamicsinstitute/replicability-training/blob/master/Fall2018/media/image8.png)
 
--   Repository name should be "\[journal\]-\[doi\]-\[userid\]", where
+-   Repository name should be "\[journal\]-\[doi\]", where
 
     -   "\[journal\]" may be "aej-applied", "aer", "aej-macro" etc.
     -   "\[doi\]" will be something like "10.1257-app.6.2.152"
-    -   "\[userid\]" is your NetID (if you are at Cornell)
     -   (replace all spaces and "/" with "-")
-    - putting it all together: "**aej-macro-10.1257-app.6.2.152-fs379**"
+    - putting it all together: "**aej-macro-10.1257-app.6.2.152**"
 
 -   Keep the other settings (in particular, keep this a
 **private** repository).
