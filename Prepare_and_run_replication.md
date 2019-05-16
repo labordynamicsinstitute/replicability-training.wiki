@@ -15,7 +15,7 @@ It may be useful to  create a config file, for instance to define the basepath (
     - R:     `config.R`
     - Matlab:  `config.m`
 
-:warning: You must change the name of config file from `template-config.do` to `config.do` and delete the lines that say to be deleted!
+:warning: You must change the name of config file from `template-config.do` to `config.do` and delete unnecessary lines!
 
 -   Any base path should be added here, as a
     programming-language-specific macro variable:
