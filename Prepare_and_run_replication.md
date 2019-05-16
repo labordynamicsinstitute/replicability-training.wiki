@@ -45,7 +45,7 @@ It may be useful to  create a config file, for instance to define the basepath (
     read to where they can be found on your replication system, using
     BASEPATH as a replacement for the greatest part of the filepath.
 - Example:
-  -   Stata: The lines
+  -   Stata: The line
 ```
       use "C:\Documents\Author\data\thisfile.dta"
 ```
@@ -70,6 +70,7 @@ Example of commands::
     git add programs/table1.do
     git add programs/figure10.do
     git commit -m "All the changes I made to make the code work on the system"
+    git push origin master
 ```
 - Also: Important to keep note in [REPLICATION.md](https://github.com/AEADataEditor/replication-template/blob/master/REPLICATION.md) about whether you change
 the directory, or any issue/progress you make on the replication.
