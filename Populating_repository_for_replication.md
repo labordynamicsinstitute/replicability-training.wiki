@@ -18,6 +18,8 @@ https://(netid)@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152.gi
 ```
 -   You will now have a directory called "aej-applied-...". You should "enter" it (e.g., `cd aej-applied-...`)
 
+> Ignore the message "You appear to have cloned an empty repository." This is normal.
+
 -   Download the template from [*this
    link*](https://github.com/AEADataEditor/replication-template/releases/latest/),
     and unpack it into the newly created directory (only keep the
