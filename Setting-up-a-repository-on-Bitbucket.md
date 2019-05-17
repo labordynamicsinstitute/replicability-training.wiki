@@ -13,6 +13,7 @@ For each Paper, create a new repository, unless one already exists:
     -   "\[doi\]" will be something like "10.1257-app.6.2.152"
     -   (replace all spaces and "/" with "-")
     - putting it all together: "**aej-macro-10.1257-app.6.2.152**"
+    - Set the question about the README to "No"
 
 -   Keep the other settings (in particular, keep this a
 **private** repository).
