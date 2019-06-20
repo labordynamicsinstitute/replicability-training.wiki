@@ -13,7 +13,7 @@ Check the following for information on 'xyz'.
 3. google
 
 ### The .m program is using a software extension to MATLAB called "Dynare"
-Typically, you are not allowed to install this on the CISER computers. Mark as incomplete on the "Replication_List", adding a note that Dynare is the reason (you do not have it available). Do NOT mark it as "failed"! There is [a process to run this on different computers](../Connect-to-a-Ciser-Custom-Red-Cloud-Machine), check with your supervisor.
+Typically, you are not allowed to install this on the CISER computers. Mark as incomplete on the "Replication_List", adding a note that Dynare is the reason (you do not have it available). Do NOT mark it as "failed"! There is [a process to run this on different computers](Connect-to-a-Ciser-Custom-Red-Cloud-Machine), check with your supervisor.
 
 
 If no information is available, mark the tables/figures that are created using 'xyz' as non-reproducible, due to missing files/code.  
