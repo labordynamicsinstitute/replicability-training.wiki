@@ -10,13 +10,18 @@ These are instructions for creating, running and managing a specific CISER insta
 - If you need additional assistance, contact Florio Arguillas.
 
 ## Some basics
-An 'instance' is like a computer, except in the cloud. You should first check if there is a useful instance that somebody has used in the past, you might be able to re-use it. If so, go to [Stopping and Starting an Instance](#stopping-and-starting-an-instance), otherwise continue to [Setting up the Virtual CISER instance](#setting-up-the-virtual-ciser-instance).
+An 'instance' is like a computer, except in the cloud. 
 
-## Setting up the Virtual CISER instance
+## Connecting to RedCloud
+
 1. Go to: [redcloud.cac.cornell.edu](https://redcloud.cac.cornell.edu)
    - `Domain: cac`
    - `Username: your CAC ID` (usually Cornell NetID)
    - `Password: your CAC password` (not NetID password, not CISER password...)
+
+> You should first check if there is a useful instance that somebody has used in the past, you might be able to re-use it. If so, go to [Stopping and Starting an Instance](#stopping-and-starting-an-instance), otherwise continue to [Setting up the Virtual CISER instance](#creating-the-virtual-ciser-instance).
+
+## Creating the Virtual CISER instance
 2. From the Dashboard make sure you select our project (ciser_0029) in the upper right hand corner
 3. ~~[May not be needed] In the menu on the top left, select Key Pairs and create a new key pair~~
    - ~~Name: netID_key~~
