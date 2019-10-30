@@ -12,8 +12,7 @@ Proceed as follows:
 
 -   In words:
 ```
-  git clone
-https://(netid)@bitbucket.org/aeaverification/aearep-123.git
+  git clone https://(netid)@bitbucket.org/aeaverification/aearep-123.git
 ```
 -   You will now have a directory called "aearep-123." You should "enter" it (e.g., `cd aearep-123`)
 
