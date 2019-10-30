@@ -36,7 +36,6 @@ https://(netid)@bitbucket.org/aeaverification/aearep-123.git
   git add config.do
   git add REPLICATION.md
   git add .gitignore
-
 ```
 -   Make sure you are in the correct directory before issuing the `git
    add` command (you should be in the “aearep-123” directory)
@@ -77,5 +76,3 @@ Changes to be committed:
    git status
    git commit -m 'Initial commit of article replication materials'
 ```
-
-:arrow_forward: You are now set up to [start assessing and replicating this article](Prepare_and_run_replication)!
