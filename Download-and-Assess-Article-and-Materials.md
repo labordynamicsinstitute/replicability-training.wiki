@@ -1,3 +1,7 @@
+## Pre-publication replications
+- Replication materials will almost always be provided through [openICSPR](https://github.com/labordynamicsinstitute/replicability-training/blob/master/openICPSR_training.md)
+
+## Post-publication replications
 Start by downloading the article, and the supplementary materials. 
 - Create a separate directory on your computer for each article
 - You may need to be on-campus to access the article
