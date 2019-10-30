@@ -5,7 +5,7 @@ Repositories for AEA Verification are on [https://bitbucket.org/aeaverification/
 
 For each Paper, create a new repository, unless one already exists:
 
-![]( https://github.com/labordynamicsinstitute/replicability-training/blob/master/Fall2018/media/image8.png)
+![](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/Screenshot_2019-10-30%20Create%20a%20repository%20%E2%80%94%20Bitbucket(1).png)
 
 -   Repository name should be "\[journal\]-\[doi\]", where
 
