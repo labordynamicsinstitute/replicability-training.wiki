@@ -4,19 +4,18 @@ Clone and populate the repository
 
 Proceed as follows:
 
--   Click on the `Clone` button on the Bitbucket repository page, which will provide you with  instructions:
+-   Click on the `Clone` button on the Bitbucket repository page, which will provide you with instructions:
 
 ![](https://github.com/labordynamicsinstitute/replicability-training/blob/master/Fall2018/media/image6.jpg)
 
-- Open a terminal at the repository location (varies by operating
-     system)
+- Open a terminal at the repository location (varies by operating system)
 
 -   In words:
 ```
   git clone
-https://(netid)@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152.git
+https://(netid)@bitbucket.org/aeaverification/aearep-123.git
 ```
--   You will now have a directory called "aej-applied-...". You should "enter" it (e.g., `cd aej-applied-...`)
+-   You will now have a directory called "aearep-123." You should "enter" it (e.g., `cd aearep-123`)
 
 > Ignore the message "You appear to have cloned an empty repository." This is normal.
 
@@ -24,12 +23,7 @@ https://(netid)@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152.gi
    link*](https://github.com/AEADataEditor/replication-template/releases/latest/),
     and unpack it into the newly created directory (only keep the
     files, do not keep the directory called "replication-template").
-- On Linux/Mac/Git bash:
 
-```
-  unzip -j *zip; rm *zip
-
-```
 :warning: Delete any files from the template that you do not need, including the README.md file.
 > For instance, the template contains a `template_config.R` for articles that use R. If your article does not use R, delete it.
 
@@ -45,7 +39,7 @@ https://(netid)@bitbucket.org/aeaverification/aej-applied-10.1257-app.6.2.152.gi
 
 ```
 -   Make sure you are in the correct directory before issuing the `git
-   add` command (you should be in the “aej-applied…” directory)
+   add` command (you should be in the “aearep-123” directory)
 
 -   If you type `git status`, your directory should now look like this:
 
@@ -64,12 +58,7 @@ Changes to be committed:
 :rotating_light: **EVERY COMMIT requires a COMMIT
      MESSAGE.**
 
-- Now download the code and data archive, e.g., [*https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS*](https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS) (from https://doi.org/10.1257/mac.20150153) .
-
-```
-  wget "https://www.aeaweb.org/articles/attachments?retrieve=femSIQOVNV_qoIaa_KFuGWz1VIdU0xVS" -O "replication.zip"
-
-```
+- Now download the code and data archive
 - Unzip it, maintaining the directory structure:
 ```
   unzip replication.zip
