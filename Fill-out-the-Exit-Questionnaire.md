@@ -1,4 +1,5 @@
 **The Exit Questionnaire is only required for post-publication replications**
+
 Once you have [finished your replication attempt](Prepare_and_run_replication), and [completed the REPLICATION.md](Prepare-the-Replication-report),  fill out the Exit Questionnaire.
 - The link to the Exit Questionnaire will vary by project (pre- or post-publication, or training), and will be communicated to you separately.
 - Checkout [frequent questions regarding the questionnaires](Questionnaires)
