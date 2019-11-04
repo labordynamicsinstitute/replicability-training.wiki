@@ -34,7 +34,7 @@ It will be useful to include the config file provided with the LDI replication t
         local cdate = subinstr("`c_date'", " ", "_", .)\
         log using "`pwd`/logfile_`cdate'.log", replace text
 ```
-# The replication itself
+## The replication itself
 - Continue to follow instructions in the README or the main program.
 - Whenever the authors use a filepath, use the basepath macro you created in config.do
      - For this to work, you need to call your "config.do" file within the author's script.
