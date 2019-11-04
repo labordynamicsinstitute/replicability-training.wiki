@@ -86,7 +86,7 @@ Figures may be output in many ways, including on-screen only.
 - See if PDF, PNG, EPS, or JPEG files are output by the program
 - If not, see if the on-screen display in the program (Stata, Matlab, etc.) has an option to save, and save in PNG or PDF format
 - If all else fails, do a screenshot, and save the screenshot (possibly cropped), with the name of the figure it is supposed to represent (e.g., `Figure1.png`). 
-- All figures should be `git add`-ed and committed.
+- All figures should be placed in the Bitbucket repo through a `git add`, `git commit`, `git push` sequence.
 
 # You are not quite done yet
 :arrow_forward: Write your [replication report](Prepare-the-Replication-report).
