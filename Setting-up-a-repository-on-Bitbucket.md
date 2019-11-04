@@ -7,11 +7,11 @@ For each paper, create a new repository on Bitbucket, unless one already exists:
 - Click the + symbol on the far left side of the Bitbucket landing page and then click Repository under CREATE
 - You should see a box like this:
 
-![](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/Screenshot_2019-10-30%20Create%20a%20repository%20%E2%80%94%20Bitbucket(1).png)
+![](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/bitbucket_blank.PNG)
 
 - Click on Import Repository in the top right. You should now see a box like this:
 
-![](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/Screenshot_2019-10-30%20Create%20a%20repository%20%E2%80%94%20Bitbucket(1).png)
+![](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/bitbucket_import_blank.PNG)
 
 - In the URL field under **Old repository**, copy-paste this URL: https://github.com/AEADataEditor/replication-template
 - Make sure Owner is `aeaverification`
