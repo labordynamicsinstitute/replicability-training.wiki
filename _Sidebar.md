@@ -20,6 +20,7 @@
   - [Populating repository for replication](Populating_repository_for_replication)
   - [Prepare and run replication](Prepare_and_run_replication)
   - [Prepare the Replication report](Prepare-the-Replication-report)
+  - [Revision to a Replication](Revision-to-a-Replication)
   - [Fill out the Exit Questionnaire](Fill-out-the-Exit-Questionnaire)
 - Technical issues
   - [Setting up Git](Setting_up_git)
