@@ -8,7 +8,7 @@ You've already been keeping the [REPLICATION.md](https://github.com/AEADataEdito
 - Identify all Figures, Tables, and any in-text numbers. 
     - Create a list, mapping each of them to a particular program and line number within the program using the code-check-TEMPLATE.xlsx file. 
     - Commit that list. 
-- ONLY INCLUDE shortcomings in your report. Example:
+- **ONLY include shortcomings in your report.** Example:
 
 > Table 5: could not identify code that produces Table 
 
