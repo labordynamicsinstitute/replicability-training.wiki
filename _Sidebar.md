@@ -15,12 +15,14 @@
   - [Data flow](Data-flow)
 - Generic workflow
   - [Download and Assess Article and Materials](Download-and-Assess-Article-and-Materials)
-  - [Fill out Entry Questionnaire](Fill-out-Entry-Questionnaire)
   - [Setting up a repository](Setting-up-a-repository-on-Bitbucket)
   - [Populating repository for replication](Populating_repository_for_replication)
   - [Prepare and run replication](Prepare_and_run_replication)
   - [Prepare the Replication report](Prepare-the-Replication-report)
   - [Revision to a Replication](Revision-to-a-Replication)
+
+- Post-publication replications
+  - [Fill out Entry Questionnaire](Fill-out-Entry-Questionnaire)
   - [Fill out the Exit Questionnaire](Fill-out-the-Exit-Questionnaire)
 - Technical issues
   - [Setting up Git](Setting_up_git)
