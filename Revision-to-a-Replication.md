@@ -3,6 +3,34 @@ Some pre-publications require revisions from the authors. We will try to assign 
 ## Generic Guidance
 - Most revisions will not take you much time, so please try to process them quickly!
 - Revisions do not require you to repeat all of the same steps as the original replication (see below).
+- Do not create a new Bitbucket repo. You will overwrite the original repo (the original contents will still be available--this is why we use version control software like Bitbucket!)
 
 ## Steps for processing revisions
-- First, read the report attached to the original issue. Note all of the [REQUIRED] tags.
+1. First, read the report attached to the original issue. Note all of the [REQUIRED] tags.
+2. Download the openICPSR deposit again and commit the materials to the **same Bitbucket repo as the original replication.**
+   - Example: if AEAREP-250 is a revision of AEAREP-123, then commit the entire openICPSR deposit and commit it to the `aearep-123` repo on Bitbucket.
+   - Your commit message should mention that these are revised materials.
+   - If the revision does not include changes to the code, data, figures, tables, or README, then proceed to Revision Report
+3. Run the code again, following the same steps as the original replication.
+   - If parts of the code take a long time to run and the [REQUIRED] changes do not involve those parts, then do not run that part of the code.
+   - **Be careful!** Sometimes the code will produce intermediate outputs along the way that may be needed later on. So if you skip parts of the code and cannot replicate the result(s), go back and check to see if you actually need to run all of the code.
+4. You **do not** need to re-verify tables/figures that were successfully replicated the first time.
+   - The original REPLICATION.md is a contract: if the authors fix what we ask them to fix, then they have completed their part of the agreement.
+
+## Revision Report
+- The report for the revision should be written in a new REPLICATION.md file (but do not change the file name!)
+- It should be short and to the point: did the authors fix the [REQUIRED] changes?
+- Delete any parts of the report template that are no longer relevant:
+   - If no code changes were [REQUIRED], then delete the sections involving code, replication steps, and findings.
+   - If code changes were [REQUIRED], then fill out the report as you normally do.
+- Example language for successful revisions:
+> [FIXED] Updated replication archive sufficiently provides information in README for constructing the "No Ambiguity" portions of Tables 2-4.
+
+> [FIXED] All data are now cited in the manuscript.
+
+- If the [REQUIRED] revisions were not made, then keep the text from the original report.
+
+- **What about the Classification section?**
+   - If you do not need to run their code for the revision, then keep the original classification.
+   - If you need to run their code for the revision, then update the classification appropriately.
+- Don't forget to `git add`,`git commit`, and `git push` the new report!
