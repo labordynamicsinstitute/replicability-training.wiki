@@ -28,6 +28,7 @@ Machines have all the software usually installed on CISER images. In addition, t
 | [Dynare](https://www.dynare.org/) | x |
 | Sourcetree - a Git client for Bitbucket | x |
 | VS Code - a text/code editor similar to Atom | x |
+| Java                                          | x |
 
 ## [Old]
 NOTE:
