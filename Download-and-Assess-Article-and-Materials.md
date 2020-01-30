@@ -1,9 +1,5 @@
 ## Pre-publication replications
-- Replication materials will almost always be provided through [openICSPR](https://github.com/labordynamicsinstitute/replicability-training/blob/master/openICPSR_training.md)
-- Create a separate directory on your computer for each article.
-- Unzip the supplementary materials.
-- Read the article, in particular the Data section (if any).
-- Read the README in the openICPSR deposit.
+Not here.
 
 ## Post-publication replications
 Start by downloading the article, and the supplementary materials. 
