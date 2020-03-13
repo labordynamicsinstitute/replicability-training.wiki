@@ -22,12 +22,18 @@ followed by
 ```
 net install  this_great_command, from(https://this_great_command.com/stata)
 ```
-_Please be sure to make a note of this installation in the Replication.txt!!_
+
+**Great tip:**
+When searching for a package, the Stata help browser will show in the address bar "`net describe  this_great_command, from(https://this_great_command.com/stata)`. Simply copy and paste into your `config.do` and change `describe` to `install`.
+
+**NOTE**
+_Please be sure to make a note of this installation in the REPLICATION.md!!_
 
 **Issue:** When trying to install some extension Stata shows an error message such as: `_file c:\ado\plus\next.trk already exists_`
 
+This issue usually occurs when running on a university system where you do not have rights to install to C:
 
-**Solution:** To the `config.do` (if using), add something like
+**Solution:** Be sure you are including `config.do`, which has lines like
 
 
 ```
@@ -35,7 +41,8 @@ global basepath "/path/to/your/project/directory"
 sysdir set PERSONAL "$basepath/ado/personal"
 sysdir set PLUS "$basepath/ado/plus"
 ```
-where you would create a "ado" directory in the folder you are currently using for the replication (i.e., ..../10.1257/mac.12345/replication_netid/ado). See also the [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do).
+
+where you would create a "ado" directory in the "project" folder you are currently using for the replication (i.e., `..../10.1257/mac.12345/replication_netid/ado`). See  the [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do).
 
 Stata will then install the new extension into that directory instead of c:\ado\plus ([source](https://www.stata.com/support/faqs/programming/personal-ado-directory/) )
 

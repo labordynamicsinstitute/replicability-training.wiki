@@ -1,5 +1,6 @@
 [Home](Home)
 - [Help-and-FAQ's](Help-and-FAQ's)
+- [Videoconferencing-Rules-and-Etiquette](Videoconferencing Rules and Etiquette)
 - Training
   - [Summer 2019](https://github.com/labordynamicsinstitute/replicability-training/blob/master/Summer%202019/Training_Agenda.md)
   - [General](Training-newbie)
