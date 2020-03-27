@@ -39,7 +39,9 @@ Some pre-publications require revisions from the authors. We will try to assign 
 becomes
 ```
 > [We REQUESTED] Do this
-- Done.  Updated replication archive  provides sufficient information in README for constructing the "No Ambiguity" portions of Tables 2-4.
+- Done.  Updated replication archive  provides sufficient 
+  information in README for constructing the 
+  "No Ambiguity" portions of Tables 2-4.
 ```
 or
 ```
