@@ -22,5 +22,9 @@ If no information is available, mark the tables/figures that are created using '
 
 > on the Dynare server at CISER, this path is `C:\dynare\4.5.7\matlab`
 
+- You should then edit the master Matlab program of the project you are working on, either [editing or adding the following line](https://www.dynare.org/resources/quick_start/):
+```
+addpath  C:\dynare\4.5.7\matlab
+```
  
 (in progress)
