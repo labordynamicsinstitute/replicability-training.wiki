@@ -18,6 +18,9 @@ Typically, you are not allowed to install this on the CISER computers. Mark as i
 
 If no information is available, mark the tables/figures that are created using 'xyz' as non-reproducible, due to missing files/code.  
 
+- Once on the computer with Dynare installed, you will probably need to adjust the path within the Matlab program, telling it to find Dynare
+
+> on the Dynare server at CISER, this path is `C:\dynare\4.5.7\matlab`
 
  
 (in progress)
