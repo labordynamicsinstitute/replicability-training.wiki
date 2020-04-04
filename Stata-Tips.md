@@ -5,6 +5,22 @@ If at all possible, include a `config.do` file, based on [template-config.do](ht
 
 A more elaborate example is https://gist.github.com/larsvilhuber/6bcf4ff820285a1f1b9cfff2c81ca02b
 
+## Running Stata from the command line
+It sometimes is more convenient to run Stata from the command line. How to do this varies by operating system. In almost all cases, you need to know where Stata is installed. 
+
+- Windows: See [this Stata page](https://www.stata.com/support/faqs/windows/batch-mode/). In essence, on CISER nodes, navigate to the directory where the Stata program you want to run is located (here: `master.do`). Then, in the address bar of the file browser, type `powershell`. In the command line window, type
+```
+& 'C:\Program Files\Stata16\StataMP-64.exe' /b do .\master.do
+```
+will run the program, and create a logfile `master.log` (and any configured log files). 
+
+- Linux: Similar to the Windows instructions, in a terminal, navigate (`cd /path/to/directory`) to the directory with the program you want to run. Most Linux systems will have the Stata command in the "path", meaning it will be automatically found. 
+```
+stata-mp -b do master.do
+```
+will run the program.
+
+
 ## PERSONAL ADO DIRECTORY
 ### Ado files not found
 **Issue:** When an error message such as `xml_tab command not recognized` or `outreg2 command not recognized` appears...
