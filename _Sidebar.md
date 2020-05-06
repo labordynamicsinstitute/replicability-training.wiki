@@ -10,6 +10,7 @@
   - [SAS-tips](SAS-tips)
   - [Stata-Tips](Stata-Tips)
   - [Python-Tips](Python-Tips)
+  - [Jira-Tips](Jira-tips)
 - Questionnaires
   - [Questionnaires](Questionnaires)
 - Definitions
