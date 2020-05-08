@@ -5,6 +5,9 @@ If at all possible, include a `config.do` file, based on [template-config.do](ht
 
 A more elaborate example is https://gist.github.com/larsvilhuber/6bcf4ff820285a1f1b9cfff2c81ca02b
 
+## Running different versions of Stata 
+You can change the version of Stata that runs by including "version ##" as a command. Sometimes authors will specify this, but generally, you should be able to run code in many different versions of Stata. If this comes up you can simply change the number to the version that you have on your computer or on CISER, or just comment this command out. 
+
 ## Running Stata from the command line
 It sometimes is more convenient to run Stata from the command line. How to do this varies by operating system. In almost all cases, you need to know where Stata is installed. 
 
@@ -164,5 +167,3 @@ xi i.adjustedmsc
 
 May require the installation of `kdens` and possibly `moremata`.
 
-### Running different versions of Stata 
-You can change the version of Stata that runs by including "version ##" as a command. Sometimes authors will specify this, but generally, you should be able to run code in many different versions of Stata. If this comes up you can simply change the number to the version that you have on your computer or on CISER, or just comment this command out. 
