@@ -5,8 +5,12 @@ If at all possible, include a `config.do` file, based on [template-config.do](ht
 
 A more elaborate example is https://gist.github.com/larsvilhuber/6bcf4ff820285a1f1b9cfff2c81ca02b
 
-## Running different versions of Stata 
-You can change the version of Stata that runs by including "version ##" as a command. Sometimes authors will specify this, but generally, you should be able to run code in many different versions of Stata. If this comes up you can simply change the number to the version that you have on your computer or on CISER, or just comment this command out. 
+## Setting Stata compatibility mode 
+You can change the version of Stata that "runs" by including "version ##" as a command. Sometimes authors will specify this, but generally, you should be able to run code in any version of Stata. 
+
+If you run into an issue (e.g., an author requires a version later than the one available to you), you can simply attempt to change the number to the version that you have on your computer or on CISER, or just comment this command out. You should report this in the REPLICATION report. 
+
+(Strictly speaking, you are not running a different version of Stata, but rather, Stata is configured to act as if it were an older version.)
 
 ## Running Stata from the command line
 It sometimes is more convenient to run Stata from the command line. How to do this varies by operating system. In almost all cases, you need to know where Stata is installed. 
