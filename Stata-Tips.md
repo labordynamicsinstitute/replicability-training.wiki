@@ -163,3 +163,6 @@ xi i.adjustedmsc
 #### Problems with the "kdens" command:
 
 May require the installation of `kdens` and possibly `moremata`.
+
+### Running different versions of Stata 
+You can change the version of Stata that runs by including "version ##" as a command. Sometimes authors will specify this, but generally, you should be able to run code in many different versions of Stata. If this comes up you can simply change the number to the version that you have on your computer or on CISER, or just comment this command out. 
