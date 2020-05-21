@@ -23,13 +23,14 @@ You will access the custom machine the same way you do CISER, but with one chang
 ## Software and Machines 
 Machines have all the software usually installed on CISER images. In addition, the following software is installed to satisfy some use cases:
 
-| Software | 128.84.8.130  |
-|----------|---------------|
-| Matlab   | R2018a        |
-| [Dynare](https://www.dynare.org/) | 4.5.7, 4.6.1 |
-| Sourcetree - a Git client for Bitbucket | x |
-| VS Code - a text/code editor similar to Atom | x |
-| Java                                          | x |
+| Software | 128.84.8.130  |      128.84.9.50 |
+|----------|---------------|------------------|
+| Matlab   | R2018a        ||
+| [Dynare](https://www.dynare.org/) | 4.5.7, 4.6.1 ||
+| Sourcetree - a Git client for Bitbucket | x | x |
+| VS Code - a text/code editor similar to Atom | x | x |
+| Java                                          | x | |
+| R | | 3.6 |
 
 ## [Old]
 NOTE:
