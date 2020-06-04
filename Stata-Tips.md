@@ -171,3 +171,12 @@ xi i.adjustedmsc
 
 May require the installation of `kdens` and possibly `moremata`.
 
+#### .tex files cannot be opened 
+Try setting your global directory (however that is specified in the code) to reference the name of the local drive on CISER. 
+
+Instead of setting the directory as something like: 
+"\\rschfs1x\userRS\K-Q\msw274_RS\aea_workspace\stata-training-redo\aer_replication"
+
+Replace the beginning like: 
+"U:\aea_workspace\stata-training-redo\aer_replication"
+
