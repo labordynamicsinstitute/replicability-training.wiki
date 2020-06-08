@@ -180,15 +180,15 @@ Instead of setting the directory as something like:
 Replace the beginning part with (where anything after the U: is going to be specific to your project and set up): 
 "U:\aea_workspace\stata-training-redo\aer_replication"
 
-Make the following modifications to the "config.do":
+**Suggested solution**
+- Make the following modifications to the "config.do"
 - modify, if necessary the last line (where "global rootdir" is set) to reference the local drive on CISER 
 global rootdir "U:/Documents/Workspace/aearep-950/112343/replication_package"
 Note the use of "/" instead of "\" - please always do so.
-
 - if the use of esttab using "$rootdir/output/table.tex" does not work, then try the next solution. Otherwise, you are done.
 Note the use of the quotes! they are important in this case, because the path contains spaces!
 
-Expanded solution:
+**Expanded solution:**
 - add a line global texdir "${rootdir}/output" (preferred) or the full path, to the BOTTOM of the config.do 
 - then replace  esttab using "$texdir/table.tex"
 
