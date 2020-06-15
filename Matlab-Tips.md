@@ -27,4 +27,8 @@ If no information is available, mark the tables/figures that are created using '
 addpath  C:\dynare\4.5.7\matlab
 ```
  
-(in progress)
+### Mention of MEX programs, what do I do?
+(or: MEX files provided for Linux/MacOS, but you need to run on Windows)
+
+- There should be `.cpp` files provided - if not, they should be requested from the author
+- From within Matlab, run `mex name_of_file.cpp` (though this should also be provided by the author).
