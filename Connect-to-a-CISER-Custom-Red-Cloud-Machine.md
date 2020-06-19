@@ -31,7 +31,7 @@ Machines have all the software usually installed on CISER images. In addition, t
 | VS Code - a text/code editor similar to Atom | x | x |
 | Java                                          | x | |
 | R | | 3.6 |
-| Visual Studio | | 2015 |
+| Visual Studio | | Community 2015 |
 
 ## [Old]
 NOTE:
