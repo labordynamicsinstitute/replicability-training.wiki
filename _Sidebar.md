@@ -22,7 +22,7 @@
   - [Populating repository for replication](Populating_repository_for_replication)
   - [Prepare and run replication](Prepare_and_run_replication)
   - [Prepare the Replication report](Prepare-the-Replication-report)
-  - [Revision to a Replication](Revision-to-a-Replication)
+  - [Revision to a Replication report](Revision-to-a-Replication-report)
 
 - Post-publication replications
   - [Fill out Entry Questionnaire](Fill-out-Entry-Questionnaire)
