@@ -32,3 +32,13 @@ addpath  C:\dynare\4.5.7\matlab
 
 - There should be `.cpp` files provided - if not, they should be requested from the author
 - From within Matlab, run `mex name_of_file.cpp` (though this should also be provided by the author).
+
+### Redirecting Matlab temporary directories
+
+Matlab may write to temporary directories. If the filesystem is not large enough, it can be redirected.
+
+```
+#Create a job specific temp directory to avoid this
+mkdir -p ~/matlabtmp/$PBS_JOBID
+export MATLABWORKDIR=~/matlabtmp/$PBS_JOBID
+```
