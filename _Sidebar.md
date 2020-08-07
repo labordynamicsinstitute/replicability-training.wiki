@@ -5,12 +5,13 @@
   - [Summer 2019](https://github.com/labordynamicsinstitute/replicability-training/blob/master/Summer%202019/Training_Agenda.md)
   - [General](Training-newbie)
 - Tips
-  - [Matlab-Tips](Matlab-Tips)
-  - [R-tips](R-tips)
-  - [SAS-tips](SAS-tips)
-  - [Stata-Tips](Stata-Tips)
-  - [Python-Tips](Python-Tips)
-  - [Jira-Tips](Jira-tips)
+  - [Matlab Tips](Matlab-Tips)
+  - [R tips](R-tips)
+  - [SAS tips](SAS-tips)
+  - [Stata Tips](Stata-Tips)
+  - [Python Tips](Python-Tips)
+  - [Jira Tips](Jira-tips)
+  - [Data Tips](Data-tips)
 - Questionnaires
   - [Questionnaires](Questionnaires)
 - Definitions
