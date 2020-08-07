@@ -1,0 +1,38 @@
+Some data requires specific access rights, which you as a replicator may not automatically have. The following is a list of datasets that we have accessed in the past. In all cases, you should immediately bring this up with your Team Lead and/or the Lab leadership when you identify such cases.
+
+### DHS Demographic and Health Surveys
+
+- link: https://dhsprogram.com/
+- requires project proposal. Talk to Lab leadership for access
+
+### China Family Panel Studies (CFPS)
+
+- link: https://opendata.pku.edu.cn/dataverse/CFPS?language=en
+- Requires sign-up, we have had access in the past, takes about a week
+
+### Wharton Research Data Services
+
+- link: https://wrds-www.wharton.upenn.edu/
+- Requires a day-pass from the Johnson Library at Cornell for most datasets. 
+- There are datasets that are not accessible via that path.
+- In all cases, bring this to Lab leadership
+
+### IPUMS
+
+- link: https://ipums.org/
+- Requires a sign-up, you should go ahead and do so, no further approval needed
+
+### Census Bureau confidential data
+
+- Requires proposal
+- In all cases, bring this to Lab leadership
+
+### IAB data (Germany)
+
+- Requires proposal
+- In all cases, bring this to Lab leadership, we have a mechanism to have a third-party verify the reproducibility
+
+### CASD (France)
+
+- Requires proposal, subscription, device
+- In all cases, bring this to Lab leadership, we have a mechanism to have a third-party verify the reproducibility
