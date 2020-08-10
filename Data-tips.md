@@ -14,6 +14,7 @@ Some data requires specific access rights, which you as a replicator may not aut
 
 - link: https://wrds-www.wharton.upenn.edu/
 - Requires a day-pass from the Johnson Library at Cornell for most datasets. 
+  - Some guidance on how to extract information might be adaptable from [this post](https://medium.com/@marco.montez.lis/how-to-extract-s-p-500-stock-index-prices-and-fundamental-data-from-wrds-dd113fcbbdb2)
 - There are datasets that are not accessible via that path.
 - In all cases, bring this to Lab leadership
 
