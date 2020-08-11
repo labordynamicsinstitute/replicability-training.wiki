@@ -9,10 +9,20 @@ You should create a Python environment that is dedicated to the project. See [An
 
 ## Jupyter Notebook on CISER
 
+If using the default "Jupyter" link in the Start Menu, the working directory won't be right. Assuming that you have set your Workspace to `U:\Documents\Workspace`, the following will create a Jupyter Notebook in the right location (thanks to Louis Liu for creating this Howto)
+
+### Search "anaconda prompt" from the start menu. right click on the app when it appears and pin it to the taskbar.
+
 ![Step 1](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Jupyter_howto_step1.png)
+
+### Right click on anaconda prompt in the taskbar (looks like a black window, similar to command line or terminal). Right click on "anaconda powershell prompt" in the tasks menu that pops up, and then properties.
 
 ![Step 2](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Jupyter_howto_step2.png)
 
+### In the properties window, go to the shortcut tab and change the "Start in:" field to U:\Documents\Workspace or whichever directory you keep your bitbucket repos in. Click apply.
+
 ![Step 3](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Jupyter_howto_step3.png)
+
+### Next, click on the anaconda prompt shortcut in the taskbar. When anaconda prompt opens, enter the command "`Jupyter notebook`"
 
 ![Step 4](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Jupyter_howto_step4.png)
