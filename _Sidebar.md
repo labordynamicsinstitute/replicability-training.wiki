@@ -34,6 +34,6 @@
   - [Cloning and pushing to Bitbucket on CISER](Cloning-and-pushing-to-Bitbucket-on-CISER)
   - [Git errors](Git-errors)
 - Appendix
-  - [Creating a CISER Custom Red Cloud Machine](Creating-a-Ciser-Custom-Red-Cloud-Machine)
+  - [Creating and Starting a CISER Custom Red Cloud Machine](Creating-and-Starting-a-CISER-Custom-Red-Cloud-Machine)
   - [Connecting to a CISER Custom Red Cloud Machine](Connect-to-a-Ciser-Custom-Red-Cloud-Machine)
   - [Installing Software](Installing-Software)
