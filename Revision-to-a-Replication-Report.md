@@ -20,6 +20,7 @@ Please be clear when writing the revision report. The report should make sense w
 - The body of the report should reflect the current status of the deposit. 
     - Example: if authors were missing a setup program before and now provide it, the `Code Description` section of the REPLICATION.md should be updated to reflect the inclusion of this program. 
 - Replace all [REQUIRED] and [SUGGESTED] items with [We REQUESTED] and [We SUGGESTED], respectively. 
+    - Note: in the summary, these tags are using bullets (`- [REQUIRED]`) - those should be changed to "quotes": `> [We REQUESTED]`
 - Below each such tag, add a bullet point. Start the paragraph with "Done" if the issue was resolved, or "Not done" if not. Then explain what was done. 
 
     An example: 
@@ -40,9 +41,10 @@ You should proceed through the [workflow](https://github.com/labordynamicsinstit
 
 - You **should not** create a new Bitbucket repository. 
 - You do not need to fill out a new Data Citation and Information Report.
-- You may not need to re-run any code.  
+- You _may_ not need to re-run any code.  
 
 ### In Progress 
+
 First, advance the ticket from `Assigned` to `In Progress`. 
 
 - [ ] Identify previous issue. 
@@ -83,9 +85,10 @@ reply_to_editor.pdf
 Change the status from `In Progress` to `Code`. 
 
 ### Code 
+
 At this point, you may want to transition to CISER if you haven't already. You should `git pull` to ensure the changes you've made are reflected in the local version of the repository on CISER.  
 
-- [ ] Download the updated openICPSR deposit and commit the materials to the **same Bitbucket repo as the original replication**. 
+- [ ] Download the updated openICPSR deposit and commit the materials to the **same Bitbucket repo as the original replication**, in the **same directory** (i.e., if the openICPSR deposit is `12345` then all updated materials will again go into the `12345` subdirectory. 
     - Example: if AEAREP-250 is a revision of AEAREP-123, then download the entire openICPSR deposit and commit it to the `aearep-123` repo on Bitbucket.
     - Overwrite any files, if requested. Pay attention to files that might have been deleted (you will have to `git rm` them). 
     - Ensure that output produced from the prior replication attempt remains in the repository. 
@@ -100,6 +103,7 @@ At this point, you may want to transition to CISER if you haven't already. You s
 Change the status from `Code` to `Data`. 
 
 ### Data 
+
 - [ ] Update the Data Checks section of the report, if new data have been provided. 
 
 - Fill out the required fields in JIRA:    
@@ -109,6 +113,7 @@ Change the status from `Code` to `Data`.
 Change the status from `Data` to `Write Preliminary Report`. 
 
 ### Write Preliminary report
+
 - [ ] Ensure all sections of the report up to Replication Steps have been updated. 
 
 - [ ] Delete sections of the report. 
@@ -117,11 +122,13 @@ Change the status from `Data` to `Write Preliminary Report`.
 Change the status from `Writing preliminary report` to `Code Review` or `Verification`. 
 
 ### Code Review or Verification 
+
 If you have previously determined that code needs to be re-run, you should select the  `Verification` stage. 
 
-If you have determiend that code does not need to be re-run (or code is unable to be run due to lack of data), select the `Code Review` option. 
+If you have determined that code does not need to be re-run (or code is unable to be run due to lack of data), select the `Code Review` option. 
 
 #### Re-running code 
+
 - You **do not** need to re-verify tables/figures that were successfully replicated the first time *unless* the new code also affects them. 
 - If parts of the code take a long time to run and the [REQUIRED] changes do not involve those parts, you do not need to re-run that part of the code. 
 - **Be careful!** Sometimes the code will produce intermediate outputs along the way that may be needed later on. So if you skip parts of the code and cannot replicate the result(s), go back and check to see if you actually need to run all of the code.
@@ -139,6 +146,7 @@ If you have determiend that code does not need to be re-run (or code is unable t
 Change the status from `Code Review` or `Verification` to `Writing Report`. 
 
 ### Writing Report 
+
 In this stage, you will finalize the revision report. 
 
 - [ ] Ensure all [REQUIRED] and [SUGGESTED] items from the original report have been changed to [We REQUESTED] and [We SUGGESTED] in the body of the report. 
@@ -146,8 +154,12 @@ In this stage, you will finalize the revision report.
 
 - [ ] Ensure any new issues found are tagged with the appropriate [REQUIRED] and [SUGGESTED] tags. 
 
+- [ ] Delete/modify any comments of the report template that are no longer true:
+    - e.g. if the previous report stated "Data not cited" and the author has now added citations, then that part should state "Data is cited" or "Data is now cited".
+
 - [ ] Delete any parts of the report template that are no longer relevant:
     - e.g. if no code changes were [REQUIRED], then delete the sections involving code, replication steps, and findings. 
+    - careful however here, too: authors should only be making changes to parts that we requested changes for, but if they change things elsewhere, then you should, in fact, retain that section, and accurately describe it again. New errors *can* be introduced!
 
 - [ ] Update the Classification. 
     - If you do not need to re-run code for the revision, keep the original classification.
@@ -157,13 +169,14 @@ In this stage, you will finalize the revision report.
 - [ ] Incorporate all old/new requested changes and resolutions in the SUMMARY section of the report: 
 
     - Create sub-sections for **New**, **Unresolved**, and **Resolved** issues. 
-    - Replace all previously [REQUIRED] and [SUGGESTED] items in the SUMMARY section with [We REQUESTED] and [We SUGGESTED], respectively. New issues should still have the [REQUIRED] and [SUGGESTED] tags. 
+    - Replace all previously `- [REQUIRED]` and `- [SUGGESTED]` items in the SUMMARY section with `> [We REQUESTED]` and `> [We SUGGESTED]`, respectively. New issues should still have the `- [REQUIRED]` and `- [SUGGESTED]` tags. 
     - Below each item, include the same resolution you listed in the body of the report. 
 
 An example: 
 
 SUMMARY
 -------
+
 ### New 
 
 - [REQUIRED] Please provide debugged code, addressing the issues identified in this report.
@@ -175,6 +188,7 @@ SUMMARY
     - Not done. Please add data citations to the manuscript for the following data sources: data source 1, data source 2. 
 
 ### Resolved 
+
 - [We REQUESTED] Please add a setup program that installs all packages as noted above. Please specify all necessary commands. An example of a setup file can be found at [https://github.com/gslab-econ/template/blob/master/config/config_stata.do](https://github.com/gslab-econ/template/blob/master/config/config_stata.do)
 
     - Done. A setup program has been added to the deposit, which installs all necessary packages.
