@@ -183,15 +183,15 @@ SUMMARY
 
 ### Unresolved 
 
-- [We REQUESTED] Please add data citations to the article. Guidance on how to cite data is provided in the [AEA Sample References](https://www.aeaweb.org/journals/policies/sample-references) and in [additional guidance](https://social-science-data-editors.github.io/guidance/addtl-data-citation-guidance.html#confidential-databases).
+> [We REQUESTED] Please add data citations to the article. Guidance on how to cite data is provided in the [AEA Sample References](https://www.aeaweb.org/journals/policies/sample-references) and in [additional guidance](https://social-science-data-editors.github.io/guidance/addtl-data-citation-guidance.html#confidential-databases).
 
-    - Not done. Please add data citations to the manuscript for the following data sources: data source 1, data source 2. 
+- Not done. Please add data citations to the manuscript for the following data sources: data source 1, data source 2. 
 
 ### Resolved 
 
-- [We REQUESTED] Please add a setup program that installs all packages as noted above. Please specify all necessary commands. An example of a setup file can be found at [https://github.com/gslab-econ/template/blob/master/config/config_stata.do](https://github.com/gslab-econ/template/blob/master/config/config_stata.do)
+> [We REQUESTED] Please add a setup program that installs all packages as noted above. Please specify all necessary commands. An example of a setup file can be found at [https://github.com/gslab-econ/template/blob/master/config/config_stata.do](https://github.com/gslab-econ/template/blob/master/config/config_stata.do)
 
-    - Done. A setup program has been added to the deposit, which installs all necessary packages.
+- Done. A setup program has been added to the deposit, which installs all necessary packages.
 
 
 
