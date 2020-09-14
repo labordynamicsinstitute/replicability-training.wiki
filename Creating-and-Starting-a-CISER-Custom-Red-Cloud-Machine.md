@@ -41,8 +41,8 @@ An 'instance' is like a computer, except in the cloud.
       - Check yes on Delete Volumes on Instance Delete and set the size of the Volume
       - Click Next
    - Flavor
-      - Select what type of system you require by pressing the up arrow next to it
-   - Click on Key Pair 
+      - Select what type of system you require by pressing the up arrow next to it. Choose the smallest 2-Core system! (cost)
+   - (Linux) Click on Key Pair 
       - Select your key pair
       - The rest can be left at default settings
       - Click Launch Instance
@@ -53,6 +53,7 @@ An 'instance' is like a computer, except in the cloud.
 
 
 ## Stopping and Starting an Instance
+
 It is very important to monitor activity on the custom Red Cloud machine because LDI is charged for its use.
 1. Stopping
    - On Red Cloud, go to Instances, select the instance you want to stop, and select one of the states under the action menu
