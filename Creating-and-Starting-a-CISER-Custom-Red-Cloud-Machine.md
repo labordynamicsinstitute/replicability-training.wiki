@@ -5,6 +5,7 @@ These are instructions for creating, running and managing a specific CISER insta
 
 
 ## Accessing the project
+- You need to be on the Cornell campus VPN
 - You will need to request access to the project on Red Cloud. You can do so [here](https://www.cac.cornell.edu/services/external/RequestCACid.aspx).
 - You will request an account under [ciser_0029](https://www.cac.cornell.edu/services/external/RequestCACid.aspx?ProjectID=ciser_0029).
 - If you need additional assistance, contact Florio Arguillas.
@@ -14,6 +15,8 @@ An 'instance' is like a computer, except in the cloud.
 
 ## Connecting to RedCloud
 
+
+0. If you are working from home (or off-campus), make sure to install and run the Cornell VPN. You can find instructions on how to do that here: [https://it.cornell.edu/cuvpn](https://it.cornell.edu/cuvpn)
 1. Go to: [redcloud.cac.cornell.edu](https://redcloud.cac.cornell.edu)
    - `Domain: cac`
    - `Username: your CAC ID` (usually Cornell NetID)
