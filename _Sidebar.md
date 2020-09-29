@@ -32,6 +32,7 @@
   - [Setting up Git](Setting_up_git)
   - [Logging on to CISER](https://ciser.cornell.edu/computing/computing-help/how-to-login/)
   - [Cloning and pushing to Bitbucket on CISER](Cloning-and-pushing-to-Bitbucket-on-CISER)
+  - [Accessing BioHPC](Getting-access-to-BioHPC-Linux-nodes)
   - [Git errors](Git-errors)
 - Appendix
   - [Creating and Starting a CISER Custom Red Cloud Machine](Creating-and-Starting-a-CISER-Custom-Red-Cloud-Machine)
