@@ -31,6 +31,11 @@ An 'instance' is like a computer, except in the cloud.
    - ~~More [info on key pairs](https://www.cac.cornell.edu/wiki/index.php?title=OpenStack#Key_Pairs)~~
 4. From the Dashboard, select the Compute tab in the top left then the Images menu
 5. Scroll down until you find CISERImage you want (either CISERimage1 or CISERimage2), then click Launch 
+   - If you have specific software you need to use but need CISER to have it installed, make sure to choose the CISERImage that have the software installed. 
+      - CISERimage1 has MATLAB installed.
+      - CISERimage2 has STATA installed.
+      - For other programs, contact Florio Arguillas.
+
 6. A pop up window will appear. Fill in the following information:
    - Details
       - Instance name: whatever you want, but must be less than 15 characters, no spaces, and no special characters
@@ -64,4 +69,7 @@ It is very important to monitor activity on the custom Red Cloud machine because
 
 ## Accessing
 For access, see [Connect-to-a-CISER-Custom-Red-Cloud-Machine](Connect-to-a-CISER-Custom-Red-Cloud-Machine).
-
+- When you first creat an image, then you need an IP address to access freom the remote desktop application. 
+   - cmd
+   - ipconfig
+will provide IP address that you need (128.84.8.XXX)
