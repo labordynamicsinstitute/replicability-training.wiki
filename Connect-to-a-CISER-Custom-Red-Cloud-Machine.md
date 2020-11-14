@@ -33,7 +33,8 @@ Machines have all the software usually installed on CISER images. In addition, t
 | Java                                                                  |  x            |                         | x            |
 | R                                                                     |               | 3.6                     |              |
 | Visual Studio                                                         |               | Community 2015, 2019    |              |
-| Intel compilers                                                       |               | Parallel Studio XE 2020 |
+| Intel compilers                                                       |               | Parallel Studio XE 2020 | |
+| Microsoft Office                                                      |               |                         | 2019         |
 
 ## [Old]
 NOTE:
