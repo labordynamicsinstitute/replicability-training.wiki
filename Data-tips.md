@@ -23,6 +23,7 @@ Some data requires specific access rights, which you as a replicator may not aut
 
 - link: https://ipums.org/
 - Requires a sign-up, you should go ahead and do so, no further approval needed
+- Terms of use page: https://ipums.org/about/terms (if the author doesn't provide terms of use)
 
 ### Census Bureau confidential data
 
