@@ -13,6 +13,8 @@ Some data requires specific access rights, which you as a replicator may not aut
 ### Kilts Marketing Data
 - https://marketingdata.chicagobooth.edu/
 - Requires sign-up, but Lars has access to the data. Please immediately bring to his attention.
+  - Usage must comply with Kilts Terms of Use, in particular
+    - "If I am licensed by Nielsen to use any other consumer panel data, I understand that I must have written permission from Nielsen to link anonymized household IDs. "
 
 ### Wharton Research Data Services
 
