@@ -10,6 +10,10 @@ Some data requires specific access rights, which you as a replicator may not aut
 - link: https://opendata.pku.edu.cn/dataverse/CFPS?language=en
 - Requires sign-up, we have had access in the past, takes about a week
 
+### Kilts Marketing Data
+- https://marketingdata.chicagobooth.edu/
+- Requires sign-up, but Lars has access to the data. Please immediately bring to his attention.
+
 ### Wharton Research Data Services
 
 - link: https://wrds-www.wharton.upenn.edu/
