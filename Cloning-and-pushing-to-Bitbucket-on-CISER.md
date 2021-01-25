@@ -1,4 +1,15 @@
+# Setting up (First time)
+- Create a directory "Workspace" under "Documents"
+  - This directory will be present on all CISER nodes
+  - You might want to add this to "Favorites" or "Quick links", however, those preferences might not be available on all CISER nodes.
+- Ensure you can open VSCode
+- Ensure you can start the Git Bash shell (right-click)
+- Ensure you can "Batch run Stata" (right-click)
+
 # Command line
+- Go to the "Workspace" folder. 
+- Right-click, open a Git Bash shell
+
 Assuming you are setup on Bitbucket, drop to a command line (open Powershell) and type
 ```
 git clone <URL>
@@ -11,7 +22,7 @@ If private (should be the case for the repos in this project), you should then s
 
 You can now modify the files. Once you are ready to add, commit and push,
 ```
-git add .\README.md
+git add ./README.md
 git commit -m 'Minor modification'
 git push
 ```
@@ -22,4 +33,4 @@ You should not be asked for a password in the same session.
 ![command-line clone](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/bitbucket-4.PNG)
 
 # Sourcetree
-Sourcetree is the free Bitbucket client for git. It is not installed on CISER.
+Sourcetree is the free Bitbucket client for git. It is not installed on CISER, but you can use it on your laptop, if you prefer. All the command line instructions above will work on a Git bash shell on Windows, and a terminal shell on MacOS and Linux.
