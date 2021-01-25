@@ -3,6 +3,12 @@ Installing Git on your computer
 
 Follow the instructions at the [general LDI wiki](https://github.com/labordynamicsinstitute/ldi-lab-standards/wiki/Setting-up-Git).
 
+Sourcetree installation problem on MacOS
+-------------------------------
+Sourcetree (Git graphical interface optimized for Bitbucket) is an optional program to install. However, you may run into an error message on mac: "Sourcetree can’t be opened because Apple cannot check it for malicious software.". This is because Sourcetree is not a verified program on Mac. 
+
+Solution: you could install the program by force using System Preferences, or running terminal commands.
+
 Learning the basics of Git for the replication project
 --------------------------
 
