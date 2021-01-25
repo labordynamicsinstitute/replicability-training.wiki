@@ -10,12 +10,14 @@
 - Go to the "Workspace" folder. 
 - Right-click, open a Git Bash shell
 
-Assuming you are setup on Bitbucket, drop to a command line (open Powershell) and type
+Assuming you are setup on Bitbucket, type
 ```
 git clone <URL>
 ```
 replacing URL with a meaningful path to a Bitbucket repo, e.g.,
 ![command-line clone](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/bitbucket-1.PNG)
+
+(see [Populating_repository_for_replication](Populating a repository))
 
 If private (should be the case for the repos in this project), you should then see the Git authentication window pop-up:
 ![command-line clone](https://github.com/labordynamicsinstitute/replicability-training/blob/master/images/bitbucket-2.PNG)
