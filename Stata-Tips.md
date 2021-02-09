@@ -85,6 +85,17 @@ If packages need to be installed, the ideal way is to capture them all in a setu
 
 For an example, see https://gist.github.com/larsvilhuber/8ead0ba85119e4085e71ab3062760190
 
+## Exporting Graphs
+If a manuscript contains figures but the authors do not include code to automatically export those figures, there exists very straightforward code to fix this.
+
+Stata package information: [Stata Manual](https://www.stata.com/manuals13/g-2graphexport.pdf).
+
+Syntax:
+> graph export newfilename.suffix [, options]
+
+Example:
+> graph export Figure.pdf
+
 ## MAIN DO FILE
 ### Log files:
 
