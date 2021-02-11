@@ -36,10 +36,3 @@ Machines have all the software usually installed on CISER images. In addition, t
 | [CE Fortran](https://www.ce-fortran.com/)                             |               |                         |              |x|
 | Intel compilers                                                       |               | Parallel Studio XE 2020 | |
 | Microsoft Office                                                      |               |                         | 2019         |
-
-## [Old]
-NOTE:
-1. There's a bug with Git on Shared filesystems. While you can run software on the shared drive across all CISER nodes, including this instance (i.e., the U: drive), any Git action will fail using the command line tools.
-2. As a workaround, you can do one of two things:
-  - on the instance, go into "This PC" -> "C" -> "Users" -> (NetID) -> "Documents" and clone the repository there. However, BEWARE that this will be wiped if you delete the instance! Be sure to commit everything again before leaving.
-  - you can do all Git actions on the regular CISER nodes (e.g., rsch101.ciserrsch.cornell.edu), such as cloning, committing, and pushing, as long as you do it all on the U: drive.
