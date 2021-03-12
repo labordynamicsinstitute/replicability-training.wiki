@@ -20,9 +20,6 @@ cd /place/to/code
 docker run -v $(pwd):/workspace -it intel/oneapi-hpckit
 ```
 
-### As Singularity
-
-(Not yet run - see [BioHPC singularity instructions](https://biohpc.cornell.edu/lab/userguide.aspx?a=software&i=543#c) and [Intel support for Singularity containers](https://github.com/intel/oneapi-containers/tree/master/images/singularity).)
 which starts the Docker image, mapping the directory `place/to/code` to the directory `/workspace` within the Docker image.
 Then
 ```
@@ -45,3 +42,8 @@ The directory `/workdir/(USERID)` is automatically mapped to `/workdir` within t
 ifort code.f90
 ./a.out
 ```
+
+
+### As Singularity
+
+(Not yet run - see [BioHPC singularity instructions](https://biohpc.cornell.edu/lab/userguide.aspx?a=software&i=543#c) and [Intel support for Singularity containers](https://github.com/intel/oneapi-containers/tree/master/images/singularity).)
