@@ -1,5 +1,25 @@
 Tips and tricks for working with other people's Matlab programs  
 
+### Adjusting paths globally in a Matlab program
+
+Many authors don't do this, but when you replace hard-coded filepaths in Matlab, please do the following:
+
+Say the author has code like
+
+```
+xlsread('C:\Users\me\submission\AEJMacro\yesterday\data.xlsx')
+```
+
+You should replace this with something like
+
+```
+% Add this ONCE at the top of the program. Do NOT repeat it.
+fpath = 'C:\path\to\where\you\put\the\code'
+% wherever the hard-coded path appears, replace with
+xlsread(fullfile(fpath,'data.xlsx')
+```
+This works on any platform.
+
 ### I am running a Matlab program, but nothing has happened for an hour?
 
 First, check that Matlab is currently busy. Look in the bottom left corner of the Matlab window for text that says "Busy". If it is there, wait! Matlab replications tend to take longer than Stata replications, and can run for 1 or 2 days without signs of progress. The wait time varies heavily for different programs, but if it runs for several days with no signs of progress, ask Lars or Flavio.  
