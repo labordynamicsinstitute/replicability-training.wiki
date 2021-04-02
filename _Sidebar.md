@@ -35,6 +35,7 @@
   - [Cloning and pushing to Bitbucket on CISER](Cloning-and-pushing-to-Bitbucket-on-CISER)
   - [Accessing BioHPC](Getting-access-to-BioHPC-Linux-nodes)
   - [Git errors](Git-errors)
+  - [Git LFS on Bitbucket](Git-LFS-on-Bitbucket)
 - Appendix
   - [Creating and Starting a CISER Custom Red Cloud Machine](Creating-and-Starting-a-CISER-Custom-Red-Cloud-Machine)
   - [Connecting to a CISER Custom Red Cloud Machine](Connect-to-a-Ciser-Custom-Red-Cloud-Machine)
