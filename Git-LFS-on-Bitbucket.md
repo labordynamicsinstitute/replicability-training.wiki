@@ -28,3 +28,6 @@ git lfs pull --include="*" --exclude=""
 
 The [following website](https://stackoverflow.com/questions/45924258/git-lfs-prune-to-remove-files-from-lfs-and-push-to-origin) has JS to delete them when logged in to the Bitbucket interface. 
 
+## Notes
+
+https://github.com/git-lfs/git-lfs/wiki/Implementations
