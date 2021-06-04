@@ -204,3 +204,10 @@ Note the use of the quotes! they are important in this case, because the path co
 - then replace  esttab using "$texdir/table.tex"
 
 If you do it like that, your modified programs will never have your personal path in the program code, only $rootdir and $texdir. Those are defined in the "config.do", and are easy to change by the next replicator.
+
+## Installing grc1leg
+
+If you encounter the `grc1leg` package, it cannot be installed by `ssc install grc1leg`. Use the following:
+```
+net install grc1leg, from("http://www.stata.com/users/vwiggins/")
+```
