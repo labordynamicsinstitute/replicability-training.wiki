@@ -18,28 +18,26 @@ If you run into an issue (e.g., an author requires a version later than the one 
 
 (Strictly speaking, you are not running a different version of Stata, but rather, Stata is configured to act as if it were an older version.)
 
-## Running Stata from the command line
-
-It sometimes is more convenient to run Stata from the command line. How to do this varies by operating system. In almost all cases, you need to know where Stata is installed. 
-
-- Windows: See [this Stata page](https://www.stata.com/support/faqs/windows/batch-mode/). In essence, on CISER nodes, navigate to the directory where the Stata program you want to run is located (here: `master.do`). Then, in the address bar of the file browser, type `powershell`. In the command line window, type
-
-```
-& 'C:\Program Files\Stata16\StataMP-64.exe' /b do .\master.do
-```
-
-will run the program, and create a logfile `master.log` (and any configured log files). 
-
-- Linux/MacOS: Similar to the Windows instructions, in a terminal, navigate (`cd /path/to/directory`) to the directory with the program you want to run. Most Linux systems will have the Stata command in the "path", meaning it will be automatically found. 
-
-```
-stata-mp -b do master.do
-```
-
-will run the program.
-
-
 ## PERSONAL ADO DIRECTORY
+
+### Authors provided ado files (packages) and tell user to install them
+
+Often, they provide the packages in a directory called "packages" or "adofiles". 
+
+In this case, ignore what the authors are saying, and do the following:
+
+- Remember to include the "config.do" file everywhere where it is needed!
+- Add a line to the end of the "config.do"
+
+```
+adopath ++ "${rootdir}/packages"
+```
+
+(adjust the path as needed, remember to use globals!)
+
+which will tell Stata to reference the provided packages, in-place, no installation or copying of files needed.
+
+
 
 ### Ado files not found
 
@@ -85,6 +83,8 @@ where you would create a "ado" directory in the "project" folder you are current
 
 Stata will then install the new extension into that directory instead of c:\ado\plus ([source](https://www.stata.com/support/faqs/programming/personal-ado-directory/) )
 
+
+
 ### I want to run my program in an older version of Stata?
   
 Use the [version](https://www.stata.com/manuals/pversion.pdf) command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
@@ -98,6 +98,14 @@ This fix may be relevant when running into problems with the tobit regression. T
 ## ADO FILES
 
 If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
+
+
+### Installing grc1leg
+
+If you encounter the `grc1leg` package, it cannot be installed by `ssc install grc1leg`. Use the following:
+```
+net install grc1leg, from("http://www.stata.com/users/vwiggins/")
+```
 
 ### Capturing ADO install commands
 
@@ -150,23 +158,45 @@ This may not always work - sometimes authors rely on that reset that happens whe
 
 Always use `include config.do` for `config.do` files however. 
 
-### Stata Errors
 
-#### `Varlist required` error:
+## Running Stata from the command line
+
+It sometimes is more convenient to run Stata from the command line. How to do this varies by operating system. In almost all cases, you need to know where Stata is installed. 
+
+- Windows: See [this Stata page](https://www.stata.com/support/faqs/windows/batch-mode/). In essence, on CISER nodes, navigate to the directory where the Stata program you want to run is located (here: `master.do`). Then, in the address bar of the file browser, type `powershell`. In the command line window, type
+
+```
+& 'C:\Program Files\Stata16\StataMP-64.exe' /b do .\master.do
+```
+
+will run the program, and create a logfile `master.log` (and any configured log files). 
+
+- Linux/MacOS: Similar to the Windows instructions, in a terminal, navigate (`cd /path/to/directory`) to the directory with the program you want to run. Most Linux systems will have the Stata command in the "path", meaning it will be automatically found. 
+
+```
+stata-mp -b do master.do
+```
+
+will run the program.
+
+
+## Stata Errors
+
+### `Varlist required` error:
 
 * May occur if the author calls upon a varlist that s/he forgets to define. Check the other .do files to see if it has been defined elsewhere. If the definition is obvious (based on the article & data) insert a line of code defining it yourself.
 
-#### `Too many values` error:
+### `Too many values` error:
 (SOLUTION?)
 
-#### `Varlist not allowed` error:
+### `Varlist not allowed` error:
 (SOLUTION?)
 
-#### `Maxvar too small` error:
+### `Maxvar too small` error:
 
 * Run .do file using Stata-MP and add `set maxvar 32767` (maximum number of variables) to the `config.do`.
 
-#### `File ___ could not be opened` error:
+### `File ___ could not be opened` error:
 
 * May appear after the `esttab` command when Unix and Windows paths are mixed.
 
@@ -187,7 +217,7 @@ cd $res
 esttab using "Cage_Rueda_Table_4.tex"
 ``` 
 
-#### `Options IK, CCT, and CV have been deprecated` error:
+### `Options IK, CCT, and CV have been deprecated` error:
 
 May occur when using the `bwselect()` option after the `rdrobust` command. To fix this an older version of the `rdrobust` command must be installed. Install this by typing 
 ```
@@ -195,11 +225,11 @@ net install st0366.pkg, from("http://www.stata-journal.com/software/sj14-4/")
 ```
 into the `config.do`. _Don't forget to make a note of this in the Replication.txt!!_
 
-#### `File ___.tmp not found` error:
+### `File ___.tmp not found` error:
 
 * Occurs when the code calls upon a missing temporary dataset (dataset created by the program and then erased). See https://ciser.cornell.edu/how-to-redirect-stata-temp-file-to-a-specific-folder/
 
-#### Problems with "xi" command:
+### Problems with "xi" command:
 
 The outdated command xi may sometimes cause errors that cannot be remedied by using an older version of Stata. To update the syntax follow this example:
 
@@ -211,11 +241,11 @@ This line of code currently produces the error message "invalid name". Correct t
 xi i.year
 xi i.adjustedmsc
 ```
-#### Problems with the "kdens" command:
+### Problems with the "kdens" command:
 
 May require the installation of `kdens` and possibly `moremata`.
 
-#### .tex files cannot be opened 
+### .tex files cannot be opened 
 
 (this is a variant of the "`File ___ could not be opened` error")
 
@@ -241,10 +271,3 @@ Note the use of the quotes! they are important in this case, because the path co
 - then replace  esttab using "$texdir/table.tex"
 
 If you do it like that, your modified programs will never have your personal path in the program code, only $rootdir and $texdir. Those are defined in the "config.do", and are easy to change by the next replicator.
-
-## Installing grc1leg
-
-If you encounter the `grc1leg` package, it cannot be installed by `ssc install grc1leg`. Use the following:
-```
-net install grc1leg, from("http://www.stata.com/users/vwiggins/")
-```
