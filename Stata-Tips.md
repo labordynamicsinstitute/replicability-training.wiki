@@ -1,11 +1,17 @@
 Tips and tricks for working with other people's Stata programs
 
 ## Configuring Stata programs
-If at all possible, include a `config.do` file, based on [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do).
+
+Always include a `config.do` file, based on [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do). This should be added to the top of the authors' do file:
+
+```
+include "config.do"
+```
 
 A more elaborate example is https://gist.github.com/larsvilhuber/6bcf4ff820285a1f1b9cfff2c81ca02b
 
 ## Setting Stata compatibility mode 
+
 You can change the version of Stata that "runs" by including "version ##" as a command. Sometimes authors will specify this, but generally, you should be able to run code in any version of Stata. 
 
 If you run into an issue (e.g., an author requires a version later than the one available to you), you can simply attempt to change the number to the version that you have on your computer or on CISER, or just comment this command out. You should report this in the REPLICATION report. 
@@ -13,23 +19,30 @@ If you run into an issue (e.g., an author requires a version later than the one 
 (Strictly speaking, you are not running a different version of Stata, but rather, Stata is configured to act as if it were an older version.)
 
 ## Running Stata from the command line
+
 It sometimes is more convenient to run Stata from the command line. How to do this varies by operating system. In almost all cases, you need to know where Stata is installed. 
 
 - Windows: See [this Stata page](https://www.stata.com/support/faqs/windows/batch-mode/). In essence, on CISER nodes, navigate to the directory where the Stata program you want to run is located (here: `master.do`). Then, in the address bar of the file browser, type `powershell`. In the command line window, type
+
 ```
 & 'C:\Program Files\Stata16\StataMP-64.exe' /b do .\master.do
 ```
+
 will run the program, and create a logfile `master.log` (and any configured log files). 
 
-- Linux: Similar to the Windows instructions, in a terminal, navigate (`cd /path/to/directory`) to the directory with the program you want to run. Most Linux systems will have the Stata command in the "path", meaning it will be automatically found. 
+- Linux/MacOS: Similar to the Windows instructions, in a terminal, navigate (`cd /path/to/directory`) to the directory with the program you want to run. Most Linux systems will have the Stata command in the "path", meaning it will be automatically found. 
+
 ```
 stata-mp -b do master.do
 ```
+
 will run the program.
 
 
 ## PERSONAL ADO DIRECTORY
+
 ### Ado files not found
+
 **Issue:** When an error message such as `xml_tab command not recognized` or `outreg2 command not recognized` appears...
 
 **Solution** it usually means that you need to first install the command before running the .do file. Try
@@ -46,10 +59,13 @@ followed by
 net install  this_great_command, from(https://this_great_command.com/stata)
 ```
 
+(but see the details in the [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do) - this should be added to the "config.do"!!)
+
 **Great tip:**
 When searching for a package, the Stata help browser will show in the address bar "`net describe  this_great_command, from(https://this_great_command.com/stata)`. Simply copy and paste into your `config.do` and change `describe` to `install`.
 
 **NOTE**
+
 _Please be sure to make a note of this installation in the REPLICATION.md!!_
 
 **Issue:** When trying to install some extension Stata shows an error message such as: `_file c:\ado\plus\next.trk already exists_`
@@ -72,20 +88,25 @@ Stata will then install the new extension into that directory instead of c:\ado\
 ### I want to run my program in an older version of Stata?
   
 Use the [version](https://www.stata.com/manuals/pversion.pdf) command to emulate running the program on an older version. For example, to emulate Stata 12.1, use the following line:  
+
 ```  
 version 12.1 
 ```  
-This fix may be relevant when running into problems with the tobit regression. 
+
+This fix may be relevant when running into problems with the tobit regression. This does not always work. We have some other, somewhat more involved solutions, involving running [Stata in Docker](https://github.com/AEADataEditor/docker-stata) and have access to Stata versions 12, 13, 14, 16, and 17.
 
 ## ADO FILES
+
 If the programs include .ado files, these contain Stata commands that are presumably called from the main .do files.
 
 ### Capturing ADO install commands
+
 If packages need to be installed, the ideal way is to capture them all in a setup program, e.g., `00_setup.do` that is then run before any other .do files. 
 
 For an example, see https://gist.github.com/larsvilhuber/8ead0ba85119e4085e71ab3062760190
 
 ## Exporting Graphs
+
 If a manuscript contains figures but the authors do not include code to automatically export those figures, there exists very straightforward code to fix this.
 
 Stata package information: [Stata Manual](https://www.stata.com/manuals13/g-2graphexport.pdf).
@@ -94,9 +115,12 @@ Syntax:
 > graph export newfilename.suffix [, options]
 
 Example:
+
 > graph export Figure.pdf
+> graph export Figure.png
 
 ## MAIN DO FILE
+
 ### Log files:
 
 * Always create log files for the main **.do** files (unless the **.do** files already contain code creating them). Oftentimes authors will not create separate output files for the results so you’ll be required to scroll through the log file to find them. Log files are also useful for debugging when the code is very long and doesn’t fit into the Stata results window.
@@ -104,6 +128,7 @@ Example:
 * The code for creating log files can be found in the [template-config file](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do). If you need to create more than one log file make sure that you change the name first (adjust `"logfile_`cdate'.log"`).
 
 ### Running other do files
+
 Some code has a main "`replication.do`" or "`main.do`" etc., which will have lines such as
 
 ```
@@ -124,6 +149,7 @@ The difference is that the first one executes the `tables.do` in a somewhat fres
 This may not always work - sometimes authors rely on that reset that happens when you use the `do tables.do` version. 
 
 Always use `include config.do` for `config.do` files however. 
+
 ### Stata Errors
 
 #### `Varlist required` error:
@@ -148,7 +174,14 @@ Always use `include config.do` for `config.do` files however.
 esttab using "$res/Cage_Rueda_Table_4.tex"
 ```
 
+*Solution 1* (preferred)
+
+Verify that `$res` does not contain a Windows "network path" (`\\rschfs\users\A-K\fellow\project`). Rather, it should contain a "letter drive" (`D:/project`). On Unix systems, it may help to remove relative paths (`../project`) and use a fully-qualified path (`/home/user/fellow/project`)
+
+*Solution 2*
+
 Fix this by inserting `cd $res` before the `esttab` command. Then delete the `$res/` part from the file name.
+
 ```
 cd $res
 esttab using "Cage_Rueda_Table_4.tex"
@@ -183,15 +216,19 @@ xi i.adjustedmsc
 May require the installation of `kdens` and possibly `moremata`.
 
 #### .tex files cannot be opened 
+
+(this is a variant of the "`File ___ could not be opened` error")
+
 **Basic idea**: Try setting your global directory (however that is specified in the code) to reference the name of the local drive on CISER. 
 
 Instead of setting the directory as something like: 
-" \\rschfs1x\userRS\K-Q\msw274_RS\aea_workspace\stata-training-redo\aer_replication"
+`\\rschfs1x\userRS\K-Q\msw274_RS\aea_workspace\stata-training-redo\aer_replication`
 
 Replace the beginning part with (where anything after the U: is going to be specific to your project and set up): 
-"U:\aea_workspace\stata-training-redo\aer_replication"
+`U:/aea_workspace/stata-training-redo/aer_replication`
 
 **Suggested solution**
+
 - Make the following modifications to the "config.do"
 - modify, if necessary the last line (where "global rootdir" is set) to reference the local drive on CISER 
 global rootdir "U:/Documents/Workspace/aearep-950/112343/replication_package"
