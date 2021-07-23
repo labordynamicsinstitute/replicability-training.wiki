@@ -23,7 +23,7 @@ Your default home directory (`/home/NETID`) is not shared among group users (sam
 
 ### Using Docker
 
-The BioHPC `docker` command is `docker1`. All files that are shared via the `-v` option must reside on `/workdir/NETID` and cannot be shared across nodes. To get the files to `/workdir/NETID`, the following commands can be used, assuming that your files are in `/home/ecco_lv39/Workspace/aearep-$AEAREP`: 
+The BioHPC `docker` command is `docker1`, see [here](https://biohpc.cornell.edu/lab/userguide.aspx?a=software&i=340#c) for more details. All files that are shared via the `-v` option must reside on `/workdir/NETID` and cannot be shared across nodes. To get the files to `/workdir/NETID`, the following commands can be used, assuming that your files are in `/home/ecco_lv39/Workspace/aearep-$AEAREP`: 
 
 - Sync to `workdir`:
 
