@@ -13,6 +13,7 @@
   - [Fortran Tips](Fortran-Tips)
   - [Jira Tips](Jira-tips)
   - [Data Tips](Data-tips)
+  - [Bash Tips](Tips-and-Tricks-for-Bash-usage)
 - Questionnaires
   - [Questionnaires](Questionnaires)
 - Definitions
