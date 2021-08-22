@@ -1,3 +1,7 @@
+# Pre-publication
+
+> For more detailed and up-to-date instructions, reference [https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html](https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html).
+
 You've already been keeping the [REPLICATION.md](https://github.com/AEADataEditor/replication-template/blob/master/REPLICATION.md) updated as you went along? Then you're almost done!
 
 - Clean up the REPLICATION.md - it should be factual, objective, and not written in the first person.
