@@ -1,3 +1,5 @@
+> For more detailed and up-to-date info, see [https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html](https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html).
+
 Populate the repository
 ---------------------------------
 > Note: the images below refer to a particular example. Your precise parameters will be different.
