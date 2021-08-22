@@ -1,7 +1,11 @@
 ## Pre-publication replications
-Not here.
+
+See [https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html](https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html)
 
 ## Post-publication replications
+
+> This section is likely obsolete. 
+
 Start by downloading the article, and the supplementary materials. 
 - Create a separate directory on your computer for each article
 - You may need to be on-campus to access the article
