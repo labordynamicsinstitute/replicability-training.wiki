@@ -1,4 +1,8 @@
+See [https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html](https://labordynamicsinstitute.github.io/replicability-training-curriculum/aea-jira-workflow-a-guide.html) for details.
+
+
 ## Location
+
 Repositories for AEA Verification are on [https://bitbucket.org/aeaverification/](https://bitbucket.org/aeaverification/). You need to be invited to the group in order to create repositories here.
 
 ## Detailed instructions
@@ -21,5 +25,10 @@ For each paper, create a new repository on Bitbucket, unless one already exists:
 - Keep the other settings (in particular, keep this a **private** repository).
 - Click Import Repository
    - We have now created a Bitbucket repo named something like aearep-123 that has been populated with the latest version of the LDI replication template documents!
+
+
+## Post-publication replications
+
+> This section needs to be adapted for post-publication replication attempts.
 
 :arrow_forward: [Populate the repo](Populating_repository_for_replication).
