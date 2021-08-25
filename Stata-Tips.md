@@ -169,7 +169,7 @@ It sometimes is more convenient to run Stata from the command line. How to do th
 & 'C:\Program Files\Stata16\StataMP-64.exe' /b do .\master.do
 ```
 
-will run the program, and create a logfile `master.log` (and any configured log files). 
+will run the program, and create a logfile `master.log` (and any configured log files). Note that you can also right-click and request "Run (silently)".
 
 - Linux/MacOS: Similar to the Windows instructions, in a terminal, navigate (`cd /path/to/directory`) to the directory with the program you want to run. Most Linux systems will have the Stata command in the "path", meaning it will be automatically found. 
 
@@ -198,17 +198,29 @@ will run the program.
 
 ### `File ___ could not be opened` error:
 
-* May appear after the `esttab` command when Unix and Windows paths are mixed.
+* May appear after the `esttab` command, or when Unix and Windows paths are mixed.
 
 ```
 esttab using "$res/Cage_Rueda_Table_4.tex"
 ```
 
-*Solution 1* (preferred)
+*Solution 1* (most likely)
+
+The directory `$res` has one or more elements that are missing (ie a subdirectory does not exist). For instance, if `$res` resolves to `D:/project/tables` but the subdirectory `tables/` does not exist, Stata will fail.
+
+You need to create the directory, as part of the code (and make a note of this in the report). Add the following line above the problematic line, or in the `config.do`:
+
+```
+cap mkdir "$res"
+```
+
+(NOTE: this will *still* fail if there are additional parts of the path that do not exist.)
+
+*Solution 2* (preferred if Solution 1 does not solve the problem)
 
 Verify that `$res` does not contain a Windows "network path" (`\\rschfs\users\A-K\fellow\project`). Rather, it should contain a "letter drive" (`D:/project`). On Unix systems, it may help to remove relative paths (`../project`) and use a fully-qualified path (`/home/user/fellow/project`)
 
-*Solution 2*
+*Solution 3*
 
 Fix this by inserting `cd $res` before the `esttab` command. Then delete the `$res/` part from the file name.
 
