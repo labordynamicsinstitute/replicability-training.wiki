@@ -20,6 +20,20 @@ xlsread(fullfile(fpath,'data.xlsx')
 ```
 This works on any platform.
 
+### Making a Directory
+
+If you an encounter an error that stems from the code attempting to write to a directory that does not exist, use the `mkdir` function. For example, to create a new folder called "newFolder":
+```
+[status, msg] = mkdir('newFolder')
+```
+This will create the new folder. If the operation succeeds in the folder creation, it will show the following (if it fails you will get a 0):
+```
+status = logical
+   1
+```
+
+More info on this function can be found [here](https://www.mathworks.com/help/matlab/ref/mkdir.html).
+
 ### I am running a Matlab program, but nothing has happened for an hour?
 
 First, check that Matlab is currently busy. Look in the bottom left corner of the Matlab window for text that says "Busy". If it is there, wait! Matlab replications tend to take longer than Stata replications, and can run for 1 or 2 days without signs of progress. The wait time varies heavily for different programs, but if it runs for several days with no signs of progress, ask Lars or Flavio.  
