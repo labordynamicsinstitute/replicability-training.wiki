@@ -27,5 +27,5 @@ export MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu
 singularity pull docker://mathworks/matlab:r2020b
 singularity run matlab_r2020b.sif
 ```
-will run Matlab on BioHPC.
+will run Matlab on BioHPC. If enabling the Cornell VPN, this will also work from a workstation/laptop.
 
