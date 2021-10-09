@@ -19,6 +19,14 @@ These images are referenced on the Docker or Singularity command line as:
 
 `docker` on BioHPC is replaced by `docker1`, see [BioHPC documentation](https://biohpc.cornell.edu/lab/userguide.aspx?a=software&i=340#c)
 
+### Matlab
+
+License server needs to be accessible (on campus or via VPN):
+
+```
+docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu mathworks/matlab:r2020b
+```
+
 ### Singularity
 
 Singularity is an alternate mechanisms, and can run Docker images. For instance,
