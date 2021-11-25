@@ -283,3 +283,11 @@ Note the use of the quotes! they are important in this case, because the path co
 - then replace  esttab using "$texdir/table.tex"
 
 If you do it like that, your modified programs will never have your personal path in the program code, only $rootdir and $texdir. Those are defined in the "config.do", and are easy to change by the next replicator.
+
+### unknown egen function wtmean()
+
+Add package `_gwtmean` to the `config.do`, or `ssc inst _gwtmean`
+
+### unknown egen function .... 
+
+Add package `egenmore` to the `config.do`
