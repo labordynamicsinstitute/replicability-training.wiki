@@ -291,3 +291,22 @@ Add package `_gwtmean` to the `config.do`, or `ssc inst _gwtmean`
 ### unknown egen function .... 
 
 Add package `egenmore` to the `config.do`
+
+### struct_ ms_vcvorthog undefined
+
+You may find this with `ivreg2` or `ivreghdfe`:
+
+```
+struct ms_vcvorthog undefined
+(817 lines skipped)
+(error occurred while loading ivreghdfe.ado)
+r(3000);
+```
+
+Solution: Ensure that you are using the `config.do` correctly, your `config.do` installs the relevant package (`ivreg2`, `ivreghdfe`, etc.), and that `ranktest` is also included. The code in the `config.do` that calls 
+```
+mata: mata mlib index
+```
+should fix any additional issues.
+
+This problem is *always* fixable, contact your Team lead if you run into persistent problems.
