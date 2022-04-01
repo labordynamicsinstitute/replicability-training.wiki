@@ -76,3 +76,8 @@ Matlab may write to temporary directories. If the filesystem is not large enough
 mkdir -p ~/matlabtmp/$PBS_JOBID
 export MATLABWORKDIR=~/matlabtmp/$PBS_JOBID
 ```
+### Running MATLAB without the desktop GUI
+
+```
+matlab -nodisplay -r "addpath(genpath('.')); ABcontracts_master"
+```
