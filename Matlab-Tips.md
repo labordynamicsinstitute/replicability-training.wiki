@@ -47,19 +47,29 @@ Check the following for information on 'xyz'.
 3. google
 
 ### The .m program is using a software extension to MATLAB called "Dynare"
+
 Typically, you are not allowed to install this on the CISER computers. Mark as incomplete on the "Replication_List", adding a note that Dynare is the reason (you do not have it available). Do NOT mark it as "failed"! There is [a process to run this on different computers](Connect-to-a-Ciser-Custom-Red-Cloud-Machine), check with your supervisor.
 
+However, it is not necessary to *install* Dynare*, it is sufficient to unpack the ZIP files. Try the information below first:  
 
-If no information is available, mark the tables/figures that are created using 'xyz' as non-reproducible, due to missing files/code.  
+- Once on the computer with Dynare available, you will need to adjust the path within the Matlab program, telling it to find Dynare
 
-- Once on the computer with Dynare installed, you will probably need to adjust the path within the Matlab program, telling it to find Dynare
+> Example: on the Dynare VM server, this path is `C:\dynare\4.5.7\matlab`
 
-> on the Dynare server at CISER, this path is `C:\dynare\4.5.7\matlab`
+> Example: on the regular CISER nodes, this path is `S:\LDILab\dynare\(SOME VERSION)\matlab`
 
-- You should then edit the master Matlab program of the project you are working on, either [editing or adding the following line](https://www.dynare.org/resources/quick_start/):
+- You should edit the master Matlab program of the project you are working on, either [editing or adding the following line](https://www.dynare.org/resources/quick_start/):
 ```
 addpath  C:\dynare\4.5.7\matlab
 ```
+
+or 
+
+```
+addpath  S:\LDILab\dynare\(SOME VERSION)\matlab
+```
+
+The Matlab program should now run, and call out to the Dynare software as needed.
  
 ### Mention of MEX programs, what do I do?
 (or: MEX files provided for Linux/MacOS, but you need to run on Windows)
