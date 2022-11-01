@@ -125,6 +125,7 @@ Syntax:
 Example:
 
 > graph export Figure.pdf
+
 > graph export Figure.png
 
 ## MAIN DO FILE
