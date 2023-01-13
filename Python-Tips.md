@@ -6,17 +6,21 @@ There are two ways to do this. You will need Python installed. Then
 
 ## Best practice to reproduce a Python paper?
 
-You should create a Python environment that is dedicated to the project. See [Anaconda instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) as one possible method, [pyenv](https://docs.python.org/3/library/venv.html) as another one, though others exist.
+You should create a Python environment that is dedicated to the project. See [Anaconda instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) as one possible method, [venv](https://docs.python.org/3/library/venv.html) as another one, though others exist.
 
-Here's `pyenv` version in a nutshell:
+Here's `venv` version in a nutshell:
 
-- Ensure `pyenv` exists:
+- Ensure `venv` exists:
 ```
-pip install pyenv
+pip3 install pyenv
 ```
 - Create a new environment
 ```
 python3 -m venv /path/to/new/virtual/environment
+```
+or on Windows (adjust!)
+```
+c:\>c:\Python35\python -m venv c:\path\to\myenv
 ```
 ## Jupyter Notebook on CISER
 
