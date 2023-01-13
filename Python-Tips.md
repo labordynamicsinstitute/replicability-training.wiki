@@ -22,6 +22,17 @@ or on Windows (adjust!)
 ```
 c:\>c:\Python35\python -m venv c:\path\to\myenv
 ```
+
+To activate:
+```
+source env/bin/activate
+```
+
+To deactivate:
+```
+deactivate
+```
+
 ## Jupyter Notebook on CISER
 
 If using the default "Jupyter" link in the Start Menu, the working directory won't be right. Assuming that you have set your Workspace to `U:\Documents\Workspace`, the following will create a Jupyter Notebook in the right location (thanks to Louis Liu for creating this Howto)
