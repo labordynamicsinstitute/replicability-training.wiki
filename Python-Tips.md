@@ -1,3 +1,23 @@
+## I am provided a "requirements.txt" file, what do I do?
+
+```
+python -m pip install -r requirements.txt
+```
+or
+```
+pip install -r requirements.txt
+```
+
+will install all the packages listed in the `requirements.txt` file.
+
+## I had to install a few more packages that were not listed. How do I document that?
+
+If the author provided a `requirements.txt`, simply overwrite it, git will track the changes. You can generate the file after you're done testing with
+
+```
+python -m pip freeze > requirements.txt
+```
+
 ## I have a Jupyter notebook, how do I quickly view its contents?
 
 There are two ways to do this. You will need Python installed. Then
