@@ -5,8 +5,19 @@ There are two ways to do this. You will need Python installed. Then
 - To create a PDF version (which can be committed to the repository), run `jupyter-nbconvert name.ipynb --to pdf`, which requires LaTeX to be installed. This should generate a PDF. [Tested on Linux only]
 
 ## Best practice to reproduce a Python paper?
-You should create a Python environment that is dedicated to the project. See [Anaconda instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) as one possible method, though others exist.
 
+You should create a Python environment that is dedicated to the project. See [Anaconda instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) as one possible method, [pyenv](https://docs.python.org/3/library/venv.html) as another one, though others exist.
+
+Here's `pyenv` version in a nutshell:
+
+- Ensure `pyenv` exists:
+```
+pip install pyenv
+```
+- Create a new environment
+```
+python3 -m venv /path/to/new/virtual/environment
+```
 ## Jupyter Notebook on CISER
 
 If using the default "Jupyter" link in the Start Menu, the working directory won't be right. Assuming that you have set your Workspace to `U:\Documents\Workspace`, the following will create a Jupyter Notebook in the right location (thanks to Louis Liu for creating this Howto)
