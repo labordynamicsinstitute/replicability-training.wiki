@@ -91,3 +91,9 @@ export MATLABWORKDIR=~/matlabtmp/$PBS_JOBID
 ```
 matlab -nodisplay -r "addpath(genpath('.')); ABcontracts_master"
 ```
+
+### Getting the filename of the program running
+
+```
+[~, thisFileName, ~] = fileparts(mfilename('fullpath'));
+```
