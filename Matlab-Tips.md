@@ -20,6 +20,14 @@ xlsread(fullfile(fpath,'data.xlsx')
 ```
 This works on any platform.
 
+### Saving a figure
+
+See [`saveas`](https://www.mathworks.com/help/matlab/ref/saveas.html)
+
+```
+saveas(fig,filename)
+```
+
 ### Making a Directory
 
 If you an encounter an error that stems from the code attempting to write to a directory that does not exist, use the `mkdir` function. For example, to create a new folder called "newFolder":
