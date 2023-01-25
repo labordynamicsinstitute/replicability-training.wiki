@@ -37,3 +37,18 @@ For Windows Users
             }
 ```
 (note: on CISER, you may need to adjust `%PROGRAMFILES%`, depending on where Git bash is installed.)
+
+## Advanced usage
+
+### Tmux
+
+On Linux machines, use `tmux` to create text-only sessions that can be reconnected to.
+
+#### Saving tmux buffers
+
+From [here](https://unix.stackexchange.com/questions/26548/write-all-tmux-scrollback-to-a-file)
+
+-   Use `prefix + :`, then type in `capture-pane -S -3000 + Return`. (Replace `-3000` with however many lines you'd like to save, or with `-` for all lines.) This copies those lines into a buffer.
+-   Then, to save the buffer to a file, just use `prefix + :` again, and type in `save-buffer filename.txt + return`.
+
+(By default `Prefix` is `Ctrl+B`.)
