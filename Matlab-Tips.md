@@ -1,6 +1,6 @@
 Tips and tricks for working with other people's Matlab programs  
 
-### Adjusting paths globally in a Matlab program
+## Adjusting paths globally in a Matlab program
 
 Many authors don't do this, but when you replace hard-coded filepaths in Matlab, please do the following:
 
@@ -20,7 +20,7 @@ xlsread(fullfile(fpath,'data.xlsx')
 ```
 This works on any platform.
 
-### Saving a figure
+## Saving a figure
 
 See [`saveas`](https://www.mathworks.com/help/matlab/ref/saveas.html)
 
@@ -28,7 +28,7 @@ See [`saveas`](https://www.mathworks.com/help/matlab/ref/saveas.html)
 saveas(fig,filename)
 ```
 
-### Making a Directory
+## Making a Directory
 
 If you an encounter an error that stems from the code attempting to write to a directory that does not exist, use the `mkdir` function. For example, to create a new folder called "newFolder":
 ```
@@ -46,7 +46,7 @@ More info on this function can be found [here](https://www.mathworks.com/help/ma
 
 First, check that Matlab is currently busy. Look in the bottom left corner of the Matlab window for text that says "Busy". If it is there, wait! Matlab replications tend to take longer than Stata replications, and can run for 1 or 2 days without signs of progress. The wait time varies heavily for different programs, but if it runs for several days with no signs of progress, ask Lars or Flavio.  
 
-### I get an error `Undefined function or variable 'xyz'`?
+## I get an error `Undefined function or variable 'xyz'`?
 
 Check the following for information on 'xyz'.
 
@@ -54,7 +54,7 @@ Check the following for information on 'xyz'.
 2. article
 3. google
 
-### The .m program is using a software extension to MATLAB called "Dynare"
+## The .m program is using a software extension to MATLAB called "Dynare"
 
 Typically, you are not allowed to install this on the CISER computers. Mark as incomplete on the "Replication_List", adding a note that Dynare is the reason (you do not have it available). Do NOT mark it as "failed"! There is [a process to run this on different computers](Connect-to-a-Ciser-Custom-Red-Cloud-Machine), check with your supervisor.
 
@@ -79,7 +79,7 @@ addpath  S:\LDILab\dynare\(SOME VERSION)\matlab
 
 The Matlab program should now run, and call out to the Dynare software as needed.
  
-### Mention of MEX programs, what do I do?
+## Mention of MEX programs, what do I do?
 (or: MEX files provided for Linux/MacOS, but you need to run on Windows)
 
 - There should be `.cpp` files provided - if not, they should be requested from the author
@@ -94,13 +94,23 @@ Matlab may write to temporary directories. If the filesystem is not large enough
 mkdir -p ~/matlabtmp/$PBS_JOBID
 export MATLABWORKDIR=~/matlabtmp/$PBS_JOBID
 ```
-### Running MATLAB without the desktop GUI
+## Running MATLAB without the desktop GUI
+
+### Linux
 
 ```
 matlab -nodisplay -r "addpath(genpath('.')); ABcontracts_master"
 ```
 
-### Getting the filename of the program running
+### Windows
+
+See [these instructions](https://www.mathworks.com/matlabcentral/answers/102082-how-do-i-call-matlab-from-the-dos-prompt) for finding the Matlab binary on the system. Then
+
+```
+ start matlab -nosplash -nodesktop -minimize -r matlab_filename_here -logfile c:\temp\logfile
+```
+
+## Getting the filename of the program running
 
 ```
 [~, thisFileName, ~] = fileparts(mfilename('fullpath'));
