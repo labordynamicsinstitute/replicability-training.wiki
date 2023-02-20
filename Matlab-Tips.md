@@ -115,3 +115,13 @@ See [these instructions](https://www.mathworks.com/matlabcentral/answers/102082-
 ```
 [~, thisFileName, ~] = fileparts(mfilename('fullpath'));
 ```
+
+## Getting the Matlab versions and toolboxes
+
+```
+ver
+```
+
+## Also see
+
+- [Docker tips for Matlab](https://github.com/labordynamicsinstitute/replicability-training/wiki/Docker-Tips)
