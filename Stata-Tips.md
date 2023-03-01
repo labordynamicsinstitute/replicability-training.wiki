@@ -56,8 +56,52 @@ followed by
 ```
 net install  this_great_command, from(https://this_great_command.com/stata)
 ```
+In some cases, this will be a reference to the Stata Journal packages, which do NOT have the same name as the command they provide:
 
-(but see the details in the [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do) - this should be added to the "config.do"!!)
+```
+search frmttable
+```
+
+yields:
+```
+Search of official help files, FAQs, Examples, and Stata Journals
+-----------------------------------------------------------------
+
+SJ-12-4 sg97_5  . A programmer's command to build formatted statistical tables
+        (help frmttable if installed) . . . . . . . . . . . . . . J. L. Gallup
+        Q4/12   SJ 12(4):655--673
+        create formatted tables from statistics and write them to
+        Word or LaTeX files
+```
+
+Further below, you see this in a different way:
+
+```
+5 packages found (Stata Journal listed first)
+---------------------------------------------
+
+sg97_5 from http://www.stata-journal.com/software/sj12-4
+    SJ12-4 sg97_5. Update: A programmer's command... / Update: A programmer's
+    command to build / formatted statistical tables / by John Luke Gallup,
+    Portland State University / Support:  jlgallup@pdx.edu / After
+    installation, type help frmttable
+```
+
+Now you see how to construct this with a one-line net install command:
+
+```
+net install <pkgname>, from(<pkgurl>)
+```
+
+where you replace `<pkgname>` with the name of the Stata Journal package (here: `sg97_5`) and the `from()` command gets the URL that is listed in the help.
+
+For `frmttable`, this yields:
+
+```
+net install sg97_5, from(http://www.stata-journal.com/software/sj12-4)
+```
+
+which you should add to the end of the `config.do` you've crafted based on the  [template-config.do](https://github.com/AEADataEditor/replication-template/blob/master/template-config.do).
 
 **Great tip:**
 When searching for a package, the Stata help browser will show in the address bar "`net describe  this_great_command, from(https://this_great_command.com/stata)`. Simply copy and paste into your `config.do` and change `describe` to `install`.
