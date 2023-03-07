@@ -17,7 +17,7 @@ This works on a generic Linux box:
 ```
 docker pull intel/oneapi-hpckit
 cd /place/to/code
-docker run -v $(pwd):/workspace -it intel/oneapi-hpckit
+docker run -v $(pwd):/workspace -w /workspace -it intel/oneapi-hpckit
 ```
 
 which starts the Docker image, mapping the directory `place/to/code` to the directory `/workspace` within the Docker image.
