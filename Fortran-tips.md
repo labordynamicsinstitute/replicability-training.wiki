@@ -17,6 +17,9 @@ This works on a generic Linux box:
 ```
 docker pull intel/oneapi-hpckit
 cd /place/to/code
+```
+and then
+```
 docker run -v $(pwd):/workspace -w /workspace -it intel/oneapi-hpckit
 ```
 
