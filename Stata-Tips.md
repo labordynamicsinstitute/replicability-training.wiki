@@ -127,7 +127,19 @@ where you would create a "ado" directory in the "project" folder you are current
 
 Stata will then install the new extension into that directory instead of c:\ado\plus ([source](https://www.stata.com/support/faqs/programming/personal-ado-directory/) )
 
+#### `reg2hdfespatial` and `ols_spatial_HAC`
 
+These programs are usually included. If they are not, they can be installed using the following commands:
+
+```
+cap mkdir reg2hdfespatial
+copy http://www.trfetzer.com/wp-content/uploads/reg2hdfespatial-id1id2.ado reg2hdfespatial/reg2hdfespatial.ado
+copy https://www.dropbox.com/s/pf2vtvgqhjk7rc8/spatial_HAC.zip?dl=1 spatial_HAC.zip
+unzipfile spatial_HAC.zip // should create a directory "spatial_HAC"
+local pwd : pwd
+adopath ++ "`pwd'/spatial_HAC"
+adopath ++ "`pwd'/reg2hdfespatial"
+```
 
 ### I want to run my program in an older version of Stata?
   
