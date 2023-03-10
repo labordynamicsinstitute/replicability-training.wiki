@@ -26,6 +26,13 @@ License server needs to be accessible (on campus or via VPN):
 ```
 docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu mathworks/matlab:r2020b
 ```
+to obtain shell or
+
+```
+docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu mathworks/matlab:r2020b \
+  matlab -nodisplay -r "addpath(genpath('.')); main.m"
+```
+to run some code.
 
 ### Singularity
 
