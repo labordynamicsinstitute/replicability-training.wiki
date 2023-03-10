@@ -78,6 +78,8 @@ addpath  S:\LDILab\dynare\(SOME VERSION)\matlab
 ```
 
 The Matlab program should now run, and call out to the Dynare software as needed.
+
+If a specific version is mentioned and is not there, download it from the [Dynare website](https://www.dynare.org/download/) - choose the **ZIP** version. Then unzip it to the S drive (move it around if necessary so you get the same structure as in the example above, i.e. `S:\LDILab\dynare\(SOME VERSION)\matlab`). Then include the `addpath` command as before.
  
 ## Mention of MEX programs, what do I do?
 (or: MEX files provided for Linux/MacOS, but you need to run on Windows)
