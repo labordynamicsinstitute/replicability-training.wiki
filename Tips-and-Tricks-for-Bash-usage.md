@@ -52,3 +52,14 @@ From [here](https://unix.stackexchange.com/questions/26548/write-all-tmux-scroll
 -   Then, to save the buffer to a file, just use `prefix + :` again, and type in `save-buffer filename.txt + return`.
 
 (By default `Prefix` is `Ctrl+B`.)
+
+### Collecting screen output from command line stuff
+
+```
+julia program.jl | tee name_of_log_file.log
+```
+or more sophisticated
+
+```
+julia program.jl | tee logfile_$(date +%F-%H-%m).log
+```
