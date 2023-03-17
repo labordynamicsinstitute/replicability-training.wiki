@@ -47,3 +47,28 @@ singularity run matlab_r2020b.sif
 ```
 will run Matlab on BioHPC. If enabling the Cornell VPN, this will also work from a workstation/laptop.
 
+## Converting Matlab fig images to PNG
+
+Some authors may have generated Matlab `fig` images. To convert them, set the directory to where the `fig` files are, and run the following code:
+
+```
+myDir = pwd
+convertto = "png"
+
+myFiles = dir(fullfile(myDir,'*.fig')); %gets all fig files in struct
+for k = 1:length(myFiles)
+  baseFileName = myFiles(k).name;
+  [p,baseName,extension]=fileparts(baseFileName);
+  fprintf(1, 'Now reading %s\n', baseFileName);
+  figs = openfig(baseFileName);
+  for K = 1 : length(figs)
+      newfilename =  fullfile(baseName + "." + convertto)
+      saveas(figs(K), newfilename);
+  end
+end
+exit
+
+```
+
+(the program is also available in the [tools folder](https://github.com/AEADataEditor/replication-template/blob/master/tools/matlab_convert_fig.m))
+
