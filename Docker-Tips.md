@@ -29,7 +29,10 @@ docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu mat
 to obtain shell or
 
 ```
-docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu mathworks/matlab:r2020b \
+docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu \
+  -v "$(pwd)":/project \
+  -w /project \
+  mathworks/matlab:r2020b \
   matlab -nodisplay -r "addpath(genpath('.')); main.m"
 ```
 to run some code.
