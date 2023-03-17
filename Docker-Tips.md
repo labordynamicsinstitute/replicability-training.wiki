@@ -33,9 +33,9 @@ docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu \
   -v "$(pwd)":/project \
   -w /project \
   mathworks/matlab:r2020b \
-  matlab -nodisplay -r "addpath(genpath('.')); main.m"
+  matlab -nodisplay -r "addpath(genpath('.')); main"
 ```
-to run some code.
+to run some code contained in the file `main.m`.
 
 ### Singularity
 
