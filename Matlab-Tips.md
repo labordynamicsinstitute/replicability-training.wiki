@@ -56,9 +56,9 @@ Check the following for information on 'xyz'.
 
 ## The .m program is using a software extension to MATLAB called "Dynare"
 
-Typically, you are not allowed to install this on the CISER computers. Mark as incomplete on the "Replication_List", adding a note that Dynare is the reason (you do not have it available). Do NOT mark it as "failed"! There is [a process to run this on different computers](Connect-to-a-Ciser-Custom-Red-Cloud-Machine), check with your supervisor.
+Typically, you are not allowed to install this on the CISER computers. If your case is urgent, mark as incomplete on the "Replication_List", adding a note that Dynare is the reason (you do not have it available). Do NOT mark it as "failed"! There is [a process to run this on different computers](Connect-to-a-Ciser-Custom-Red-Cloud-Machine), check with your supervisor.
 
-However, it is not necessary to *install* Dynare*, it is sufficient to unpack the ZIP files. Try the information below first:  
+However, it is not necessary to *install* Dynare, it is sufficient to unpack the ZIP files. Try the information below first if time permits:  
 
 - Once on the computer with Dynare available, you will need to adjust the path within the Matlab program, telling it to find Dynare
 
@@ -74,12 +74,14 @@ addpath  C:\dynare\4.5.7\matlab
 or 
 
 ```
-addpath  S:\LDILab\dynare\(SOME VERSION)\matlab
+addpath  "S:\LDILab\dynare\(SOME VERSION)\matlab"
 ```
 
 The Matlab program should now run, and call out to the Dynare software as needed.
 
 If a specific version is mentioned and is not there, download it from the [Dynare website](https://www.dynare.org/download/) - choose the **ZIP** version. Then unzip it to the S drive (move it around if necessary so you get the same structure as in the example above, i.e. `S:\LDILab\dynare\(SOME VERSION)\matlab`). Then include the `addpath` command as before.
+
+If you don't have access to the S drive yet, temporarily adjust the path in the Matlab program to where you have unzipped Dynare. Move the unzipped files to the S drive once you get access.
  
 ## Mention of MEX programs, what do I do?
 (or: MEX files provided for Linux/MacOS, but you need to run on Windows)
