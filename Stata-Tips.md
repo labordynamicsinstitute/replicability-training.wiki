@@ -277,6 +277,8 @@ cap mkdir "$res"
 
 Verify that `$res` does not contain a Windows "network path" (`\\rschfs\users\A-K\fellow\project`). Rather, it should contain a "letter drive" (`D:/project`). On Unix systems, it may help to remove relative paths (`../project`) and use a fully-qualified path (`/home/user/fellow/project`)
 
+> For reference: Filed with the package author on [Github](https://github.com/benjann/estout/issues/58)
+
 *Solution 3*
 
 Fix this by inserting `cd $res` before the `esttab` command. Then delete the `$res/` part from the file name.
