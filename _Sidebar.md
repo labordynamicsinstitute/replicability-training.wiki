@@ -9,6 +9,7 @@
   - [SAS tips](SAS-tips)
   - [Stata Tips](Stata-Tips)
   - [Python Tips](Python-Tips)
+  - [Julia Tips](Julia-Tips)
   - [Fortran Tips](Fortran-Tips)
   - [Jira Tips](Jira-tips)
   - [Data Tips](Data-tips)
