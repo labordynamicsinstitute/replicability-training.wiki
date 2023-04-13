@@ -13,7 +13,9 @@ Go to the [BioHPC account request page](https://biohpc.cornell.edu/NewUserReques
 
 ## Access a node
 
-See [Getting Started Guide](https://biohpc.cornell.edu/lab/userguide.aspx?a=quickstart), but SSH is the best path (if you don't need graphical applications).
+See [Getting Started Guide](https://biohpc.cornell.edu/lab/userguide.aspx?a=quickstart) and [Remote Access](https://biohpc.cornell.edu/lab/doc/Remote_access.pdf). SSH is the best path (if you don't need graphical applications).
+
+Note that, for off-campus access, you will need to use Cornell VPN. Instructions can be found [here](https://it.cornell.edu/cuvpn).
 
 ## Notes
 
