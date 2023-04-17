@@ -26,10 +26,24 @@ All package install functions in R should work "as-is", unless they explicitly d
 
 ## Running R Scripts on CISER
 
-Suppose that you would like to run a R script called "test.R" from the command line in CISER, and that you would like to create a log file, "test.txt", for your run. Then in your shell (e.g. Git Bash), enter the following:
+Note: Please take note of your present working directory prior to running any code. This will help us debug any issues with running R on the command line.
 
 ```r
-"C:\Program Files\R\R-4.2.0\bin\x64\R.exe" CMD BATCH "U:\AEAworkspace\test\test.R" "U:\AEAworkspace\test\test.txt"
+pwd
 ```
 
-Here, "`U:\AEAworkspace\test\test.R`" and `"U:\AEAworkspace\test\test.txt"` should be replaced with your file paths to "test.R" and "test.txt", respectively. (You can also rename "test.txt" as needed.)
+Suppose that you would like to run a R script called "test.R" from the command line in CISER, and that you would like to create a log file, "test.Rout", for your run. Then in your shell (e.g. Git Bash), enter the following:
+
+```r
+"C:\Program Files\R\R-4.2.0\bin\x64\R.exe" CMD BATCH "U:\AEAworkspace\test\test.R" "U:\AEAworkspace\test\test.Rout"
+```
+
+Here, "`U:\AEAworkspace\test\test.R`" and `"U:\AEAworkspace\test\test.Rout"` should be replaced with your file paths to "test.R" and "test.Rout", respectively. (You can also rename "test.Rout" as needed.)
+
+Alternatively, you can use relative paths to the script and log files. Please be sure to right-click and open your shell from the directory the script is located in.
+
+Note: If you do not specify the name of the log file (e.g. by omitting "U:\AEAworkspace\test\test.Rout"), a log file will still be produced once the R script stops running. This log file will be a .Rout file located in your present working directory. However, if the R script is running, or if it has run into an error, you will need to manually quit R from the command line in order to produce this automatic log file. You can do this by typing the following in your shell:
+
+```r
+q()
+```
