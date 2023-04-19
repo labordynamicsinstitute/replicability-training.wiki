@@ -31,6 +31,14 @@ You can check if its there by running this command:
 grep umask $HOME/.bash*
 ```
 
+## Fixing permission issues
+
+Sometimes, permissions get out of sync and prevent your collaborators from accessing your files. Do this to fix it.
+
+```
+cd /to/the/right/location
+chmod -R g+rwX problematic_directory
+``` 
 ## Notes
 
 ### Shared directory
