@@ -17,6 +17,20 @@ See [Getting Started Guide](https://biohpc.cornell.edu/lab/userguide.aspx?a=quic
 
 Note that, for off-campus access, you will need to use Cornell VPN. Instructions can be found [here](https://it.cornell.edu/cuvpn).
 
+## Setting up the right permissions
+
+Run this ONCE the first time you ever access BioHPC:
+
+```
+echo "umask 007" >> $HOME/.bash_profile
+```
+
+You can check if its there by running this command:
+
+```
+grep umask $HOME/.bash*
+```
+
 ## Notes
 
 ### Shared directory
