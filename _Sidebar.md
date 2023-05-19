@@ -11,6 +11,7 @@
   - [Python Tips](Python-Tips)
   - [Julia Tips](Julia-Tips)
   - [Fortran Tips](Fortran-Tips)
+  - [Mathematica Tips](Mathematica-tips)
   - [Jira Tips](Jira-tips)
   - [Data Tips](Data-tips)
   - [Bash Tips](Tips-and-Tricks-for-Bash-usage)
