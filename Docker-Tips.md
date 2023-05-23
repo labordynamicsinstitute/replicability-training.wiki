@@ -21,19 +21,24 @@ These images are referenced on the Docker or Singularity command line as:
 
 ### Matlab
 
-License server needs to be accessible (on campus or via VPN):
+License server needs to be accessible (on campus or via VPN). Set the main file and license server:
 
 ```
-docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu mathworks/matlab:r2020b
+MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu
+main="main"
+MLM_DOCKER="mathworks/matlab:r2020b"
+
+```
+docker run -it --rm -e MLM_LICENSE_FILE=$MLM_LICENSE_FILE $MLM_DOCKER
 ```
 to obtain shell or
 
 ```
-docker run -it --rm -e MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu \
+docker run -it --rm -e MLM_LICENSE_FILE=$MLM_LICENSE_FILE  \
   -v "$(pwd)":/project \
   -w /project \
-  mathworks/matlab:r2020b \
-  matlab -nodisplay -r "addpath(genpath('.')); main"
+  $MLM_DOCKER \
+  matlab -nodisplay -r "addpath(genpath('.')); $main"
 ```
 to run some code contained in the file `main.m`.
 
