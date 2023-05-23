@@ -27,6 +27,7 @@ License server needs to be accessible (on campus or via VPN). Set the main file 
 MLM_LICENSE_FILE=27000@infrastructure3.tc.cornell.edu
 main="main"
 MLM_DOCKER="mathworks/matlab:r2020b"
+```
 
 ```
 docker run -it --rm -e MLM_LICENSE_FILE=$MLM_LICENSE_FILE $MLM_DOCKER
