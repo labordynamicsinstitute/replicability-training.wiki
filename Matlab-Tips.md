@@ -10,14 +10,21 @@ Say the author has code like
 xlsread('C:\Users\me\submission\AEJMacro\yesterday\data.xlsx')
 ```
 
-You should replace this with something like
+You should do the following:
+
+- Copy [`template-config.m`](https://raw.githubusercontent.com/AEADataEditor/replication-template-development/development/template-config.m) to the directory of the Matlab script you are running (see below how to run Matlab jobs)
+- Adjust the options. 
+- Add the line `config` to the main Matlab script.
+
+Then
 
 ```
 % Add this ONCE at the top of the program. Do NOT repeat it.
-fpath = 'C:\path\to\where\you\put\the\code'
+config
 % wherever the hard-coded path appears, replace with
-xlsread(fullfile(fpath,'data.xlsx')
+xlsread(fullfile(rootdir,'data.xlsx')
 ```
+
 This works on any platform.
 
 ## Saving a figure
@@ -56,7 +63,7 @@ Check the following for information on 'xyz'.
 
 ## The .m program is using a software extension to MATLAB called "Dynare"
 
-Typically, you are not allowed to install this on the CISER computers. If your case is urgent, mark as incomplete on the "Replication_List", adding a note that Dynare is the reason (you do not have it available). Do NOT mark it as "failed"! There is [a process to run this on different computers](Connect-to-a-Ciser-Custom-Red-Cloud-Machine), check with your supervisor.
+Typically, you are not allowed to install this on the CCSS computers. 
 
 However, it is not necessary to *install* Dynare, it is sufficient to unpack the ZIP files. Try the information below first if time permits:  
 
@@ -64,7 +71,9 @@ However, it is not necessary to *install* Dynare, it is sufficient to unpack the
 
 > Example: on the Dynare VM server, this path is `C:\dynare\4.5.7\matlab`
 
-> Example: on the regular CISER nodes, this path is `S:\LDILab\dynare\(SOME VERSION)\matlab`
+> Example: on the old CISER nodes, this path is `S:\LDILab\dynare\(SOME VERSION)\matlab`
+
+> Example: on the newer CCSS-Cloud nodes, this path is `L:\common\dynare\(SOME VERSION)\matlab`
 
 - You should edit the master Matlab program of the project you are working on, either [editing or adding the following line](https://www.dynare.org/resources/quick_start/):
 ```
