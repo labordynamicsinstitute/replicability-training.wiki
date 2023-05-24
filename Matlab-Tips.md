@@ -103,16 +103,20 @@ export MATLABWORKDIR=~/matlabtmp/$PBS_JOBID
 ### Linux
 
 ```
-matlab -nodisplay -r "addpath(genpath('.')); ABcontracts_master"
+matlab -nodisplay -r "addpath(genpath('.')); main"
 ```
+
+where `main.m` is the Matlab program you want to run (you omit the `.m` when calling it).
 
 ### Windows
 
-See [these instructions](https://www.mathworks.com/matlabcentral/answers/102082-how-do-i-call-matlab-from-the-dos-prompt) for finding the Matlab binary on the system. Then
+See [these instructions](https://www.mathworks.com/matlabcentral/answers/102082-how-do-i-call-matlab-from-the-dos-prompt) for finding the Matlab binary on the system. However, this should work "out of the box" on CCSS-managed systems from the Bash prompt. 
 
 ```
-start matlab -nosplash -nodesktop -minimize -r matlab_filename_here -logfile matlab.log
+start matlab -nosplash -nodesktop -minimize -r  "addpath(genpath('.'));main"  -logfile matlab.log
 ```
+
+where `main.m` is the Matlab program you want to run (you omit the `.m` when calling it).
 
 Note that this will still open a Matlab window in the background (check your taskbar). 
 
