@@ -111,8 +111,10 @@ matlab -nodisplay -r "addpath(genpath('.')); ABcontracts_master"
 See [these instructions](https://www.mathworks.com/matlabcentral/answers/102082-how-do-i-call-matlab-from-the-dos-prompt) for finding the Matlab binary on the system. Then
 
 ```
- start matlab -nosplash -nodesktop -minimize -r matlab_filename_here -logfile c:\temp\logfile
+start matlab -nosplash -nodesktop -minimize -r matlab_filename_here -logfile matlab.log
 ```
+
+Note that this will still open a Matlab window in the background (check your taskbar). 
 
 ## Getting the filename of the program running
 
