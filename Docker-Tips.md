@@ -29,6 +29,12 @@ main="main"
 MLM_DOCKER="mathworks/matlab:r2020b"
 ```
 
+Possible alternative (with installed Toolboxes):
+
+```
+MLM_DOCKER="registry.codeocean.com/codeocean/matlab:2021b-ubuntu20.04"
+```
+
 ```
 docker run -it --rm -e MLM_LICENSE_FILE=$MLM_LICENSE_FILE $MLM_DOCKER
 ```
