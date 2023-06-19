@@ -35,6 +35,15 @@ See [`saveas`](https://www.mathworks.com/help/matlab/ref/saveas.html)
 saveas(fig,filename)
 ```
 
+For instance
+
+```
+bar(x);
+saveas(gcf,'Barchart.png')
+```
+
+(for the report, always save as PNG, as it is easier to integrate into the report)
+
 ## Making a Directory
 
 If you an encounter an error that stems from the code attempting to write to a directory that does not exist, use the `mkdir` function. For example, to create a new folder called "newFolder":
