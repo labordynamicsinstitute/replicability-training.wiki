@@ -10,6 +10,7 @@ Go to the [BioHPC account request page](https://biohpc.cornell.edu/NewUserReques
   - cbsuecco02: up to 7 days
   - all others: up to 3 days
   - in both cases, renewable
+- Then go to 'My Reservations' and share the reservation with Lars (`lv39`) and others, if necessary.
 
 ## Access a node
 
