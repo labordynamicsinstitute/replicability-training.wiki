@@ -150,6 +150,15 @@ Note that this will still open a Matlab window in the background (check your tas
 ver
 ```
 
+## Unzipping files from within Matlab
+
+```
+display 'Unzipping a few large folders'
+cd benchmark; unzip('benchmark.zip'); cd(rootdir);
+cd sensitivity; unzip('sensitivity.zip'); cd(rootdir);
+cd richer; unzip('richer.zip'); cd(rootdir);
+```
+
 ## Also see
 
 - [Docker tips for Matlab](https://github.com/labordynamicsinstitute/replicability-training/wiki/Docker-Tips)
