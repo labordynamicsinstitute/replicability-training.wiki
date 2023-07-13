@@ -4,7 +4,7 @@ Fortran can come in several flavors, the most frequent being Intel Fortran and G
 
 Through compiler versions 2019.x, these are typically installed, and may require a license. On Windows, requires additional software (Visual Studio - not Code! - and various libraries.
 
-> We have an installation in the CISER VMs. Ask.
+> Running on Windows is complicated....
 
 ### As Docker
 
