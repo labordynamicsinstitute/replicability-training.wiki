@@ -8,7 +8,9 @@ Through compiler versions 2019.x, these are typically installed, and may require
 
 ### As Docker
 
-From 2021.x on, Intel also offers a license-free Docker solution. This makes it much simpler - at least on Linux - to run compilers. See [Intel page](https://software.intel.com/content/www/us/en/develop/documentation/get-started-with-intel-oneapi-hpc-linux/top/using-containers.html). In a nutshell, if you already have Docker installed,
+From 2021.x on, Intel also offers a license-free Docker solution. This makes it much simpler - at least on Linux - to run compilers. See [Intel page](https://software.intel.com/content/www/us/en/develop/documentation/get-started-with-intel-oneapi-hpc-linux/top/using-containers.html). In a nutshell, if you already have Docker installed, do the following steps.
+
+> On BioHPC, replace `docker` with `docker1`.
 
 #### Running the Intel Docker version of the Fortran compiler
 
@@ -31,20 +33,9 @@ ifort code.f90
 ./a.out
 ```
 
-> We have a Ubuntu CISER VM with Docker pre-installed. Ask.
+(you may need to also mention other f90 files, e.g. `ifort library.f90 code.f90`)
 
-This works on BioHPC:
-
-```
-docker1 pull intel/oneapi-hpckit
-docker run -it intel/oneapi-hpckit
-```
-The directory `/workdir/(USERID)` is automatically mapped to `/workdir` within the Docker image:
-
-```
-ifort code.f90
-./a.out
-```
+> On BioHPC, The directory `/workdir/(USERID)` is automatically mapped to `/workdir` within the Docker image:
 
 
 ### As Singularity
