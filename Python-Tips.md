@@ -70,7 +70,9 @@ To deactivate:
 deactivate
 ```
 
-## Jupyter Notebook on CISER
+## Jupyter Notebook on CISER (CCSS-Classic)
+
+> This may not be the way it works on CCSS-Cloud.
 
 If using the default "Jupyter" link in the Start Menu, the working directory won't be right. Assuming that you have set your Workspace to `U:\Documents\Workspace`, the following will create a Jupyter Notebook in the right location (thanks to Louis Liu for creating this Howto)
 
