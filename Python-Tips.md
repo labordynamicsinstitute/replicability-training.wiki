@@ -70,7 +70,24 @@ To deactivate:
 deactivate
 ```
 
-## Jupyter Notebook on CISER (CCSS-Classic)
+## Jupyter Notebook/JupyterLab on CCSS systems (or Windows)
+
+### Using standard Python
+
+> Ideally, create an environment first, see above!
+
+Install Jupyter Python packages:
+
+```
+pip install jupyter
+jupyter lab
+```
+
+which will start a browser window with the Jupyter Lab interface.  
+
+### Using Anaconda
+
+This is known to work on  CISER (CCSS-Classic).
 
 > This may not be the way it works on CCSS-Cloud.
 
