@@ -121,7 +121,7 @@ export MATLABWORKDIR=~/matlabtmp/$PBS_JOBID
 ### Linux
 
 ```
-matlab -nodisplay -r "addpath(genpath('.')); main"
+matlab -nodisplay -r "addpath(genpath('.')); main" -logfile matlab.log
 ```
 
 where `main.m` is the Matlab program you want to run (you omit the `.m` when calling it).
