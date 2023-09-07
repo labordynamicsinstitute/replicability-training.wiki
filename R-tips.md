@@ -1,4 +1,5 @@
 ## Pathnames
+
 Use **single** forward slashes everywhere ([source](http://www.dummies.com/programming/r/how-to-work-with-files-and-folders-in-r/)):
 
 For a Windows path that would read `F:\\rschfs1x\userRS\F-J\XXXX_RS\Documents\Workspace\app.20160004`, use 
@@ -6,7 +7,16 @@ For a Windows path that would read `F:\\rschfs1x\userRS\F-J\XXXX_RS\Documents\Wo
 ```r
 lest<-read.dta("F:/rschfs1x/userRS/F-J/XXXX_RS/Documents/Workspace/app.20160004/ddd_long.dta")
 ``` 
+
+Even better, use the `file.path()` function:
+
+```r
+rootdir <- "F:/rschfs1x/userRS/F-J/XXXX_RS/Documents/Workspace/app.20160004"
+lest    <- read.dta(file.path(rootdir,"ddd_long.dta")
+```
+
 ## Package Dependency - if you want to use an earlier version of a package
+
 The trick is to use the COPY of the CRAN repository at <strike>Microsoft, called the MRAN.</strike> Posit/Rstudio, called the "[Posit Package Manager](https://packagemanager.posit.co/)". 
 
 At the top of any R code - or, even better, at the top of the "config.R" - add the following lines:
