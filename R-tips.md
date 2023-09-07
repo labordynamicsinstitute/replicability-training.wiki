@@ -93,7 +93,7 @@ Error in contrib.url(repos, "source") :
 
 If you get this error, you need to set a CRAN repository within R. The best way is to set it globally, once and for all (as per [this note](https://www.r-bloggers.com/2011/11/permanently-setting-the-cran-repository/). You can do this by manually editing the `.Rprofile` file, or simply running the following command:
 
-```r
+```bash
 echo '# set the default repository
 local({
   r <- getOption("repos")
@@ -106,4 +106,5 @@ if ( !file.exists(Sys.getenv("R_LIBS_USER") ) ) {
 } ' > $HOME/.Rprofile
 ```
 
+but see about the correct setting for `r["CRAN"]` [here](#package-dependency---if-you-want-to-use-an-earlier-version-of-a-package)
 
