@@ -7,13 +7,14 @@ For a Windows path that would read `F:\\rschfs1x\userRS\F-J\XXXX_RS\Documents\Wo
 lest<-read.dta("F:/rschfs1x/userRS/F-J/XXXX_RS/Documents/Workspace/app.20160004/ddd_long.dta")
 ``` 
 ## Package Dependency - if you want to use an earlier version of a package
-The trick is to use the COPY of the CRAN repository at Microsoft, called the MRAN.
+The trick is to use the COPY of the CRAN repository at <strike>Microsoft, called the MRAN.</strike> Posit/Rstudio, called the "[Posit Package Manager](https://packagemanager.posit.co/)". 
 
 At the top of any R code - or, even better, at the top of the "config.R" - add the following lines:
 
 ```
 mran.date <- "2019-09-01"
-options(repos=paste0("https://cran.microsoft.com/snapshot/",mran.date,"/"))
+mran.url  <- "https://packagemanager.posit.co/cran/"
+options(repos=paste0(mran.url,mran.date,"/"))
 ```
 
 You should use a judicious "`mran.date`", probably based on the date JUST prior to the release of the next version of R. You can look up those dates [here](https://cran.r-project.org/bin/windows/base/old/).
@@ -23,6 +24,18 @@ So for instance, if you want the last MRAN date prior to the release of R 4.0, y
 You should then be able to install packages in a version that is compatible with R 3.6.3 from the MRAN.
 
 All package install functions in R should work "as-is", unless they explicitly download github versions or similar ("`remotes::install_github()`" or similar).
+
+### Special note for BioHPC 
+
+On BioHPC, which runs a Linux version called "Rocky 9.0", you should use the following instead:
+
+```
+mran.date <- "2019-09-01"
+mran.url  <- "https://packagemanager.posit.co/cran/__linux__/rhel9/"
+options(repos=paste0(mran.url,mran.date,"/"))
+```
+
+This will (hopefully) install pre-compiled packages, rather than trying to compile every package from source, which is a LOT faster.
 
 ## Running R Scripts on CISER
 
