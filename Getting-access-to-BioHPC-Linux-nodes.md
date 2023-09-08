@@ -108,6 +108,10 @@ AEAREP=12345
 rsync -auv /workdir/$(id -nu)/aearep-$AEAREP/ /home/ecco_lv39/Workspace/aearep-$AEAREP/ 
 ```
 
+### Using Conda for Python package management
+
+See [Python tips](https://github.com/labordynamicsinstitute/replicability-training/wiki/Python-Tips#conda-on-biohpc)
+
 ### Transfer of Data to BioHPC (possibly OBSOLETE)
 
 - The [BioHPC instructions](https://biohpc.cornell.edu/lab/doc/accessing_data_on_BioHPC.pdf) for using FileZilla are great for moving data from your personal workspace to BioHPC.
