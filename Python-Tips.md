@@ -108,3 +108,13 @@ If using the default "Jupyter" link in the Start Menu, the working directory won
 ### Next, click on the anaconda prompt shortcut in the taskbar. When anaconda prompt opens, enter the command "`Jupyter notebook`"
 
 ![Step 4](https://github.com/labordynamicsinstitute/replicability-training/raw/master/images/Jupyter_howto_step4.png)
+
+## Conda on BioHPC
+
+If a replication package uses `conda` for package management, rather than `pip`, follow instructions [at BioHPC](https://biohpc.cornell.edu/lab/userguide.aspx?a=software&i=574#c) on how to install `miniconda` in your home directory, then add the line
+
+```
+source $HOME/miniconda3/bin/activate
+```
+
+at an appropriate location in the code (for instance, replacing `module load conda`).
