@@ -118,3 +118,18 @@ source $HOME/miniconda3/bin/activate
 ```
 
 at an appropriate location in the code (for instance, replacing `module load conda`).
+
+## Random
+
+### Dynamically setting hard-coded directories
+
+```
+
+## Windows System Path
+FolderList = ["D:\\Dropbox\\Research Projects\\ProjectMe\\", \
+              "B:\\Dropbox\\Research Projects\\ProjectHim\\", \
+              "/home/user/project/hpc"]
+for Folder in FolderList:
+    if os.path.exists(Folder):
+        os.chdir(Folder)    
+```
