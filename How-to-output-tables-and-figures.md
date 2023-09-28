@@ -12,7 +12,7 @@ This is useful if the data needs to be combined in non-standard ways that are ea
 
 | | Package | Command |
 |-|---------|---------|
-| Stata | native | `putexcel` in combination with `r()`|
+| Stata | native | `putexcel` in combination with `r()` or `e()`|
 | R | [`writexl`](https://cran.r-project.org/web/packages/writexl/index.html) | [`writexl::write_xlsx()`](https://docs.ropensci.org/writexl/reference/write_xlsx.html)|
 | R | [`openxlsx`](https://cran.r-project.org/web/packages/openxlsx/index.html) | [`openxlsx::write.xlsx()`](https://ycphs.github.io/openxlsx/reference/write.xlsx.html) |
 | Matlab | native | [`writematrix`](https://www.mathworks.com/help/matlab/ref/writematrix.html)| 
