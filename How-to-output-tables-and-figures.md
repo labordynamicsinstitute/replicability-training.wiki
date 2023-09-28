@@ -2,9 +2,20 @@
 
 | | Package | Command |
 |-|---------|---------|
-| Stata | estout | `eststo`, `estout`, etc.|
+| Stata | [estout](http://repec.org/bocode/e/estout/estout.html) | `eststo`, `estout`, etc.|
 | R | various ||
 | Matlab | native | [`writetable`](https://www.mathworks.com/help/matlab/ref/writetable.html)?|
+
+# Post-processing regression output in programming language
+
+Sometimes, you want to treat regression output as data.
+
+| | Package | Command |
+|-|---------|---------|
+| Stata | [regsave](http://fmwww.bc.edu/repec/bocode/r/regsave.html) | `regsave`|
+| R | various ||
+| Matlab | ? | |
+
 
 # Arbitrary data to Excel
 
