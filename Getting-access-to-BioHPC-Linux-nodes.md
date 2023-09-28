@@ -86,6 +86,21 @@ Next time:
 2. Reconnect to your tmux session: `tmux a -t AEAREP-xxxx`
 3. If you forgot what session, `tmux ls`
 
+Sharing Tmux session: see [https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen#sharing-between-two-different-accounts-with-tmux](https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen#sharing-between-two-different-accounts-with-tmux)
+
+This must be done when launching `tmux`:
+
+```
+tmux -S /tmp/shareds new -s AEAREP-xxxx
+chgrp ecco_lv39 /tmp/shareds
+```
+
+The second user can now connect to the first user's `tmux` screen by typing
+
+```
+tmux -S /tmp/shareds attach -t AEAREP-xxxx
+```
+
 
 *Note:* When logged into the compute node, you can call `ps ux` to see all your running jobs.
 
