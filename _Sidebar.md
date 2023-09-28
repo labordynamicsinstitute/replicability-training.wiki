@@ -4,6 +4,7 @@
 - Training
   - [General](https://labordynamicsinstitute.github.io/replicability-training/)
 - Tips
+  - [How to output tables and figures](How-to-output-tables-and-figures)
   - [Matlab Tips](Matlab-Tips)
   - [R tips](R-tips)
   - [SAS tips](SAS-tips)
