@@ -50,3 +50,13 @@ An Excel formula could now collect specific coefficients across multiple regress
 ### R
 
 There is also a [`xlsx`](https://cran.r-project.org/web/packages/xlsx/xlsx.pdf) package, but it has a Java dependency, which is not as robust cross-platform. 
+
+# Saving a figure
+
+
+| | Package | Command |
+|-|---------|---------|
+| Stata | native | `graph export`|
+| R | native, `ggplot2` | `png()`, [`ggsave()`](https://ggplot2.tidyverse.org/reference/ggsave.html) |
+| Matlab | native | [`saveas(fig,filename)`](https://www.mathworks.com/help/matlab/ref/saveas.html)|
+
