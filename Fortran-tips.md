@@ -33,9 +33,10 @@ ifort code.f90
 ./a.out
 ```
 
-(you may need to also mention other f90 files, e.g. `ifort library.f90 code.f90`)
+- you may need to also mention other f90 files, e.g. `ifort library.f90 code.f90` as per README
+- if using MPI, then replace `ifort` with `mpiifort`
 
-> On BioHPC, The directory `/workdir/(USERID)` is automatically mapped to `/workdir` within the Docker image:
+> On BioHPC, The directory `/workdir/(USERID)` is automatically mapped to `/workdir` within the Docker image.
 
 
 ### As Singularity
