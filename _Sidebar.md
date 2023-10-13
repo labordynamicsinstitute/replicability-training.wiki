@@ -17,6 +17,7 @@
   - [Data Tips](Data-tips)
   - [Bash Tips](Tips-and-Tricks-for-Bash-usage)
   - [Docker Tips](Docker-Tips)
+  - [Random stuff](Random-stuff)
 - Questionnaires
   - [Questionnaires](Questionnaires)
 - Definitions
