@@ -255,7 +255,7 @@ will run the program.
 
 ### `File ___ could not be opened` error:
 
-* May appear after the `esttab` command, or when Unix and Windows paths are mixed.
+* May appear after the `esttab` command, or when Unix and Windows paths are mixed, or when running with Network paths (of style `\\network\path\to\folder`)
 
 ```
 esttab using "$res/Cage_Rueda_Table_4.tex"
@@ -279,14 +279,14 @@ Verify that `$res` does not contain a Windows "network path" (`\\rschfs\users\A-
 
 > For reference: Filed with the package author on [Github](https://github.com/benjann/estout/issues/58)
 
-*Solution 3*
-
-Fix this by inserting `cd $res` before the `esttab` command. Then delete the `$res/` part from the file name.
+If `$res` does actually contain a Windows network path, install the newest Github version of `estout`:
 
 ```
-cd $res
-esttab using "Cage_Rueda_Table_4.tex"
-``` 
+net install estout, replace from(https://raw.githubusercontent.com/benjann/estout/master/)
+```
+
+(this is also an optional install in the LDILab's `config.do`).
+
 
 ### `Options IK, CCT, and CV have been deprecated` error:
 
