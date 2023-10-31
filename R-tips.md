@@ -47,7 +47,7 @@ options(repos=paste0(mran.url,mran.date,"/"))
 
 This will (hopefully) install pre-compiled packages, rather than trying to compile every package from source, which is a LOT faster.
 
-## Running R Scripts on CISER
+## Running R Scripts on Windows
 
 
 ```r
