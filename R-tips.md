@@ -68,9 +68,25 @@ Here, "`U:\AEAworkspace\test\test.R`" and `"U:\AEAworkspace\test\test.Rout"` sho
 Alternatively, you can use relative paths to the script and log files. Please be sure to right-click and open your shell from the directory the script is located in. For instance, if you opened the Git Bash shell in the directory `U:\AEAworkspace\test\`, you can run
 
 
-```r
+```bash
 pwd
 "C:\Program Files\R\R-4.2.0\bin\x64\R.exe" CMD BATCH test.R 
+```
+
+**Pro Tip**
+
+If you use the Terminal in the RStudio interface, you do not need to prepend the entire R path! Depending on the terminal showing (CMD.exe or Bash), you should be able to run one of the following short variants:
+
+Powershell or CMD.exe:
+
+```bash
+R.exe CMD BATCH test.R 
+```
+
+Bash:
+
+```bash
+R CMD BATCH test.R 
 ```
 
 Note: If you do not specify the name of the log file (e.g. by omitting "U:\AEAworkspace\test\test.Rout"), a log file will still be produced once the R script stops running. This log file will be a .Rout file located in your present working directory. However, if the R script is running, or if it has run into an error, you will need to manually quit R from the command line in order to produce this automatic log file. You can do this by typing the following in your shell:
