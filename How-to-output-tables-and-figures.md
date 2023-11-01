@@ -2,7 +2,7 @@
 
 | | Package | Command | Example |
 |-|---------|---------|---------|
-| Stata | [logout](http://fmwww.bc.edu/RePEc/bocode/l/logout.html) | `logout, save("table1.xlsx") excel replace fix :` as a prepend to `tabstat`, for example.|
+| Stata | [logout](http://fmwww.bc.edu/RePEc/bocode/l/logout.html) | | `logout, save("table1.xlsx") excel replace fix :` as a prepend to `tabstat`, for example.|
 | R | `print` | `print()` can handle certain cases |
 | Matlab | | | 
 
