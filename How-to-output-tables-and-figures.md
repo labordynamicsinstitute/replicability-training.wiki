@@ -78,4 +78,5 @@ There is also a [`xlsx`](https://cran.r-project.org/web/packages/xlsx/xlsx.pdf) 
 | Stata | native | `graph export`|
 | R | native, `ggplot2` | `png()`, [`ggsave()`](https://ggplot2.tidyverse.org/reference/ggsave.html) |
 | Matlab | native | [`saveas(fig,filename)`](https://www.mathworks.com/help/matlab/ref/saveas.html)|
+| Matlab | native | [`exportgraphics()`](https://www.mathworks.com/help/matlab/creating_plots/save-figure-at-specific-size-and-resolution.html)
 
