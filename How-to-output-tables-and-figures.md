@@ -35,6 +35,7 @@ This is useful if the data needs to be combined in non-standard ways that are ea
 | R | [`writexl`](https://cran.r-project.org/web/packages/writexl/index.html) | [`writexl::write_xlsx()`](https://docs.ropensci.org/writexl/reference/write_xlsx.html)|
 | R | [`openxlsx`](https://cran.r-project.org/web/packages/openxlsx/index.html) | [`openxlsx::write.xlsx()`](https://ycphs.github.io/openxlsx/reference/write.xlsx.html) |
 | Matlab | native | [`writematrix`](https://www.mathworks.com/help/matlab/ref/writematrix.html)| 
+| Matlab | native | [`writetable`](https://www.mathworks.com/help/matlab/ref/writetable.html)| 
 
 ## Examples
 
@@ -63,6 +64,13 @@ The resulting Excel sheet
 
 
 An Excel formula could now collect specific coefficients across multiple regressions into a summary table, possibly easier than to program it in Stata.
+
+### MATLAB
+
+```
+    fileName = "./tables/table_6.xlsx";
+    writetable(tDeltaChannelsAll, fileName, "Sheet", "default", "WriteRowNames", true, "Range", "A1");
+```
 
 ## Notes
 
