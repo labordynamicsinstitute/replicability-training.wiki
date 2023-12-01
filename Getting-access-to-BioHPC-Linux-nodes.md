@@ -81,7 +81,9 @@ Next time:
 2. Reconnect to your tmux session: `tmux a -t AEAREP-xxxx`
 3. If you forgot what session, `tmux ls`
 
-Sharing Tmux session: see [https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen#sharing-between-two-different-accounts-with-tmux](https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen#sharing-between-two-different-accounts-with-tmux)
+**Sharing Tmux session**
+
+see [https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen#sharing-between-two-different-accounts-with-tmux](https://www.howtoforge.com/sharing-terminal-sessions-with-tmux-and-screen#sharing-between-two-different-accounts-with-tmux)
 
 This must be done when launching `tmux`:
 
