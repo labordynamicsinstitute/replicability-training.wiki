@@ -64,11 +64,6 @@ Your default home directory (`/home/NETID`) is not shared among group users (sam
 - Don't run Stata interactively via SSH. Instead, execute the program by the following:
    `stata-mp -b do master.do`
 
-### Using Matlab
-
-To execute a Matlab program (example - program called `main.m`) from the command line:
-
-`matlab -nodisplay -r "addpath(genpath('.')); main"`
 
 ### Utilize tmux
 
@@ -103,6 +98,10 @@ tmux -S /tmp/shareds attach -t AEAREP-xxxx
 
 
 *Note:* When logged into the compute node, you can call `ps ux` to see all your running jobs.
+
+#### Saving Tmux output
+
+See [https://unix.stackexchange.com/questions/26548/write-all-tmux-scrollback-to-a-file](https://unix.stackexchange.com/questions/26548/write-all-tmux-scrollback-to-a-file)
 
 ### Using Docker
 
