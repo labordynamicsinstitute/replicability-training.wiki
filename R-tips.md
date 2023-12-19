@@ -1,3 +1,17 @@
+## Library installation problems
+
+You are not allowed to install packages in C: because you do not have administrator rights. This will happen on computers where you are a guest (not the owner).
+
+Solution:
+
+Run the following in an R console (or the console in Rstudio):
+
+```r
+dir.create(Sys.getenv("R_LIBS_USER"), recursive = TRUE)  # create personal library
+```
+
+Then restart R, and try the install again.
+
 ## Pathnames
 
 Use **single** forward slashes everywhere ([source](http://www.dummies.com/programming/r/how-to-work-with-files-and-folders-in-r/)):
