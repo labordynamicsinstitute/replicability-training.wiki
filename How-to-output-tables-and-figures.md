@@ -63,7 +63,7 @@ The resulting Excel sheet
 |b0 | _cons | 47.88|
 
 
-An Excel formula could now collect specific coefficients across multiple regressions into a summary table, possibly easier than to program it in Stata.
+An Excel formula could now collect specific coefficients across multiple regressions into a summary table, possibly easier than to program it in Stata. For more information, see [`putexcel`](https://www.stata.com/manuals/rptputexcel.pdf) (available since [at least Stata 13](https://www.stata.com/manuals13/pputexcel.pdf))
 
 ### MATLAB
 
