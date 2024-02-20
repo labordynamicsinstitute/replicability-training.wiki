@@ -72,35 +72,56 @@ Check the following for information on 'xyz'.
 
 ## The .m program is using a software extension to MATLAB called "Dynare"
 
-Typically, you are not allowed to install this on the CCSS computers. 
 
-However, it is not necessary to *install* Dynare, it is sufficient to unpack the ZIP files. Try the information below first if time permits:  
+> Do not attempt to install Dynare on CCSS or BioHPC computers. 
 
-- Once on the computer with Dynare available, you will need to adjust the path within the Matlab program, telling it to find Dynare
+However, it is not necessary to *install* Dynare, it is sufficient to unpack the ZIP files. Try the information below first:  
 
-> Example: on the Dynare VM server, this path is `C:\dynare\4.5.7\matlab`
-
-> Example: on the old CISER nodes, this path is `S:\LDILab\dynare\(SOME VERSION)\matlab`
-
-> Example: on the newer CCSS-Cloud nodes, this path is `L:\common\dynare\(SOME VERSION)\matlab`
-
-- You should edit the master Matlab program of the project you are working on, either [editing or adding the following line](https://www.dynare.org/resources/quick_start/):
-```
-addpath  C:\dynare\4.5.7\matlab
-```
-
-or 
+- Be sure to include the `config.m` file as outlined above!
+- Inspect the last part of the `config.m`, it should have code much like the following:
 
 ```
-addpath  "S:\LDILab\dynare\(SOME VERSION)\matlab"
+%%% Dynare settings
+%
+% The following are possible Dynare settings. Uncomment the one you need.
+
+% dynarepath = "/Applications/Dynare/4.6.1/matlab"
+% dynarepath = "S:\LDILab\dynare\dynare-4.5.7\matlab"
+%dynarepath = "L:\common\dynare-4.5.7\matlab"
+
+% 
+% Then uncomment the following line:
+%
+%addpath(genpath(dynarepath))
+```
+
+- You will want the path for the system you are working on. If CCSS Cloud, use the `L:` path. If on BioHPC, you will need to add a path like `/home/ecco_lv39/common/dynare`.
+- Then uncomment the `addpath()` statement at the end.
+
+Your modified `config.m` should look somewhat like this:
+
+```
+%%% Dynare settings
+%
+% The following are possible Dynare settings. Uncomment the one you need.
+
+% dynarepath = "/Applications/Dynare/4.6.1/matlab"
+% dynarepath = "S:\LDILab\dynare\dynare-4.5.7\matlab"
+
+dynarepath = "L:\common\dynare-4.5.7\matlab"
+
+% 
+% Then uncomment the following line:
+%
+
+addpath(genpath(dynarepath))
 ```
 
 The Matlab program should now run, and call out to the Dynare software as needed.
 
-If a specific version is mentioned and is not there, download it from the [Dynare website](https://www.dynare.org/download/) - choose the **ZIP** version. Then unzip it to the S drive (move it around if necessary so you get the same structure as in the example above, i.e. `S:\LDILab\dynare\(SOME VERSION)\matlab`). Then include the `addpath` command as before.
+If a specific version is mentioned and is not there, download it from the [Dynare website](https://www.dynare.org/download/) - choose the **ZIP** version. Then unzip it to the `L: drive` (move it around if necessary so you get the same structure as in the example above, i.e. `L:\common\dynare\(SOME VERSION)\matlab`). Then include the `addpath` command as before.
 
-If you don't have access to the S drive yet, temporarily adjust the path in the Matlab program to where you have unzipped Dynare. Move the unzipped files to the S drive once you get access.
- 
+If you don't have access to the L drive yet, contact us. 
 ## Mention of MEX programs, what do I do?
 (or: MEX files provided for Linux/MacOS, but you need to run on Windows)
 
