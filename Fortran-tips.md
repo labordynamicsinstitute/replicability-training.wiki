@@ -12,17 +12,30 @@ From 2021.x on, Intel also offers a license-free Docker solution. This makes it 
 
 > On BioHPC, replace `docker` with `docker1`.
 
+#### Download the Intel docker image
+
+Verify at [https://hub.docker.com/r/intel/oneapi-hpckit/tags](https://hub.docker.com/r/intel/oneapi-hpckit/tags) the tag that you want. Download a specific tag. We will refer to it as $TAG
+
+```
+TAG=2024.0.1-devel-ubuntu22.04
+```
+
+and then
+
+```
+docker pull intel/oneapi-hpckit:$TAG
+```
+
 #### Running the Intel Docker version of the Fortran compiler
 
 This works on a generic Linux box:
 
 ```
-docker pull intel/oneapi-hpckit
 cd /place/to/code
 ```
 and then
 ```
-docker run -v $(pwd):/workspace -w /workspace -it intel/oneapi-hpckit
+docker run -v $(pwd):/workspace -w /workspace -it intel/oneapi-hpckit:$TAG
 ```
 
 which starts the Docker image, mapping the directory `place/to/code` to the directory `/workspace` within the Docker image.
