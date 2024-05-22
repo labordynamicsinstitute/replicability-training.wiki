@@ -3,8 +3,10 @@
 - [Videoconferencing Rules and Etiquette](Videoconferencing-Rules-and-Etiquette)
 - Training
   - [General](https://labordynamicsinstitute.github.io/replicability-training/)
-- Tips
+- Tips for authors
   - [How to output tables and figures](How-to-output-tables-and-figures)
+  - [How to create codebooks](Creating-variable-descriptions-for-datasets-not-provided)
+- Tips for replicators
   - [Matlab Tips](Matlab-Tips)
   - [R tips](R-tips)
   - [SAS tips](SAS-tips)
