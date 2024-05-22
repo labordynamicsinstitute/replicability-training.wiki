@@ -6,6 +6,7 @@
 - Tips for authors
   - [How to output tables and figures](How-to-output-tables-and-figures)
   - [How to create codebooks](Creating-variable-descriptions-for-datasets-not-provided)
+  - [How to export survey files](How-to-export-survey-setup-and-specification-files)
 - Tips for replicators
   - [Matlab Tips](Matlab-Tips)
   - [R tips](R-tips)
