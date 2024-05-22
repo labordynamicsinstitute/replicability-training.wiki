@@ -37,7 +37,7 @@ make                                                                            
 
 ### R
 
-Multiple packages can be used. The following describes the use of `codebook`.
+Multiple packages can be used. The following describes the use of [`codebook`](https://cran.r-project.org/web/packages/codebook/readme/README.html).
 
 ```
 library(haven)
