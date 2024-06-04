@@ -298,7 +298,7 @@ into the `config.do`. _Don't forget to make a note of this in the Replication.tx
 
 ### `File ___.tmp not found` error:
 
-* Occurs when the code calls upon a missing temporary dataset (dataset created by the program and then erased). See https://ciser.cornell.edu/how-to-redirect-stata-temp-file-to-a-specific-folder/
+* Occurs when the code calls upon a missing temporary dataset (dataset created by the program and then erased). Typically due to path issues. See https://docs.google.com/document/d/1kFGL7Pq39YsTBjQdVk-pgIbt71OvkOwZ4gK9WmQTPLE/edit
 
 ### Problems with "xi" command:
 
