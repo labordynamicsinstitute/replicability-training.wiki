@@ -298,7 +298,36 @@ into the `config.do`. _Don't forget to make a note of this in the Replication.tx
 
 ### `File ___.tmp not found` error:
 
-* Occurs when the code calls upon a missing temporary dataset (dataset created by the program and then erased). Typically due to path issues. See https://docs.google.com/document/d/1kFGL7Pq39YsTBjQdVk-pgIbt71OvkOwZ4gK9WmQTPLE/edit
+* Occurs when the code calls upon a missing temporary dataset (dataset created by the program and then erased). Typically due to path issues.
+
+#### Fix 1
+
+Use the "Permanent fix" described here:  https://www.stata.com/support/faqs/data-management/statatmp-environment-variable/
+
+#### Fix 2 (temporary)
+
+Use a terminal, and set the `STATATMP` variable before launching Stata. In all examples, we assume that the new directory is `U:\Documents\tmpdir`. If it doesn't exist, create it. The path to Stata may be different on different systems, use command line expansion to find the right path.
+
+For Powershell:
+
+```
+$env:STATATMP="U:\Documents\tmpdir"
+& 'C:\Program Files\Stata18\StataMP-64.exe'
+```
+
+For Command Prompt:
+```
+set STATATMP="U:\Documents\tmpdir"
+'C:\Program Files\Stata18\StataMP-64.exe'
+```
+
+Git Bash:
+```
+export STATATMP="/u/Documents/tmpdir"
+"/c/Program Files/Stata18/StataMP-64.exe"
+```
+
+Also see https://docs.google.com/document/d/1kFGL7Pq39YsTBjQdVk-pgIbt71OvkOwZ4gK9WmQTPLE/edit
 
 ### Problems with "xi" command:
 
