@@ -49,3 +49,68 @@ new_codebook_rmd() # will generate a new Rmarkdown file called `codebook.Rmd`
 render("codebook.Rmd") # will generate an HTML codebook
 ``` 
 
+## Checksums
+
+Checksums are created for files, or file contents. Different files (almost) never create the same checksum. While a few datafile-agnostic formats exist, we will focus here on general checksums. 
+
+We focus on `sha256` checksums, as they suffer less from collisions (different files with the same checksum), but `md5` checksums are still widely used. Such standards-based checksums can be checked through a variety of mechanisms. Stata has its own checksum function.
+
+### General
+
+Various operating systems, notably Linux and macOS, may have native checksum commands. From a terminal/command line, 
+
+```{bash}
+sha256sum file.txt
+```
+
+or
+
+```{bash}
+md5sum file.txt
+```
+
+will output something like
+
+```
+8aada5c6f554e426181cd22006c20291119fe85cab1d4d50893d64292802e2de  file.txt
+```
+
+### Stata
+
+The Stata command `checksum` will create a different checksum, so you will need Stata to verify it.
+
+```
+. checksum file.txt
+```
+
+will output
+ 
+```
+Checksum for file.txt = 1964867009, size = 670
+```
+
+### R
+
+The R package `tools` has checksums:
+
+```R
+> tools::md5sum("file.txt")
+                          file.txt 
+"c5212cac825e7932be0c01877e344a96" 
+```
+
+The R package `openssl` has a few other checksums (hash functions):
+
+```R
+> openssl::sha256("file.txt")
+[1] "d31ce0453051853c17ba2a5225b3d1bfab548e095bab0967d6acfd1b3ce1b35d"
+```
+
+Both `openssl` and `tools` are usually installed in base R.
+
+### Python
+
+Needed
+
+
+
