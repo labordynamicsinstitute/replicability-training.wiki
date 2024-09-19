@@ -403,6 +403,24 @@ If you then get
 last estimates not found
 ```
 
-... (that one is tricky)
+try installing from the Github website for `ivreghdfe` (see [this link](https://github.com/sergiocorreia/ivreghdfe/issues/54#issuecomment-1988774628)):
+
+```
+* Install ftools (remove program if it existed previously)
+cap ado uninstall ftools
+net install ftools, from("https://raw.githubusercontent.com/sergiocorreia/ftools/master/src/")
+
+* Install reghdfe
+cap ado uninstall reghdfe
+net install reghdfe, from("https://raw.githubusercontent.com/sergiocorreia/reghdfe/master/src/")
+
+* Install ivreg2, the core package
+cap ado uninstall ivreg2
+ssc install ivreg2
+
+* Finally, install this package
+cap ado uninstall ivreghdfe
+net install ivreghdfe, from(https://raw.githubusercontent.com/sergiocorreia/ivreghdfe/master/src/)
+```
 
 This problem is *always* fixable, contact your Team lead if you run into persistent problems.
