@@ -397,4 +397,12 @@ mata: mata mlib index
 ```
 should fix any additional issues.
 
+If you then get 
+
+```
+last estimates not found
+```
+
+... (that one is tricky)
+
 This problem is *always* fixable, contact your Team lead if you run into persistent problems.
