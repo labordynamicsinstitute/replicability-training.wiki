@@ -424,3 +424,8 @@ net install ivreghdfe, from(https://raw.githubusercontent.com/sergiocorreia/ivre
 ```
 
 This problem is *always* fixable, contact your Team lead if you run into persistent problems.
+
+### If you encounter further issues with ivreghdfe
+ 
+- remove ivreghdfe(and possibly other packages) from the config.do
+- follow instructions at [GitHub - sergiocorreia/ivreghdfe: Run IV/2SLS with many levels of fixed effects (i.e. ivreg2+reghdfe)](https://github.com/sergiocorreia/ivreghdfe?tab=readme-ov-file#installation)
