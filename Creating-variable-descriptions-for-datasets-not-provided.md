@@ -35,6 +35,34 @@ make                                                                            
 ...
 ```
 
+If you have multiple files, you can iterate over them:
+
+```
+* Set the folder path
+global rawdata "/path/to/your/data"
+
+* Get list of all .dta files in the folder
+local dtafiles: dir "$rawdata" files "*.dta"
+
+* Loop through each file
+
+foreach file of local dtafiles {
+    display as text _newline(2) "=" * 80
+    display as text "Processing file: `file'"
+    display as text "=" * 80
+    
+    * Load the dataset
+    use "$rawdata/`file'", clear
+
+    log using "$rawdata/codebook_`file'.log", name(codebook) replace text
+    * Run codebook on all variables
+    codebook
+    log close codebook
+}
+
+display as text _newline(2) "All files processed successfully!"
+```
+
 ### R
 
 Multiple packages can be used. The following describes the use of [`codebook`](https://cran.r-project.org/web/packages/codebook/readme/README.html).
